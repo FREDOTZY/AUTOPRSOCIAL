@@ -3720,9 +3720,9 @@ namespace {
     __Pyx_CachedCFunction __pyx_umethod_PyUnicode_Type__rstrip;
     __Pyx_CachedCFunction __pyx_umethod_PyUnicode_Type__strip;
     PyObject *__pyx_slice[7];
-    PyObject *__pyx_tuple[73];
+    PyObject *__pyx_tuple[74];
     PyObject *__pyx_codeobj_tab[46];
-    PyObject *__pyx_string_tab[722];
+    PyObject *__pyx_string_tab[728];
     PyObject *__pyx_number_tab[27];
 /* #### Code section: module_state_contents ### */
 /* PyFrozenDict.module_state_decls */
@@ -3803,13 +3803,13 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_kp_u_Username __pyx_string_tab[5]
 #define __pyx_kp_u_yellow_Worker_dihentikan_yellow __pyx_string_tab[6]
 #define __pyx_kp_u_botprsocial_2 __pyx_string_tab[7]
-#define __pyx_kp_u__20 __pyx_string_tab[8]
+#define __pyx_kp_u__21 __pyx_string_tab[8]
 #define __pyx_kp_u_Jeda_maksimum_detik __pyx_string_tab[9]
 #define __pyx_kp_u_Jeda_minimum_detik __pyx_string_tab[10]
 #define __pyx_kp_u__11 __pyx_string_tab[11]
 #define __pyx_kp_u_Istirahat_60_detik __pyx_string_tab[12]
 #define __pyx_kp_u_Menyegarkan_sesi __pyx_string_tab[13]
-#define __pyx_kp_u__21 __pyx_string_tab[14]
+#define __pyx_kp_u__22 __pyx_string_tab[14]
 #define __pyx_kp_u_action __pyx_string_tab[15]
 #define __pyx_kp_u_belum_dibuat_dim __pyx_string_tab[16]
 #define __pyx_kp_u_dilewati_hubungkan_execute_task __pyx_string_tab[17]
@@ -3827,7 +3827,7 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_kp_u__14 __pyx_string_tab[29]
 #define __pyx_kp_u__18 __pyx_string_tab[30]
 #define __pyx_kp_u__7 __pyx_string_tab[31]
-#define __pyx_kp_u__23 __pyx_string_tab[32]
+#define __pyx_kp_u__24 __pyx_string_tab[32]
 #define __pyx_kp_u_ID_Request __pyx_string_tab[33]
 #define __pyx_kp_u_4f __pyx_string_tab[34]
 #define __pyx_kp_u_bot_data __pyx_string_tab[35]
@@ -3851,672 +3851,678 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_kp_u_7_Days __pyx_string_tab[53]
 #define __pyx_kp_u__16 __pyx_string_tab[54]
 #define __pyx_kp_u__15 __pyx_string_tab[55]
-#define __pyx_kp_u_ __pyx_string_tab[56]
-#define __pyx_kp_u_text_2 __pyx_string_tab[57]
-#define __pyx_kp_u__19 __pyx_string_tab[58]
-#define __pyx_kp_u_API_Error_HTTP __pyx_string_tab[59]
-#define __pyx_kp_u_API_Token_PR_SOCIAL __pyx_string_tab[60]
-#define __pyx_kp_u_API_Token_PR_SOCIAL_belum_diset __pyx_string_tab[61]
-#define __pyx_kp_u_Aktivasi_Login_dengan_License_Ke __pyx_string_tab[62]
-#define __pyx_kp_u_Beli_Request_Lisensi_ke_Admin_Wh __pyx_string_tab[63]
-#define __pyx_kp_u_Belum_ada_order_Instagram_tersed __pyx_string_tab[64]
-#define __pyx_kp_u_Belum_diset __pyx_string_tab[65]
-#define __pyx_kp_u_Berlaku_Hingga __pyx_string_tab[66]
-#define __pyx_kp_u_Content_Length __pyx_string_tab[67]
-#define __pyx_kp_u_Content_Type __pyx_string_tab[68]
-#define __pyx_kp_u_Cookie_PR_SOCIAL __pyx_string_tab[69]
-#define __pyx_kp_u_Cooldown_429 __pyx_string_tab[70]
-#define __pyx_kp_u_DEV __pyx_string_tab[71]
-#define __pyx_kp_u_Daftar_order_kosong_Menunggu_15s __pyx_string_tab[72]
-#define __pyx_kp_u_Device_ID_3 __pyx_string_tab[73]
-#define __pyx_kp_u_Device_ID __pyx_string_tab[74]
-#define __pyx_kp_u_Dict_str_Any __pyx_string_tab[75]
-#define __pyx_kp_u_Dict_str_bool __pyx_string_tab[76]
-#define __pyx_kp_u_Eksekusi_Order __pyx_string_tab[77]
-#define __pyx_kp_u_Error __pyx_string_tab[78]
-#define __pyx_kp_u_Format_License_Key_atau_Device_I __pyx_string_tab[79]
-#define __pyx_kp_u_Gagal_Dilewati __pyx_string_tab[80]
-#define __pyx_kp_u_Gagal_resolve_DNS_over_HTTPS_unt __pyx_string_tab[81]
-#define __pyx_kp_u_Guard __pyx_string_tab[82]
-#define __pyx_kp_u_HTTP __pyx_string_tab[83]
-#define __pyx_kp_u_Halo_Admin_saya_ingin_aktivasi_l __pyx_string_tab[84]
-#define __pyx_kp_u_Informasi_Akun_Lisensi __pyx_string_tab[85]
-#define __pyx_kp_u_Instagram_Username __pyx_string_tab[86]
-#define __pyx_kp_u_Jeda_detik __pyx_string_tab[87]
-#define __pyx_kp_u_Jeda __pyx_string_tab[88]
-#define __pyx_kp_u_Jeda_Tidak_Ada_Order __pyx_string_tab[89]
-#define __pyx_kp_u_Keluar_dari_program __pyx_string_tab[90]
-#define __pyx_kp_u_Konflik_Akun_409 __pyx_string_tab[91]
-#define __pyx_kp_u_Konflik_sesi_pergantian_akun_uta __pyx_string_tab[92]
-#define __pyx_kp_u_License_Key __pyx_string_tab[93]
-#define __pyx_kp_u_License_Key_ditolak __pyx_string_tab[94]
-#define __pyx_kp_u_Lisensi_Exp __pyx_string_tab[95]
-#define __pyx_kp_u_List_Dict_str_Any __pyx_string_tab[96]
-#define __pyx_kp_u_List_int __pyx_string_tab[97]
-#define __pyx_kp_u_List_str __pyx_string_tab[98]
-#define __pyx_kp_u_Melihat_history_log_dan_debug_ig __pyx_string_tab[99]
-#define __pyx_kp_u_Membersihkan_tampilan_terminal __pyx_string_tab[100]
-#define __pyx_kp_u_Memperbarui_API_Token_Cookie_PR __pyx_string_tab[101]
-#define __pyx_kp_u_Memperbarui_username_Cookie_Inst __pyx_string_tab[102]
-#define __pyx_kp_u_Memulai_worker_dengan_proteksi_a __pyx_string_tab[103]
-#define __pyx_kp_u_Memulai_worker_otomatisasi_tugas __pyx_string_tab[104]
-#define __pyx_kp_u_Menampilkan_status_akun_saldo_da __pyx_string_tab[105]
-#define __pyx_kp_u_Mengatur_task_aktif_follow_like __pyx_string_tab[106]
-#define __pyx_kp_u_Menghapus_cache_social_account_i __pyx_string_tab[107]
-#define __pyx_kp_u_Menunggu_event __pyx_string_tab[108]
-#define __pyx_kp_u_Mozilla_5_0_Linux_Android_13_SM __pyx_string_tab[109]
-#define __pyx_kp_u_None __pyx_string_tab[110]
-#define __pyx_kp_u_Note_that_Cython_is_deliberately __pyx_string_tab[111]
-#define __pyx_kp_u_ORDER_HOOK_id __pyx_string_tab[112]
-#define __pyx_kp_u_Optional_Dict_str_Any __pyx_string_tab[113]
-#define __pyx_kp_u_Optional_str __pyx_string_tab[114]
-#define __pyx_kp_u_Order __pyx_string_tab[115]
-#define __pyx_kp_u_Order_WhatsApp_Admin __pyx_string_tab[116]
-#define __pyx_kp_u_PR_SOCIAL_Worker_CLI __pyx_string_tab[117]
-#define __pyx_kp_u_Paket_Lisensi __pyx_string_tab[118]
-#define __pyx_kp_u_Peus_de_Paull __pyx_string_tab[119]
-#define __pyx_kp_u_REQ __pyx_string_tab[120]
-#define __pyx_kp_u_Rate_Limit_429 __pyx_string_tab[121]
-#define __pyx_kp_u_Rate_limit_PR_SOCIAL_tercapai_HT __pyx_string_tab[122]
-#define __pyx_kp_u_Respons_server_tidak_valid_HTTP __pyx_string_tab[123]
-#define __pyx_kp_u_Riwayat_Sesi __pyx_string_tab[124]
-#define __pyx_kp_u_Rp_15_000_15K __pyx_string_tab[125]
-#define __pyx_kp_u_Rp_25_000_25K __pyx_string_tab[126]
-#define __pyx_kp_u_Saldo_Aktif_Estimasi __pyx_string_tab[127]
-#define __pyx_kp_u_Saldo_Pending __pyx_string_tab[128]
-#define __pyx_kp_u_Sistem_Lisensi_Perangkat __pyx_string_tab[129]
-#define __pyx_kp_u_Social_Account_ID_Cache __pyx_string_tab[130]
-#define __pyx_kp_u_Start_Ambil_Order __pyx_string_tab[131]
-#define __pyx_kp_u_Start_Cek_Service __pyx_string_tab[132]
-#define __pyx_kp_u_Statistik_Worker __pyx_string_tab[133]
-#define __pyx_kp_u_Task_Aktif __pyx_string_tab[134]
-#define __pyx_kp_u_Tekan_Enter_untuk_kembali_ke_men __pyx_string_tab[135]
-#define __pyx_kp_u_Tugas_Selesai __pyx_string_tab[136]
-#define __pyx_kp_u_Unknown_error __pyx_string_tab[137]
-#define __pyx_kp_u_User_Agent __pyx_string_tab[138]
-#define __pyx_kp_u_WORKER_ERROR __pyx_string_tab[139]
-#define __pyx_kp_u__2 __pyx_string_tab[140]
-#define __pyx_kp_u_bold_cyan_IG_yellow __pyx_string_tab[141]
-#define __pyx_kp_u_bold_cyan_3 __pyx_string_tab[142]
-#define __pyx_kp_u_cyan_3 __pyx_string_tab[143]
-#define __pyx_kp_u_green __pyx_string_tab[144]
-#define __pyx_kp_u_green_Tahap_magenta __pyx_string_tab[145]
-#define __pyx_kp_u_magenta __pyx_string_tab[146]
-#define __pyx_kp_u_red __pyx_string_tab[147]
-#define __pyx_kp_u_yellow_Exp_green __pyx_string_tab[148]
-#define __pyx_kp_u_yellow_Runtime_green __pyx_string_tab[149]
-#define __pyx_kp_u_0 __pyx_string_tab[150]
-#define __pyx_kp_u_1 __pyx_string_tab[151]
-#define __pyx_kp_u_2 __pyx_string_tab[152]
-#define __pyx_kp_u_628XXXXXXXXXX __pyx_string_tab[153]
-#define __pyx_kp_u_bold_cyan_2 __pyx_string_tab[154]
-#define __pyx_kp_u_bold_Masukkan_License_Key_PRS_X __pyx_string_tab[155]
-#define __pyx_kp_u_bold_Masukkan_username_kamu_bol __pyx_string_tab[156]
-#define __pyx_kp_u_bold_Pilih_menu_1_2_0_bold __pyx_string_tab[157]
-#define __pyx_kp_u_bold_Pilih_paket_1_2_bold __pyx_string_tab[158]
-#define __pyx_kp_u_cyan_API_Token_PR_SOCIAL_prsa __pyx_string_tab[159]
-#define __pyx_kp_u_cyan_Atur_task_yang_ingin_dijal __pyx_string_tab[160]
-#define __pyx_kp_u_cyan_Cookie_Instagram_opsional __pyx_string_tab[161]
-#define __pyx_kp_u_cyan_Cookie_PR_SOCIAL_opsional __pyx_string_tab[162]
-#define __pyx_kp_u_cyan_Username_Instagram_cyan __pyx_string_tab[163]
+#define __pyx_kp_u__19 __pyx_string_tab[56]
+#define __pyx_kp_u__20 __pyx_string_tab[57]
+#define __pyx_kp_u_ __pyx_string_tab[58]
+#define __pyx_kp_u_text_2 __pyx_string_tab[59]
+#define __pyx_kp_u_API_Error_HTTP __pyx_string_tab[60]
+#define __pyx_kp_u_API_Token_PR_SOCIAL __pyx_string_tab[61]
+#define __pyx_kp_u_API_Token_PR_SOCIAL_belum_diset __pyx_string_tab[62]
+#define __pyx_kp_u_Aktivasi_Login_dengan_License_Ke __pyx_string_tab[63]
+#define __pyx_kp_u_Beli_Request_Lisensi_ke_Admin_Wh __pyx_string_tab[64]
+#define __pyx_kp_u_Belum_ada_order_Instagram_tersed __pyx_string_tab[65]
+#define __pyx_kp_u_Belum_diset __pyx_string_tab[66]
+#define __pyx_kp_u_Berlaku_Hingga __pyx_string_tab[67]
+#define __pyx_kp_u_Content_Length __pyx_string_tab[68]
+#define __pyx_kp_u_Content_Type __pyx_string_tab[69]
+#define __pyx_kp_u_Cookie_PR_SOCIAL __pyx_string_tab[70]
+#define __pyx_kp_u_Cooldown_429 __pyx_string_tab[71]
+#define __pyx_kp_u_DEV __pyx_string_tab[72]
+#define __pyx_kp_u_Daftar_order_kosong_Menunggu_15s __pyx_string_tab[73]
+#define __pyx_kp_u_Device_ID_3 __pyx_string_tab[74]
+#define __pyx_kp_u_Device_ID __pyx_string_tab[75]
+#define __pyx_kp_u_Dict_str_Any __pyx_string_tab[76]
+#define __pyx_kp_u_Dict_str_bool __pyx_string_tab[77]
+#define __pyx_kp_u_Eksekusi_Order __pyx_string_tab[78]
+#define __pyx_kp_u_Error __pyx_string_tab[79]
+#define __pyx_kp_u_Format_License_Key_atau_Device_I __pyx_string_tab[80]
+#define __pyx_kp_u_Gagal_Dilewati __pyx_string_tab[81]
+#define __pyx_kp_u_Gagal_resolve_DNS_over_HTTPS_unt __pyx_string_tab[82]
+#define __pyx_kp_u_Guard __pyx_string_tab[83]
+#define __pyx_kp_u_HTTP __pyx_string_tab[84]
+#define __pyx_kp_u_Halo_Admin_saya_ingin_aktivasi_l __pyx_string_tab[85]
+#define __pyx_kp_u_ID __pyx_string_tab[86]
+#define __pyx_kp_u_Informasi_Akun_Lisensi __pyx_string_tab[87]
+#define __pyx_kp_u_Instagram_Username __pyx_string_tab[88]
+#define __pyx_kp_u_Jeda_detik __pyx_string_tab[89]
+#define __pyx_kp_u_Jeda __pyx_string_tab[90]
+#define __pyx_kp_u_Jeda_Tidak_Ada_Order __pyx_string_tab[91]
+#define __pyx_kp_u_Keluar_dari_program __pyx_string_tab[92]
+#define __pyx_kp_u_Konflik_Akun_409 __pyx_string_tab[93]
+#define __pyx_kp_u_Konflik_sesi_pergantian_akun_uta __pyx_string_tab[94]
+#define __pyx_kp_u_License_Key __pyx_string_tab[95]
+#define __pyx_kp_u_License_Key_ditolak __pyx_string_tab[96]
+#define __pyx_kp_u_Lisensi_Exp __pyx_string_tab[97]
+#define __pyx_kp_u_List_Dict_str_Any __pyx_string_tab[98]
+#define __pyx_kp_u_List_int __pyx_string_tab[99]
+#define __pyx_kp_u_List_str __pyx_string_tab[100]
+#define __pyx_kp_u_Login_perbarui_Cookie_Instagram __pyx_string_tab[101]
+#define __pyx_kp_u_Login_perbarui_Cookie_PR_SOCIAL __pyx_string_tab[102]
+#define __pyx_kp_u_Melihat_history_log_dan_debug_ig __pyx_string_tab[103]
+#define __pyx_kp_u_Membersihkan_tampilan_terminal __pyx_string_tab[104]
+#define __pyx_kp_u_Memulai_worker_dengan_proteksi_a __pyx_string_tab[105]
+#define __pyx_kp_u_Memulai_worker_otomatisasi_tugas __pyx_string_tab[106]
+#define __pyx_kp_u_Menampilkan_status_akun_saldo_da __pyx_string_tab[107]
+#define __pyx_kp_u_Mengatur_task_aktif_follow_like __pyx_string_tab[108]
+#define __pyx_kp_u_Menghapus_cache_social_account_i __pyx_string_tab[109]
+#define __pyx_kp_u_Menunggu_event __pyx_string_tab[110]
+#define __pyx_kp_u_Mozilla_5_0_Linux_Android_13_SM __pyx_string_tab[111]
+#define __pyx_kp_u_None __pyx_string_tab[112]
+#define __pyx_kp_u_Note_that_Cython_is_deliberately __pyx_string_tab[113]
+#define __pyx_kp_u_ORDER_HOOK_id __pyx_string_tab[114]
+#define __pyx_kp_u_Optional_Dict_str_Any __pyx_string_tab[115]
+#define __pyx_kp_u_Optional_str __pyx_string_tab[116]
+#define __pyx_kp_u_Order __pyx_string_tab[117]
+#define __pyx_kp_u_Order_WhatsApp_Admin __pyx_string_tab[118]
+#define __pyx_kp_u_PR_SOCIAL_Worker_CLI __pyx_string_tab[119]
+#define __pyx_kp_u_Paket_Lisensi __pyx_string_tab[120]
+#define __pyx_kp_u_Peus_de_Paull __pyx_string_tab[121]
+#define __pyx_kp_u_REQ __pyx_string_tab[122]
+#define __pyx_kp_u_Rate_Limit_429 __pyx_string_tab[123]
+#define __pyx_kp_u_Rate_limit_PR_SOCIAL_tercapai_HT __pyx_string_tab[124]
+#define __pyx_kp_u_Respons_server_tidak_valid_HTTP __pyx_string_tab[125]
+#define __pyx_kp_u_Riwayat_Sesi __pyx_string_tab[126]
+#define __pyx_kp_u_Rp_15_000_15K __pyx_string_tab[127]
+#define __pyx_kp_u_Rp_25_000_25K __pyx_string_tab[128]
+#define __pyx_kp_u_Saldo_Aktif_Estimasi __pyx_string_tab[129]
+#define __pyx_kp_u_Saldo_Pending __pyx_string_tab[130]
+#define __pyx_kp_u_Sistem_Lisensi_Perangkat __pyx_string_tab[131]
+#define __pyx_kp_u_Social_Account_ID_Cache __pyx_string_tab[132]
+#define __pyx_kp_u_Start_Ambil_Order __pyx_string_tab[133]
+#define __pyx_kp_u_Start_Cek_Service __pyx_string_tab[134]
+#define __pyx_kp_u_Statistik_Worker __pyx_string_tab[135]
+#define __pyx_kp_u_Task_Aktif __pyx_string_tab[136]
+#define __pyx_kp_u_Tekan_Enter_untuk_kembali_ke_men __pyx_string_tab[137]
+#define __pyx_kp_u_Tugas_Selesai __pyx_string_tab[138]
+#define __pyx_kp_u_Unknown_error __pyx_string_tab[139]
+#define __pyx_kp_u_User_Agent __pyx_string_tab[140]
+#define __pyx_kp_u_WORKER_ERROR __pyx_string_tab[141]
+#define __pyx_kp_u__2 __pyx_string_tab[142]
+#define __pyx_kp_u_bold_cyan_IG_yellow __pyx_string_tab[143]
+#define __pyx_kp_u_bold_cyan_3 __pyx_string_tab[144]
+#define __pyx_kp_u_cyan_3 __pyx_string_tab[145]
+#define __pyx_kp_u_green __pyx_string_tab[146]
+#define __pyx_kp_u_green_Tahap_magenta __pyx_string_tab[147]
+#define __pyx_kp_u_magenta __pyx_string_tab[148]
+#define __pyx_kp_u_red __pyx_string_tab[149]
+#define __pyx_kp_u_yellow_Exp_green __pyx_string_tab[150]
+#define __pyx_kp_u_yellow_Runtime_green __pyx_string_tab[151]
+#define __pyx_kp_u_0 __pyx_string_tab[152]
+#define __pyx_kp_u_1 __pyx_string_tab[153]
+#define __pyx_kp_u_2 __pyx_string_tab[154]
+#define __pyx_kp_u_628XXXXXXXXXX __pyx_string_tab[155]
+#define __pyx_kp_u_bold_cyan_2 __pyx_string_tab[156]
+#define __pyx_kp_u_bold_Masukkan_License_Key_PRS_X __pyx_string_tab[157]
+#define __pyx_kp_u_bold_Masukkan_username_kamu_bol __pyx_string_tab[158]
+#define __pyx_kp_u_bold_Pilih_menu_1_2_0_bold __pyx_string_tab[159]
+#define __pyx_kp_u_bold_Pilih_paket_1_2_bold __pyx_string_tab[160]
+#define __pyx_kp_u_cyan_Atur_task_yang_ingin_dijal __pyx_string_tab[161]
+#define __pyx_kp_u_cyan_Tempel_Cookie_Instagram_cy __pyx_string_tab[162]
+#define __pyx_kp_u_cyan_Tempel_Cookie_PR_SOCIAL_at __pyx_string_tab[163]
 #define __pyx_kp_u_cyan_Memverifikasi_lisensi_ters __pyx_string_tab[164]
 #define __pyx_kp_u_dim __pyx_string_tab[165]
-#define __pyx_kp_u_green_OK_Aktivasi_berhasil_Berl __pyx_string_tab[166]
-#define __pyx_kp_u_green_OK_Cache_social_account_i __pyx_string_tab[167]
-#define __pyx_kp_u_green_OK_Kredensial_PR_SOCIAL_d __pyx_string_tab[168]
-#define __pyx_kp_u_green_OK_Pengaturan_Instagram_d __pyx_string_tab[169]
-#define __pyx_kp_u_green_OK_Pengaturan_task_disimp __pyx_string_tab[170]
-#define __pyx_kp_u_red_Paket_tidak_valid_red __pyx_string_tab[171]
-#define __pyx_kp_u_red_Perintah_tidak_dikenal __pyx_string_tab[172]
-#define __pyx_kp_u_red_API_Token_PR_SOCIAL_belum_d __pyx_string_tab[173]
-#define __pyx_kp_u_red_Gagal_menghubungi_server_li __pyx_string_tab[174]
-#define __pyx_kp_u_red_Lisensi_tidak_valid __pyx_string_tab[175]
-#define __pyx_kp_u_red_ERROR_Koneksi_gagal __pyx_string_tab[176]
-#define __pyx_kp_u_red_GAGAL __pyx_string_tab[177]
-#define __pyx_kp_u__3 __pyx_string_tab[178]
-#define __pyx_kp_u__22 __pyx_string_tab[179]
-#define __pyx_kp_u_add_note __pyx_string_tab[180]
-#define __pyx_kp_u_application_dns_json __pyx_string_tab[181]
-#define __pyx_kp_u_application_json __pyx_string_tab[182]
-#define __pyx_kp_u_bold_cyan __pyx_string_tab[183]
-#define __pyx_kp_u_bold_green __pyx_string_tab[184]
-#define __pyx_kp_u_bold_red __pyx_string_tab[185]
-#define __pyx_kp_u_bold_white __pyx_string_tab[186]
-#define __pyx_kp_u_bold_yellow __pyx_string_tab[187]
-#define __pyx_kp_u_botprsocial_botprsocial_pyx __pyx_string_tab[188]
-#define __pyx_kp_u_config_json __pyx_string_tab[189]
-#define __pyx_kp_u_debug_ig_log __pyx_string_tab[190]
-#define __pyx_kp_u_device_id_txt __pyx_string_tab[191]
-#define __pyx_kp_u_dim_cyan __pyx_string_tab[192]
-#define __pyx_kp_u_disable __pyx_string_tab[193]
-#define __pyx_kp_u_dns_google __pyx_string_tab[194]
-#define __pyx_kp_u_enable __pyx_string_tab[195]
-#define __pyx_kp_u_gc __pyx_string_tab[196]
-#define __pyx_kp_u_history_log __pyx_string_tab[197]
-#define __pyx_kp_u_https_api_pr_social_api_v1 __pyx_string_tab[198]
-#define __pyx_kp_u_https_botprsocial_license_winner_2 __pyx_string_tab[199]
-#define __pyx_kp_u_https_botprsocial_license_winner __pyx_string_tab[200]
-#define __pyx_kp_u_https_wa_me __pyx_string_tab[201]
-#define __pyx_kp_u_isenabled __pyx_string_tab[202]
-#define __pyx_kp_u_license_json __pyx_string_tab[203]
-#define __pyx_kp_u_requests_Response __pyx_string_tab[204]
-#define __pyx_kp_u_ro_serialno __pyx_string_tab[205]
-#define __pyx_kp_u_s_2 __pyx_string_tab[206]
-#define __pyx_kp_u_termux_open_url __pyx_string_tab[207]
-#define __pyx_kp_u_termux_wake_lock __pyx_string_tab[208]
-#define __pyx_kp_u_termux_wake_unlock __pyx_string_tab[209]
-#define __pyx_kp_u_utf_8 __pyx_string_tab[210]
-#define __pyx_kp_u__9 __pyx_string_tab[211]
-#define __pyx_kp_u__6 __pyx_string_tab[212]
-#define __pyx_n_u_lambda __pyx_string_tab[213]
-#define __pyx_n_u_ADMIN_WA_NUMBER __pyx_string_tab[214]
-#define __pyx_n_u_APP_NAME __pyx_string_tab[215]
-#define __pyx_n_u_APP_VERSION __pyx_string_tab[216]
-#define __pyx_n_u_AUTHOR_NAME __pyx_string_tab[217]
-#define __pyx_n_u_Accept __pyx_string_tab[218]
-#define __pyx_n_u_AccountConflictError __pyx_string_tab[219]
-#define __pyx_n_u_Answer __pyx_string_tab[220]
-#define __pyx_n_u_Any __pyx_string_tab[221]
-#define __pyx_n_u_BASE_DIR __pyx_string_tab[222]
-#define __pyx_n_u_BOT_APP_NAME __pyx_string_tab[223]
-#define __pyx_n_u_BOT_AUTHOR __pyx_string_tab[224]
-#define __pyx_n_u_BotConfig __pyx_string_tab[225]
-#define __pyx_n_u_BotConfig_lambda __pyx_string_tab[226]
-#define __pyx_n_u_COMMANDS __pyx_string_tab[227]
-#define __pyx_n_u_CONFIG_FILE __pyx_string_tab[228]
-#define __pyx_n_u_Connection __pyx_string_tab[229]
-#define __pyx_n_u_Console __pyx_string_tab[230]
-#define __pyx_n_u_DATA_DIR __pyx_string_tab[231]
-#define __pyx_n_u_DEBUG_LOG __pyx_string_tab[232]
-#define __pyx_n_u_DEFAULT_REQUEST_URL __pyx_string_tab[233]
-#define __pyx_n_u_DEFAULT_VERIFY_URL __pyx_string_tab[234]
-#define __pyx_n_u_DEVICE_ID_FILE __pyx_string_tab[235]
-#define __pyx_n_u_DEVNULL __pyx_string_tab[236]
-#define __pyx_n_u_Dict __pyx_string_tab[237]
-#define __pyx_n_u_Durasi __pyx_string_tab[238]
-#define __pyx_n_u_FIREBASE_REQUEST_URL __pyx_string_tab[239]
-#define __pyx_n_u_FIREBASE_VERIFY_URL __pyx_string_tab[240]
-#define __pyx_n_u_Field __pyx_string_tab[241]
-#define __pyx_n_u_GET __pyx_string_tab[242]
-#define __pyx_n_u_Guard_2 __pyx_string_tab[243]
-#define __pyx_n_u_HISTORY_LOG __pyx_string_tab[244]
-#define __pyx_n_u_HTTPConnection __pyx_string_tab[245]
-#define __pyx_n_u_HTTPSConnection __pyx_string_tab[246]
-#define __pyx_n_u_Harga __pyx_string_tab[247]
-#define __pyx_n_u_Host __pyx_string_tab[248]
-#define __pyx_n_u_Idle __pyx_string_tab[249]
-#define __pyx_n_u_J4useragent __pyx_string_tab[250]
-#define __pyx_n_u_Keluar __pyx_string_tab[251]
-#define __pyx_n_u_Keterangan __pyx_string_tab[252]
-#define __pyx_n_u_Kode __pyx_string_tab[253]
-#define __pyx_n_u_Kosong __pyx_string_tab[254]
-#define __pyx_n_u_LICENSE_FILE __pyx_string_tab[255]
-#define __pyx_n_u_LICENSE_PACKAGES __pyx_string_tab[256]
-#define __pyx_n_u_Layout __pyx_string_tab[257]
-#define __pyx_n_u_LicenseClient __pyx_string_tab[258]
-#define __pyx_n_u_LicenseClient___init __pyx_string_tab[259]
-#define __pyx_n_u_LicenseClient__post_with_doh_fal __pyx_string_tab[260]
-#define __pyx_n_u_LicenseClient_create_order_reque __pyx_string_tab[261]
-#define __pyx_n_u_LicenseClient_verify __pyx_string_tab[262]
-#define __pyx_n_u_List __pyx_string_tab[263]
-#define __pyx_n_u_Live __pyx_string_tab[264]
-#define __pyx_n_u_Metrik __pyx_string_tab[265]
-#define __pyx_n_u_Nilai __pyx_string_tab[266]
-#define __pyx_n_u_None __pyx_string_tab[267]
-#define __pyx_n_u_Optional __pyx_string_tab[268]
-#define __pyx_n_u_POST __pyx_string_tab[269]
-#define __pyx_n_u_PREFIX __pyx_string_tab[270]
-#define __pyx_n_u_PRSOCIAL_API_BASE __pyx_string_tab[271]
-#define __pyx_n_u_PRSocialWorkerClient __pyx_string_tab[272]
-#define __pyx_n_u_PRSocialWorkerClient___init __pyx_string_tab[273]
-#define __pyx_n_u_PRSocialWorkerClient__check_resp __pyx_string_tab[274]
-#define __pyx_n_u_PRSocialWorkerClient_get_orders_2 __pyx_string_tab[275]
-#define __pyx_n_u_PRSocialWorkerClient_get_orders __pyx_string_tab[276]
-#define __pyx_n_u_PRSocialWorkerClient_get_service __pyx_string_tab[277]
-#define __pyx_n_u_PRSocialWorkerClient_health __pyx_string_tab[278]
-#define __pyx_n_u_PRSocialWorkerClient_report_orde __pyx_string_tab[279]
-#define __pyx_n_u_PRSocialWorkerClient_take_orders __pyx_string_tab[280]
-#define __pyx_n_u_Panel __pyx_string_tab[281]
-#define __pyx_n_u_Path __pyx_string_tab[282]
-#define __pyx_n_u_Perintah __pyx_string_tab[283]
-#define __pyx_n_u_PromptSession __pyx_string_tab[284]
-#define __pyx_n_u_ROUNDED __pyx_string_tab[285]
-#define __pyx_n_u_RateLimitError __pyx_string_tab[286]
-#define __pyx_n_u_RequestException __pyx_string_tab[287]
-#define __pyx_n_u_SIMPLE __pyx_string_tab[288]
-#define __pyx_n_u_SIMPLE_HEAVY __pyx_string_tab[289]
-#define __pyx_n_u_Session __pyx_string_tab[290]
-#define __pyx_n_u_Status __pyx_string_tab[291]
-#define __pyx_n_u_TERMUX_VERSION __pyx_string_tab[292]
-#define __pyx_n_u_Table __pyx_string_tab[293]
-#define __pyx_n_u_Tersimpan __pyx_string_tab[294]
-#define __pyx_n_u_Text __pyx_string_tab[295]
-#define __pyx_n_u_USER __pyx_string_tab[296]
-#define __pyx_n_u_Verifikasi __pyx_string_tab[297]
-#define __pyx_n_u_Versi __pyx_string_tab[298]
-#define __pyx_n_u_WordCompleter __pyx_string_tab[299]
-#define __pyx_n_u_WorkerStats __pyx_string_tab[300]
-#define __pyx_n_u_WorkerStats_log __pyx_string_tab[301]
-#define __pyx_n_u_WorkerStats_runtime __pyx_string_tab[302]
-#define __pyx_n_u_DOH_IP_CACHE __pyx_string_tab[303]
-#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[304]
-#define __pyx_n_u_annotate __pyx_string_tab[305]
-#define __pyx_n_u_annotations __pyx_string_tab[306]
-#define __pyx_n_u_dataclass_fields __pyx_string_tab[307]
-#define __pyx_n_u_doc __pyx_string_tab[308]
-#define __pyx_n_u_enter __pyx_string_tab[309]
-#define __pyx_n_u_exit __pyx_string_tab[310]
-#define __pyx_n_u_func __pyx_string_tab[311]
-#define __pyx_n_u_init __pyx_string_tab[312]
-#define __pyx_n_u_main __pyx_string_tab[313]
-#define __pyx_n_u_metaclass __pyx_string_tab[314]
-#define __pyx_n_u_module __pyx_string_tab[315]
-#define __pyx_n_u_mro_entries __pyx_string_tab[316]
-#define __pyx_n_u_name_2 __pyx_string_tab[317]
-#define __pyx_n_u_prepare __pyx_string_tab[318]
-#define __pyx_n_u_qualname __pyx_string_tab[319]
-#define __pyx_n_u_test __pyx_string_tab[320]
-#define __pyx_n_u_append_log __pyx_string_tab[321]
-#define __pyx_n_u_check_response __pyx_string_tab[322]
-#define __pyx_n_u_clear_screen __pyx_string_tab[323]
-#define __pyx_n_u_ensure_data_dir __pyx_string_tab[324]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[325]
-#define __pyx_n_u_is_termux __pyx_string_tab[326]
-#define __pyx_n_u_native_checksum __pyx_string_tab[327]
-#define __pyx_n_u_native_guard_tag __pyx_string_tab[328]
-#define __pyx_n_u_native_verify_pair __pyx_string_tab[329]
-#define __pyx_n_u_now_str __pyx_string_tab[330]
-#define __pyx_n_u_post_json_via_doh __pyx_string_tab[331]
-#define __pyx_n_u_post_with_doh_fallback __pyx_string_tab[332]
-#define __pyx_n_u_random_ua __pyx_string_tab[333]
-#define __pyx_n_u_resolve_doh_ipv4 __pyx_string_tab[334]
-#define __pyx_n_u_wake_lock __pyx_string_tab[335]
-#define __pyx_n_u_a __pyx_string_tab[336]
-#define __pyx_n_u_action_2 __pyx_string_tab[337]
-#define __pyx_n_u_active_actions __pyx_string_tab[338]
-#define __pyx_n_u_active_balance __pyx_string_tab[339]
-#define __pyx_n_u_add_column __pyx_string_tab[340]
-#define __pyx_n_u_add_row __pyx_string_tab[341]
-#define __pyx_n_u_android __pyx_string_tab[342]
-#define __pyx_n_u_ans __pyx_string_tab[343]
-#define __pyx_n_u_api_token __pyx_string_tab[344]
-#define __pyx_n_u_app_version __pyx_string_tab[345]
-#define __pyx_n_u_append __pyx_string_tab[346]
-#define __pyx_n_u_asdict __pyx_string_tab[347]
-#define __pyx_n_u_assemble __pyx_string_tab[348]
-#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[349]
-#define __pyx_n_u_available __pyx_string_tab[350]
-#define __pyx_n_u_base_url __pyx_string_tab[351]
-#define __pyx_n_u_blue __pyx_string_tab[352]
-#define __pyx_n_u_body __pyx_string_tab[353]
-#define __pyx_n_u_bool __pyx_string_tab[354]
-#define __pyx_n_u_border_style __pyx_string_tab[355]
-#define __pyx_n_u_botprsocial __pyx_string_tab[356]
-#define __pyx_n_u_box __pyx_string_tab[357]
-#define __pyx_n_u_build_dashboard __pyx_string_tab[358]
-#define __pyx_n_u_build_dashboard_locals_genexpr __pyx_string_tab[359]
-#define __pyx_n_u_cached __pyx_string_tab[360]
-#define __pyx_n_u_capitalize __pyx_string_tab[361]
-#define __pyx_n_u_cfg __pyx_string_tab[362]
-#define __pyx_n_u_check __pyx_string_tab[363]
-#define __pyx_n_u_check_output __pyx_string_tab[364]
-#define __pyx_n_u_choice __pyx_string_tab[365]
-#define __pyx_n_u_clear __pyx_string_tab[366]
-#define __pyx_n_u_client __pyx_string_tab[367]
-#define __pyx_n_u_cline_in_traceback __pyx_string_tab[368]
-#define __pyx_n_u_close __pyx_string_tab[369]
-#define __pyx_n_u_cls __pyx_string_tab[370]
-#define __pyx_n_u_cmd __pyx_string_tab[371]
-#define __pyx_n_u_cmd_check __pyx_string_tab[372]
-#define __pyx_n_u_cmd_info __pyx_string_tab[373]
-#define __pyx_n_u_cmd_info_locals_genexpr __pyx_string_tab[374]
-#define __pyx_n_u_cmd_reig __pyx_string_tab[375]
-#define __pyx_n_u_cmd_relog __pyx_string_tab[376]
-#define __pyx_n_u_cmd_reset __pyx_string_tab[377]
-#define __pyx_n_u_cmd_set __pyx_string_tab[378]
-#define __pyx_n_u_cmd_start __pyx_string_tab[379]
-#define __pyx_n_u_code __pyx_string_tab[380]
-#define __pyx_n_u_comment __pyx_string_tab[381]
-#define __pyx_n_u_completed __pyx_string_tab[382]
-#define __pyx_n_u_completer __pyx_string_tab[383]
-#define __pyx_n_u_conn __pyx_string_tab[384]
-#define __pyx_n_u_connect_host __pyx_string_tab[385]
-#define __pyx_n_u_console __pyx_string_tab[386]
-#define __pyx_n_u_context __pyx_string_tab[387]
-#define __pyx_n_u_cookie __pyx_string_tab[388]
-#define __pyx_n_u_create_connection __pyx_string_tab[389]
-#define __pyx_n_u_create_default_context __pyx_string_tab[390]
-#define __pyx_n_u_create_order_request __pyx_string_tab[391]
-#define __pyx_n_u_ct __pyx_string_tab[392]
-#define __pyx_n_u_ctx __pyx_string_tab[393]
-#define __pyx_n_u_curr __pyx_string_tab[394]
-#define __pyx_n_u_cwd __pyx_string_tab[395]
-#define __pyx_n_u_cyan __pyx_string_tab[396]
-#define __pyx_n_u_d_max __pyx_string_tab[397]
-#define __pyx_n_u_d_min __pyx_string_tab[398]
-#define __pyx_n_u_data __pyx_string_tab[399]
-#define __pyx_n_u_dataclass __pyx_string_tab[400]
-#define __pyx_n_u_dataclasses __pyx_string_tab[401]
-#define __pyx_n_u_datetime __pyx_string_tab[402]
-#define __pyx_n_u_days __pyx_string_tab[403]
-#define __pyx_n_u_decode __pyx_string_tab[404]
-#define __pyx_n_u_default_factory __pyx_string_tab[405]
-#define __pyx_n_u_delay __pyx_string_tab[406]
-#define __pyx_n_u_device_id __pyx_string_tab[407]
-#define __pyx_n_u_digest __pyx_string_tab[408]
-#define __pyx_n_u_doh_servers __pyx_string_tab[409]
-#define __pyx_n_u_dumps __pyx_string_tab[410]
-#define __pyx_n_u_elapsed __pyx_string_tab[411]
-#define __pyx_n_u_enable __pyx_string_tab[412]
-#define __pyx_n_u_enabled_tasks __pyx_string_tab[413]
-#define __pyx_n_u_encode __pyx_string_tab[414]
-#define __pyx_n_u_encoding __pyx_string_tab[415]
-#define __pyx_n_u_endheaders __pyx_string_tab[416]
-#define __pyx_n_u_ensure_license __pyx_string_tab[417]
-#define __pyx_n_u_environ __pyx_string_tab[418]
-#define __pyx_n_u_errors __pyx_string_tab[419]
-#define __pyx_n_u_events_text __pyx_string_tab[420]
-#define __pyx_n_u_exc __pyx_string_tab[421]
-#define __pyx_n_u_execute_task_hook __pyx_string_tab[422]
-#define __pyx_n_u_exist_ok __pyx_string_tab[423]
-#define __pyx_n_u_exit_2 __pyx_string_tab[424]
-#define __pyx_n_u_expand __pyx_string_tab[425]
-#define __pyx_n_u_expires_at __pyx_string_tab[426]
-#define __pyx_n_u_f __pyx_string_tab[427]
-#define __pyx_n_u_failed __pyx_string_tab[428]
-#define __pyx_n_u_field __pyx_string_tab[429]
-#define __pyx_n_u_float __pyx_string_tab[430]
-#define __pyx_n_u_fn __pyx_string_tab[431]
-#define __pyx_n_u_fn_name __pyx_string_tab[432]
-#define __pyx_n_u_follow __pyx_string_tab[433]
-#define __pyx_n_u_footer __pyx_string_tab[434]
-#define __pyx_n_u_genexpr __pyx_string_tab[435]
-#define __pyx_n_u_get __pyx_string_tab[436]
-#define __pyx_n_u_get_device_id __pyx_string_tab[437]
-#define __pyx_n_u_get_orders __pyx_string_tab[438]
-#define __pyx_n_u_get_services __pyx_string_tab[439]
-#define __pyx_n_u_get_user_agent __pyx_string_tab[440]
-#define __pyx_n_u_getenv __pyx_string_tab[441]
-#define __pyx_n_u_getnode __pyx_string_tab[442]
-#define __pyx_n_u_getprop __pyx_string_tab[443]
-#define __pyx_n_u_getresponse __pyx_string_tab[444]
-#define __pyx_n_u_green_2 __pyx_string_tab[445]
-#define __pyx_n_u_guard __pyx_string_tab[446]
-#define __pyx_n_u_h_native __pyx_string_tab[447]
-#define __pyx_n_u_hashlib __pyx_string_tab[448]
-#define __pyx_n_u_header __pyx_string_tab[449]
-#define __pyx_n_u_header_style __pyx_string_tab[450]
-#define __pyx_n_u_header_text __pyx_string_tab[451]
-#define __pyx_n_u_headers __pyx_string_tab[452]
-#define __pyx_n_u_health_2 __pyx_string_tab[453]
-#define __pyx_n_u_hex __pyx_string_tab[454]
-#define __pyx_n_u_hexdigest __pyx_string_tab[455]
-#define __pyx_n_u_host_hdr __pyx_string_tab[456]
-#define __pyx_n_u_hostname __pyx_string_tab[457]
-#define __pyx_n_u_hrs __pyx_string_tab[458]
-#define __pyx_n_u_http __pyx_string_tab[459]
-#define __pyx_n_u_http_client __pyx_string_tab[460]
-#define __pyx_n_u_https __pyx_string_tab[461]
-#define __pyx_n_u_i __pyx_string_tab[462]
-#define __pyx_n_u_ig_cookie __pyx_string_tab[463]
-#define __pyx_n_u_ig_username __pyx_string_tab[464]
-#define __pyx_n_u_ignore __pyx_string_tab[465]
-#define __pyx_n_u_ignore_case __pyx_string_tab[466]
-#define __pyx_n_u_indent __pyx_string_tab[467]
-#define __pyx_n_u_info __pyx_string_tab[468]
-#define __pyx_n_u_input __pyx_string_tab[469]
-#define __pyx_n_u_instagram __pyx_string_tab[470]
-#define __pyx_n_u_int __pyx_string_tab[471]
-#define __pyx_n_u_ip __pyx_string_tab[472]
-#define __pyx_n_u_is_file __pyx_string_tab[473]
-#define __pyx_n_u_isdigit __pyx_string_tab[474]
-#define __pyx_n_u_items __pyx_string_tab[475]
-#define __pyx_n_u_json __pyx_string_tab[476]
-#define __pyx_n_u_justify __pyx_string_tab[477]
-#define __pyx_n_u_k __pyx_string_tab[478]
-#define __pyx_n_u_key __pyx_string_tab[479]
-#define __pyx_n_u_label __pyx_string_tab[480]
-#define __pyx_n_u_layout __pyx_string_tab[481]
-#define __pyx_n_u_lic_client __pyx_string_tab[482]
-#define __pyx_n_u_license_info __pyx_string_tab[483]
-#define __pyx_n_u_license_key __pyx_string_tab[484]
-#define __pyx_n_u_like __pyx_string_tab[485]
-#define __pyx_n_u_line __pyx_string_tab[486]
-#define __pyx_n_u_lines __pyx_string_tab[487]
-#define __pyx_n_u_live __pyx_string_tab[488]
-#define __pyx_n_u_load_config __pyx_string_tab[489]
-#define __pyx_n_u_load_saved_license __pyx_string_tab[490]
-#define __pyx_n_u_loads __pyx_string_tab[491]
-#define __pyx_n_u_log __pyx_string_tab[492]
-#define __pyx_n_u_lower __pyx_string_tab[493]
-#define __pyx_n_u_lstrip __pyx_string_tab[494]
-#define __pyx_n_u_machine __pyx_string_tab[495]
-#define __pyx_n_u_main_2 __pyx_string_tab[496]
-#define __pyx_n_u_max_delay __pyx_string_tab[497]
-#define __pyx_n_u_menu __pyx_string_tab[498]
-#define __pyx_n_u_message __pyx_string_tab[499]
-#define __pyx_n_u_metrics __pyx_string_tab[500]
-#define __pyx_n_u_min_delay __pyx_string_tab[501]
-#define __pyx_n_u_mins __pyx_string_tab[502]
-#define __pyx_n_u_mkdir __pyx_string_tab[503]
-#define __pyx_n_u_msg __pyx_string_tab[504]
-#define __pyx_n_u_n __pyx_string_tab[505]
-#define __pyx_n_u_name __pyx_string_tab[506]
-#define __pyx_n_u_next __pyx_string_tab[507]
-#define __pyx_n_u_no __pyx_string_tab[508]
-#define __pyx_n_u_node __pyx_string_tab[509]
-#define __pyx_n_u_now __pyx_string_tab[510]
-#define __pyx_n_u_nt __pyx_string_tab[511]
-#define __pyx_n_u_ok __pyx_string_tab[512]
-#define __pyx_n_u_open __pyx_string_tab[513]
-#define __pyx_n_u_order __pyx_string_tab[514]
-#define __pyx_n_u_order_id __pyx_string_tab[515]
-#define __pyx_n_u_order_ids __pyx_string_tab[516]
-#define __pyx_n_u_orders __pyx_string_tab[517]
-#define __pyx_n_u_os __pyx_string_tab[518]
-#define __pyx_n_u_panel __pyx_string_tab[519]
-#define __pyx_n_u_params __pyx_string_tab[520]
-#define __pyx_n_u_parents __pyx_string_tab[521]
-#define __pyx_n_u_parse __pyx_string_tab[522]
-#define __pyx_n_u_parsed __pyx_string_tab[523]
-#define __pyx_n_u_parts __pyx_string_tab[524]
-#define __pyx_n_u_path __pyx_string_tab[525]
-#define __pyx_n_u_pathlib __pyx_string_tab[526]
-#define __pyx_n_u_payload __pyx_string_tab[527]
-#define __pyx_n_u_pending_balance __pyx_string_tab[528]
-#define __pyx_n_u_pkg __pyx_string_tab[529]
-#define __pyx_n_u_pkg_code __pyx_string_tab[530]
-#define __pyx_n_u_platform __pyx_string_tab[531]
-#define __pyx_n_u_pop __pyx_string_tab[532]
-#define __pyx_n_u_port __pyx_string_tab[533]
-#define __pyx_n_u_post __pyx_string_tab[534]
-#define __pyx_n_u_price __pyx_string_tab[535]
-#define __pyx_n_u_print __pyx_string_tab[536]
-#define __pyx_n_u_print_menu_banner __pyx_string_tab[537]
-#define __pyx_n_u_prompt __pyx_string_tab[538]
-#define __pyx_n_u_prompt_toolkit __pyx_string_tab[539]
-#define __pyx_n_u_prompt_toolkit_completion __pyx_string_tab[540]
-#define __pyx_n_u_prop __pyx_string_tab[541]
-#define __pyx_n_u_prsocial_api_token __pyx_string_tab[542]
-#define __pyx_n_u_prsocial_cookie __pyx_string_tab[543]
-#define __pyx_n_u_putheader __pyx_string_tab[544]
-#define __pyx_n_u_putrequest __pyx_string_tab[545]
-#define __pyx_n_u_query __pyx_string_tab[546]
-#define __pyx_n_u_quote __pyx_string_tab[547]
-#define __pyx_n_u_raise_for_status __pyx_string_tab[548]
-#define __pyx_n_u_randint __pyx_string_tab[549]
-#define __pyx_n_u_random __pyx_string_tab[550]
-#define __pyx_n_u_rate_limits __pyx_string_tab[551]
-#define __pyx_n_u_ratio __pyx_string_tab[552]
-#define __pyx_n_u_raw __pyx_string_tab[553]
-#define __pyx_n_u_raw_sock __pyx_string_tab[554]
-#define __pyx_n_u_raw_text __pyx_string_tab[555]
-#define __pyx_n_u_read __pyx_string_tab[556]
-#define __pyx_n_u_read_text __pyx_string_tab[557]
-#define __pyx_n_u_recent_events __pyx_string_tab[558]
-#define __pyx_n_u_refresh_per_second __pyx_string_tab[559]
-#define __pyx_n_u_reig __pyx_string_tab[560]
-#define __pyx_n_u_relog __pyx_string_tab[561]
-#define __pyx_n_u_rem __pyx_string_tab[562]
-#define __pyx_n_u_report_order __pyx_string_tab[563]
-#define __pyx_n_u_req_id __pyx_string_tab[564]
-#define __pyx_n_u_request __pyx_string_tab[565]
-#define __pyx_n_u_request_id __pyx_string_tab[566]
-#define __pyx_n_u_request_url __pyx_string_tab[567]
-#define __pyx_n_u_requests __pyx_string_tab[568]
-#define __pyx_n_u_res __pyx_string_tab[569]
-#define __pyx_n_u_reset __pyx_string_tab[570]
-#define __pyx_n_u_resp __pyx_string_tab[571]
-#define __pyx_n_u_return __pyx_string_tab[572]
-#define __pyx_n_u_reward __pyx_string_tab[573]
-#define __pyx_n_u_rich __pyx_string_tab[574]
-#define __pyx_n_u_rich_console __pyx_string_tab[575]
-#define __pyx_n_u_rich_layout __pyx_string_tab[576]
-#define __pyx_n_u_rich_live __pyx_string_tab[577]
-#define __pyx_n_u_rich_panel __pyx_string_tab[578]
-#define __pyx_n_u_rich_table __pyx_string_tab[579]
-#define __pyx_n_u_rich_text __pyx_string_tab[580]
-#define __pyx_n_u_right __pyx_string_tab[581]
-#define __pyx_n_u_rstrip __pyx_string_tab[582]
-#define __pyx_n_u_run __pyx_string_tab[583]
-#define __pyx_n_u_runtime __pyx_string_tab[584]
-#define __pyx_n_u_s __pyx_string_tab[585]
-#define __pyx_n_u_save_config __pyx_string_tab[586]
-#define __pyx_n_u_save_license __pyx_string_tab[587]
-#define __pyx_n_u_saved __pyx_string_tab[588]
-#define __pyx_n_u_scheme __pyx_string_tab[589]
-#define __pyx_n_u_secs __pyx_string_tab[590]
-#define __pyx_n_u_self __pyx_string_tab[591]
-#define __pyx_n_u_send __pyx_string_tab[592]
-#define __pyx_n_u_server_hostname __pyx_string_tab[593]
-#define __pyx_n_u_service_id __pyx_string_tab[594]
-#define __pyx_n_u_service_ids __pyx_string_tab[595]
-#define __pyx_n_u_services_2 __pyx_string_tab[596]
-#define __pyx_n_u_session __pyx_string_tab[597]
-#define __pyx_n_u_set __pyx_string_tab[598]
-#define __pyx_n_u_setdefault __pyx_string_tab[599]
-#define __pyx_n_u_sha256 __pyx_string_tab[600]
-#define __pyx_n_u_show_header __pyx_string_tab[601]
-#define __pyx_n_u_shutil __pyx_string_tab[602]
-#define __pyx_n_u_size __pyx_string_tab[603]
-#define __pyx_n_u_skip_accept_encoding __pyx_string_tab[604]
-#define __pyx_n_u_skip_host __pyx_string_tab[605]
-#define __pyx_n_u_sleep __pyx_string_tab[606]
-#define __pyx_n_u_social_account_id __pyx_string_tab[607]
-#define __pyx_n_u_sock __pyx_string_tab[608]
-#define __pyx_n_u_socket __pyx_string_tab[609]
-#define __pyx_n_u_split_column __pyx_string_tab[610]
-#define __pyx_n_u_splitlines __pyx_string_tab[611]
-#define __pyx_n_u_ssl __pyx_string_tab[612]
-#define __pyx_n_u_stage __pyx_string_tab[613]
-#define __pyx_n_u_start __pyx_string_tab[614]
-#define __pyx_n_u_started_at __pyx_string_tab[615]
-#define __pyx_n_u_startswith __pyx_string_tab[616]
-#define __pyx_n_u_staticmethod __pyx_string_tab[617]
-#define __pyx_n_u_stats __pyx_string_tab[618]
-#define __pyx_n_u_status __pyx_string_tab[619]
-#define __pyx_n_u_status_code __pyx_string_tab[620]
-#define __pyx_n_u_stderr __pyx_string_tab[621]
-#define __pyx_n_u_stdout __pyx_string_tab[622]
-#define __pyx_n_u_str __pyx_string_tab[623]
-#define __pyx_n_u_strftime __pyx_string_tab[624]
-#define __pyx_n_u_strip __pyx_string_tab[625]
-#define __pyx_n_u_style __pyx_string_tab[626]
-#define __pyx_n_u_subprocess __pyx_string_tab[627]
-#define __pyx_n_u_sys __pyx_string_tab[628]
-#define __pyx_n_u_system __pyx_string_tab[629]
-#define __pyx_n_u_table __pyx_string_tab[630]
-#define __pyx_n_u_take_orders __pyx_string_tab[631]
-#define __pyx_n_u_target_services __pyx_string_tab[632]
-#define __pyx_n_u_task __pyx_string_tab[633]
-#define __pyx_n_u_text __pyx_string_tab[634]
-#define __pyx_n_u_throw __pyx_string_tab[635]
-#define __pyx_n_u_time __pyx_string_tab[636]
-#define __pyx_n_u_timeout __pyx_string_tab[637]
-#define __pyx_n_u_timezone __pyx_string_tab[638]
-#define __pyx_n_u_title __pyx_string_tab[639]
-#define __pyx_n_u_tls_sock __pyx_string_tab[640]
-#define __pyx_n_u_token __pyx_string_tab[641]
-#define __pyx_n_u_tuple __pyx_string_tab[642]
-#define __pyx_n_u_type __pyx_string_tab[643]
-#define __pyx_n_u_typing __pyx_string_tab[644]
-#define __pyx_n_u_ua __pyx_string_tab[645]
-#define __pyx_n_u_update __pyx_string_tab[646]
-#define __pyx_n_u_upper __pyx_string_tab[647]
-#define __pyx_n_u_url __pyx_string_tab[648]
-#define __pyx_n_u_urllib __pyx_string_tab[649]
-#define __pyx_n_u_urllib_parse __pyx_string_tab[650]
-#define __pyx_n_u_urlparse __pyx_string_tab[651]
-#define __pyx_n_u_user __pyx_string_tab[652]
-#define __pyx_n_u_user_agent __pyx_string_tab[653]
-#define __pyx_n_u_username __pyx_string_tab[654]
-#define __pyx_n_u_uuid __pyx_string_tab[655]
-#define __pyx_n_u_uuid4 __pyx_string_tab[656]
-#define __pyx_n_u_v_2 __pyx_string_tab[657]
-#define __pyx_n_u_val __pyx_string_tab[658]
-#define __pyx_n_u_valid __pyx_string_tab[659]
-#define __pyx_n_u_value __pyx_string_tab[660]
-#define __pyx_n_u_values __pyx_string_tab[661]
-#define __pyx_n_u_verify __pyx_string_tab[662]
-#define __pyx_n_u_verify_url __pyx_string_tab[663]
-#define __pyx_n_u_wa_url __pyx_string_tab[664]
-#define __pyx_n_u_webbrowser __pyx_string_tab[665]
-#define __pyx_n_u_which __pyx_string_tab[666]
-#define __pyx_n_u_white __pyx_string_tab[667]
-#define __pyx_n_u_width __pyx_string_tab[668]
-#define __pyx_n_u_worker __pyx_string_tab[669]
-#define __pyx_n_u_wrap_socket __pyx_string_tab[670]
-#define __pyx_n_u_write __pyx_string_tab[671]
-#define __pyx_n_u_write_text __pyx_string_tab[672]
-#define __pyx_n_u_y __pyx_string_tab[673]
-#define __pyx_n_u_yellow __pyx_string_tab[674]
-#define __pyx_n_u_yes __pyx_string_tab[675]
-#define __pyx_kp_b_iso88591_9BgQiwa __pyx_string_tab[676]
-#define __pyx_kp_b_iso88591_a_Q_a_a_Q_Qk_Qj_A_m1Ja_4F_F_4s __pyx_string_tab[677]
-#define __pyx_kp_b_iso88591_x_q_t_Q_A_vV1A_d_1F_WJjX __pyx_string_tab[678]
-#define __pyx_kp_b_iso88591_A_4A_4_Cq_4_Cq_aq_4_Cq_a_0__AT_b __pyx_string_tab[679]
-#define __pyx_kp_b_iso88591_6 __pyx_string_tab[680]
-#define __pyx_kp_b_iso88591__24 __pyx_string_tab[681]
-#define __pyx_kp_b_iso88591_1_3 __pyx_string_tab[682]
-#define __pyx_kp_b_iso88591_A __pyx_string_tab[683]
-#define __pyx_kp_b_iso88591_q_6_81_wc_t1Kq_gV1E_Qj_b_a_4t5 __pyx_string_tab[684]
-#define __pyx_kp_b_iso88591_84r_1 __pyx_string_tab[685]
-#define __pyx_kp_b_iso88591_wfA_A_q_q_WF_bbc_q_q_6 __pyx_string_tab[686]
-#define __pyx_kp_b_iso88591_Fha_E_4D_RS_AYfA_AZvQ_1_A_q_T_C __pyx_string_tab[687]
-#define __pyx_kp_b_iso88591_1_xr_7Gq_4xq_D_9HKr_1_6_q_E_L_g __pyx_string_tab[688]
-#define __pyx_kp_b_iso88591_A_q_6 __pyx_string_tab[689]
-#define __pyx_kp_b_iso88591_G6_dde_q_WF_bbc_q_a_q_6 __pyx_string_tab[690]
-#define __pyx_kp_b_iso88591_q_t3a_vQa_Kq_Qa_aq_X_PPSS_ggh_Y __pyx_string_tab[691]
-#define __pyx_kp_b_iso88591_A_7_Kq_4A_iq_xq_A_z_uD_q __pyx_string_tab[692]
-#define __pyx_kp_b_iso88591_A_Cr_ES_RVVWWaab __pyx_string_tab[693]
-#define __pyx_kp_b_iso88591_Q_A_t_ha_y_d_Jay_y_1Cr_S_S_c_Bc __pyx_string_tab[694]
-#define __pyx_kp_b_iso88591_1_A_4vQfAV7_iq __pyx_string_tab[695]
-#define __pyx_kp_b_iso88591_oXQ_auI_V1Cq_a __pyx_string_tab[696]
-#define __pyx_kp_b_iso88591_q_gQk_6_Ja __pyx_string_tab[697]
-#define __pyx_kp_b_iso88591_q_A_XQ_z_86_1_1_A_q_Q_1D_axq_az __pyx_string_tab[698]
-#define __pyx_kp_b_iso88591_A_1D_avWD __pyx_string_tab[699]
-#define __pyx_kp_b_iso88591_22IIYYZ_V1_q_auJe1_auHF_auJe1_Q __pyx_string_tab[700]
-#define __pyx_kp_b_iso88591_F_86 __pyx_string_tab[701]
-#define __pyx_kp_b_iso88591_5XQ_a_vT_d_1_vQa_q_Q_6a_s_aq_1 __pyx_string_tab[702]
-#define __pyx_kp_b_iso88591_A_t_xq_q_t6_j_q __pyx_string_tab[703]
-#define __pyx_kp_b_iso88591_N_Fe9Taab_V6_1_vZs_6_t7_6_s_vQ __pyx_string_tab[704]
-#define __pyx_kp_b_iso88591_0_q_1E_Q6J_5PTTUUV_1 __pyx_string_tab[705]
-#define __pyx_kp_b_iso88591_a_9G1A_gQa_4q_A __pyx_string_tab[706]
-#define __pyx_kp_b_iso88591_Yl_y_1_AQ_avV6_Na_q_fF_Oq_A_fL __pyx_string_tab[707]
-#define __pyx_kp_b_iso88591_44Gq_5_S_V_1L_nF_1N_6_Q_Q_t1N_1 __pyx_string_tab[708]
-#define __pyx_kp_b_iso88591_T_81E_AQ __pyx_string_tab[709]
-#define __pyx_kp_b_iso88591_xq_s_84r_N_T_r_1M __pyx_string_tab[710]
-#define __pyx_kp_b_iso88591_t84q_4_81_Q_t5 __pyx_string_tab[711]
-#define __pyx_kp_b_iso88591_Qd_s_D_V6_1_gV1E_r_V1D_at1 __pyx_string_tab[712]
-#define __pyx_kp_b_iso88591_1_q_G1_L_q_Kxxq_HHG2_Q __pyx_string_tab[713]
-#define __pyx_kp_b_iso88591_a_4t4q_AQ_t84q_at1_M_T_A_AQ_t5 __pyx_string_tab[714]
-#define __pyx_kp_b_iso88591_2_4_a_IWKq_fBfA_1_a_AT_iW___4vQ __pyx_string_tab[715]
-#define __pyx_kp_b_iso88591_6_J_PQ_N_O1_F_A_Kxxq_HHG2_4u_LA __pyx_string_tab[716]
-#define __pyx_kp_b_iso88591_U_2H_t85_at1_M_T_j_A_AQ_t5 __pyx_string_tab[717]
-#define __pyx_kp_b_iso88591_1_t85_at1_M_T_q_A_AQ_t5 __pyx_string_tab[718]
-#define __pyx_kp_b_iso88591_nA_t84q_at1_T_Q_s_t1_A_AQ_t5_az __pyx_string_tab[719]
-#define __pyx_kp_b_iso88591_9I_R___4xuAU_y_IQ_XT_2_wc_6_Ct5 __pyx_string_tab[720]
-#define __pyx_kp_b_iso88591_8H_PQ_q_F_D_F_A_9HA_q __pyx_string_tab[721]
+#define __pyx_kp_u_green_OK_API_Token_PR_SOCIAL_te __pyx_string_tab[166]
+#define __pyx_kp_u_green_OK_Aktivasi_berhasil_Berl __pyx_string_tab[167]
+#define __pyx_kp_u_green_OK_Cache_social_account_i __pyx_string_tab[168]
+#define __pyx_kp_u_green_OK_Cookie_Instagram_tersi __pyx_string_tab[169]
+#define __pyx_kp_u_green_OK_Cookie_PR_SOCIAL_tersi __pyx_string_tab[170]
+#define __pyx_kp_u_green_OK_Pengaturan_task_disimp __pyx_string_tab[171]
+#define __pyx_kp_u_red_Paket_tidak_valid_red __pyx_string_tab[172]
+#define __pyx_kp_u_red_Perintah_tidak_dikenal __pyx_string_tab[173]
+#define __pyx_kp_u_red_API_Token_PR_SOCIAL_belum_d __pyx_string_tab[174]
+#define __pyx_kp_u_red_Gagal_menghubungi_server_li __pyx_string_tab[175]
+#define __pyx_kp_u_red_Lisensi_tidak_valid __pyx_string_tab[176]
+#define __pyx_kp_u_red_ERROR_Koneksi_gagal __pyx_string_tab[177]
+#define __pyx_kp_u_red_GAGAL __pyx_string_tab[178]
+#define __pyx_kp_u_yellow_Dibatalkan_tidak_ada_inp __pyx_string_tab[179]
+#define __pyx_kp_u__3 __pyx_string_tab[180]
+#define __pyx_kp_u__23 __pyx_string_tab[181]
+#define __pyx_kp_u_add_note __pyx_string_tab[182]
+#define __pyx_kp_u_application_dns_json __pyx_string_tab[183]
+#define __pyx_kp_u_application_json __pyx_string_tab[184]
+#define __pyx_kp_u_bold_cyan __pyx_string_tab[185]
+#define __pyx_kp_u_bold_green __pyx_string_tab[186]
+#define __pyx_kp_u_bold_red __pyx_string_tab[187]
+#define __pyx_kp_u_bold_white __pyx_string_tab[188]
+#define __pyx_kp_u_bold_yellow __pyx_string_tab[189]
+#define __pyx_kp_u_botprsocial_botprsocial_pyx __pyx_string_tab[190]
+#define __pyx_kp_u_config_json __pyx_string_tab[191]
+#define __pyx_kp_u_debug_ig_log __pyx_string_tab[192]
+#define __pyx_kp_u_device_id_txt __pyx_string_tab[193]
+#define __pyx_kp_u_dim_cyan __pyx_string_tab[194]
+#define __pyx_kp_u_disable __pyx_string_tab[195]
+#define __pyx_kp_u_dns_google __pyx_string_tab[196]
+#define __pyx_kp_u_ds_user_id __pyx_string_tab[197]
+#define __pyx_kp_u_enable __pyx_string_tab[198]
+#define __pyx_kp_u_gc __pyx_string_tab[199]
+#define __pyx_kp_u_history_log __pyx_string_tab[200]
+#define __pyx_kp_u_https_api_pr_social_api_v1 __pyx_string_tab[201]
+#define __pyx_kp_u_https_botprsocial_license_winner_2 __pyx_string_tab[202]
+#define __pyx_kp_u_https_botprsocial_license_winner __pyx_string_tab[203]
+#define __pyx_kp_u_https_wa_me __pyx_string_tab[204]
+#define __pyx_kp_u_isenabled __pyx_string_tab[205]
+#define __pyx_kp_u_license_json __pyx_string_tab[206]
+#define __pyx_kp_u_requests_Response __pyx_string_tab[207]
+#define __pyx_kp_u_ro_serialno __pyx_string_tab[208]
+#define __pyx_kp_u_s_2 __pyx_string_tab[209]
+#define __pyx_kp_u_termux_open_url __pyx_string_tab[210]
+#define __pyx_kp_u_termux_wake_lock __pyx_string_tab[211]
+#define __pyx_kp_u_termux_wake_unlock __pyx_string_tab[212]
+#define __pyx_kp_u_utf_8 __pyx_string_tab[213]
+#define __pyx_kp_u__9 __pyx_string_tab[214]
+#define __pyx_kp_u__6 __pyx_string_tab[215]
+#define __pyx_n_u_lambda __pyx_string_tab[216]
+#define __pyx_n_u_ADMIN_WA_NUMBER __pyx_string_tab[217]
+#define __pyx_n_u_APP_NAME __pyx_string_tab[218]
+#define __pyx_n_u_APP_VERSION __pyx_string_tab[219]
+#define __pyx_n_u_AUTHOR_NAME __pyx_string_tab[220]
+#define __pyx_n_u_Accept __pyx_string_tab[221]
+#define __pyx_n_u_AccountConflictError __pyx_string_tab[222]
+#define __pyx_n_u_Answer __pyx_string_tab[223]
+#define __pyx_n_u_Any __pyx_string_tab[224]
+#define __pyx_n_u_BASE_DIR __pyx_string_tab[225]
+#define __pyx_n_u_BOT_APP_NAME __pyx_string_tab[226]
+#define __pyx_n_u_BOT_AUTHOR __pyx_string_tab[227]
+#define __pyx_n_u_BotConfig __pyx_string_tab[228]
+#define __pyx_n_u_BotConfig_lambda __pyx_string_tab[229]
+#define __pyx_n_u_COMMANDS __pyx_string_tab[230]
+#define __pyx_n_u_CONFIG_FILE __pyx_string_tab[231]
+#define __pyx_n_u_Connection __pyx_string_tab[232]
+#define __pyx_n_u_Console __pyx_string_tab[233]
+#define __pyx_n_u_DATA_DIR __pyx_string_tab[234]
+#define __pyx_n_u_DEBUG_LOG __pyx_string_tab[235]
+#define __pyx_n_u_DEFAULT_REQUEST_URL __pyx_string_tab[236]
+#define __pyx_n_u_DEFAULT_VERIFY_URL __pyx_string_tab[237]
+#define __pyx_n_u_DEVICE_ID_FILE __pyx_string_tab[238]
+#define __pyx_n_u_DEVNULL __pyx_string_tab[239]
+#define __pyx_n_u_Dict __pyx_string_tab[240]
+#define __pyx_n_u_Durasi __pyx_string_tab[241]
+#define __pyx_n_u_FIREBASE_REQUEST_URL __pyx_string_tab[242]
+#define __pyx_n_u_FIREBASE_VERIFY_URL __pyx_string_tab[243]
+#define __pyx_n_u_Field __pyx_string_tab[244]
+#define __pyx_n_u_GET __pyx_string_tab[245]
+#define __pyx_n_u_Guard_2 __pyx_string_tab[246]
+#define __pyx_n_u_HISTORY_LOG __pyx_string_tab[247]
+#define __pyx_n_u_HTTPConnection __pyx_string_tab[248]
+#define __pyx_n_u_HTTPSConnection __pyx_string_tab[249]
+#define __pyx_n_u_Harga __pyx_string_tab[250]
+#define __pyx_n_u_Host __pyx_string_tab[251]
+#define __pyx_n_u_Idle __pyx_string_tab[252]
+#define __pyx_n_u_J4useragent __pyx_string_tab[253]
+#define __pyx_n_u_Keluar __pyx_string_tab[254]
+#define __pyx_n_u_Keterangan __pyx_string_tab[255]
+#define __pyx_n_u_Kode __pyx_string_tab[256]
+#define __pyx_n_u_Kosong __pyx_string_tab[257]
+#define __pyx_n_u_LICENSE_FILE __pyx_string_tab[258]
+#define __pyx_n_u_LICENSE_PACKAGES __pyx_string_tab[259]
+#define __pyx_n_u_Layout __pyx_string_tab[260]
+#define __pyx_n_u_LicenseClient __pyx_string_tab[261]
+#define __pyx_n_u_LicenseClient___init __pyx_string_tab[262]
+#define __pyx_n_u_LicenseClient__post_with_doh_fal __pyx_string_tab[263]
+#define __pyx_n_u_LicenseClient_create_order_reque __pyx_string_tab[264]
+#define __pyx_n_u_LicenseClient_verify __pyx_string_tab[265]
+#define __pyx_n_u_List __pyx_string_tab[266]
+#define __pyx_n_u_Live __pyx_string_tab[267]
+#define __pyx_n_u_Metrik __pyx_string_tab[268]
+#define __pyx_n_u_Nilai __pyx_string_tab[269]
+#define __pyx_n_u_None __pyx_string_tab[270]
+#define __pyx_n_u_Optional __pyx_string_tab[271]
+#define __pyx_n_u_POST __pyx_string_tab[272]
+#define __pyx_n_u_PREFIX __pyx_string_tab[273]
+#define __pyx_n_u_PRSOCIAL_API_BASE __pyx_string_tab[274]
+#define __pyx_n_u_PRSocialWorkerClient __pyx_string_tab[275]
+#define __pyx_n_u_PRSocialWorkerClient___init __pyx_string_tab[276]
+#define __pyx_n_u_PRSocialWorkerClient__check_resp __pyx_string_tab[277]
+#define __pyx_n_u_PRSocialWorkerClient_get_orders_2 __pyx_string_tab[278]
+#define __pyx_n_u_PRSocialWorkerClient_get_orders __pyx_string_tab[279]
+#define __pyx_n_u_PRSocialWorkerClient_get_service __pyx_string_tab[280]
+#define __pyx_n_u_PRSocialWorkerClient_health __pyx_string_tab[281]
+#define __pyx_n_u_PRSocialWorkerClient_report_orde __pyx_string_tab[282]
+#define __pyx_n_u_PRSocialWorkerClient_take_orders __pyx_string_tab[283]
+#define __pyx_n_u_Panel __pyx_string_tab[284]
+#define __pyx_n_u_Path __pyx_string_tab[285]
+#define __pyx_n_u_Perintah __pyx_string_tab[286]
+#define __pyx_n_u_PromptSession __pyx_string_tab[287]
+#define __pyx_n_u_ROUNDED __pyx_string_tab[288]
+#define __pyx_n_u_RateLimitError __pyx_string_tab[289]
+#define __pyx_n_u_RequestException __pyx_string_tab[290]
+#define __pyx_n_u_SIMPLE __pyx_string_tab[291]
+#define __pyx_n_u_SIMPLE_HEAVY __pyx_string_tab[292]
+#define __pyx_n_u_Session __pyx_string_tab[293]
+#define __pyx_n_u_Status __pyx_string_tab[294]
+#define __pyx_n_u_TERMUX_VERSION __pyx_string_tab[295]
+#define __pyx_n_u_Table __pyx_string_tab[296]
+#define __pyx_n_u_Tersimpan __pyx_string_tab[297]
+#define __pyx_n_u_Text __pyx_string_tab[298]
+#define __pyx_n_u_USER __pyx_string_tab[299]
+#define __pyx_n_u_Verifikasi __pyx_string_tab[300]
+#define __pyx_n_u_Versi __pyx_string_tab[301]
+#define __pyx_n_u_WordCompleter __pyx_string_tab[302]
+#define __pyx_n_u_WorkerStats __pyx_string_tab[303]
+#define __pyx_n_u_WorkerStats_log __pyx_string_tab[304]
+#define __pyx_n_u_WorkerStats_runtime __pyx_string_tab[305]
+#define __pyx_n_u_DOH_IP_CACHE __pyx_string_tab[306]
+#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[307]
+#define __pyx_n_u_annotate __pyx_string_tab[308]
+#define __pyx_n_u_annotations __pyx_string_tab[309]
+#define __pyx_n_u_dataclass_fields __pyx_string_tab[310]
+#define __pyx_n_u_doc __pyx_string_tab[311]
+#define __pyx_n_u_enter __pyx_string_tab[312]
+#define __pyx_n_u_exit __pyx_string_tab[313]
+#define __pyx_n_u_func __pyx_string_tab[314]
+#define __pyx_n_u_init __pyx_string_tab[315]
+#define __pyx_n_u_main __pyx_string_tab[316]
+#define __pyx_n_u_metaclass __pyx_string_tab[317]
+#define __pyx_n_u_module __pyx_string_tab[318]
+#define __pyx_n_u_mro_entries __pyx_string_tab[319]
+#define __pyx_n_u_name_2 __pyx_string_tab[320]
+#define __pyx_n_u_prepare __pyx_string_tab[321]
+#define __pyx_n_u_qualname __pyx_string_tab[322]
+#define __pyx_n_u_test __pyx_string_tab[323]
+#define __pyx_n_u_append_log __pyx_string_tab[324]
+#define __pyx_n_u_check_response __pyx_string_tab[325]
+#define __pyx_n_u_clear_screen __pyx_string_tab[326]
+#define __pyx_n_u_ensure_data_dir __pyx_string_tab[327]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[328]
+#define __pyx_n_u_is_termux __pyx_string_tab[329]
+#define __pyx_n_u_native_checksum __pyx_string_tab[330]
+#define __pyx_n_u_native_guard_tag __pyx_string_tab[331]
+#define __pyx_n_u_native_verify_pair __pyx_string_tab[332]
+#define __pyx_n_u_now_str __pyx_string_tab[333]
+#define __pyx_n_u_post_json_via_doh __pyx_string_tab[334]
+#define __pyx_n_u_post_with_doh_fallback __pyx_string_tab[335]
+#define __pyx_n_u_random_ua __pyx_string_tab[336]
+#define __pyx_n_u_resolve_doh_ipv4 __pyx_string_tab[337]
+#define __pyx_n_u_wake_lock __pyx_string_tab[338]
+#define __pyx_n_u_a __pyx_string_tab[339]
+#define __pyx_n_u_action_2 __pyx_string_tab[340]
+#define __pyx_n_u_active_actions __pyx_string_tab[341]
+#define __pyx_n_u_active_balance __pyx_string_tab[342]
+#define __pyx_n_u_add_column __pyx_string_tab[343]
+#define __pyx_n_u_add_row __pyx_string_tab[344]
+#define __pyx_n_u_android __pyx_string_tab[345]
+#define __pyx_n_u_ans __pyx_string_tab[346]
+#define __pyx_n_u_api_token __pyx_string_tab[347]
+#define __pyx_n_u_app_version __pyx_string_tab[348]
+#define __pyx_n_u_append __pyx_string_tab[349]
+#define __pyx_n_u_asdict __pyx_string_tab[350]
+#define __pyx_n_u_assemble __pyx_string_tab[351]
+#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[352]
+#define __pyx_n_u_available __pyx_string_tab[353]
+#define __pyx_n_u_base_url __pyx_string_tab[354]
+#define __pyx_n_u_blue __pyx_string_tab[355]
+#define __pyx_n_u_body __pyx_string_tab[356]
+#define __pyx_n_u_bool __pyx_string_tab[357]
+#define __pyx_n_u_border_style __pyx_string_tab[358]
+#define __pyx_n_u_botprsocial __pyx_string_tab[359]
+#define __pyx_n_u_box __pyx_string_tab[360]
+#define __pyx_n_u_build_dashboard __pyx_string_tab[361]
+#define __pyx_n_u_build_dashboard_locals_genexpr __pyx_string_tab[362]
+#define __pyx_n_u_cached __pyx_string_tab[363]
+#define __pyx_n_u_capitalize __pyx_string_tab[364]
+#define __pyx_n_u_cfg __pyx_string_tab[365]
+#define __pyx_n_u_check __pyx_string_tab[366]
+#define __pyx_n_u_check_output __pyx_string_tab[367]
+#define __pyx_n_u_choice __pyx_string_tab[368]
+#define __pyx_n_u_clear __pyx_string_tab[369]
+#define __pyx_n_u_client __pyx_string_tab[370]
+#define __pyx_n_u_cline_in_traceback __pyx_string_tab[371]
+#define __pyx_n_u_close __pyx_string_tab[372]
+#define __pyx_n_u_cls __pyx_string_tab[373]
+#define __pyx_n_u_cmd __pyx_string_tab[374]
+#define __pyx_n_u_cmd_check __pyx_string_tab[375]
+#define __pyx_n_u_cmd_info __pyx_string_tab[376]
+#define __pyx_n_u_cmd_info_locals_genexpr __pyx_string_tab[377]
+#define __pyx_n_u_cmd_reig __pyx_string_tab[378]
+#define __pyx_n_u_cmd_relog __pyx_string_tab[379]
+#define __pyx_n_u_cmd_reset __pyx_string_tab[380]
+#define __pyx_n_u_cmd_set __pyx_string_tab[381]
+#define __pyx_n_u_cmd_start __pyx_string_tab[382]
+#define __pyx_n_u_code __pyx_string_tab[383]
+#define __pyx_n_u_comment __pyx_string_tab[384]
+#define __pyx_n_u_completed __pyx_string_tab[385]
+#define __pyx_n_u_completer __pyx_string_tab[386]
+#define __pyx_n_u_conn __pyx_string_tab[387]
+#define __pyx_n_u_connect_host __pyx_string_tab[388]
+#define __pyx_n_u_console __pyx_string_tab[389]
+#define __pyx_n_u_context __pyx_string_tab[390]
+#define __pyx_n_u_cookie __pyx_string_tab[391]
+#define __pyx_n_u_create_connection __pyx_string_tab[392]
+#define __pyx_n_u_create_default_context __pyx_string_tab[393]
+#define __pyx_n_u_create_order_request __pyx_string_tab[394]
+#define __pyx_n_u_ct __pyx_string_tab[395]
+#define __pyx_n_u_ctx __pyx_string_tab[396]
+#define __pyx_n_u_curr __pyx_string_tab[397]
+#define __pyx_n_u_cwd __pyx_string_tab[398]
+#define __pyx_n_u_cyan __pyx_string_tab[399]
+#define __pyx_n_u_d_max __pyx_string_tab[400]
+#define __pyx_n_u_d_min __pyx_string_tab[401]
+#define __pyx_n_u_data __pyx_string_tab[402]
+#define __pyx_n_u_dataclass __pyx_string_tab[403]
+#define __pyx_n_u_dataclasses __pyx_string_tab[404]
+#define __pyx_n_u_datetime __pyx_string_tab[405]
+#define __pyx_n_u_days __pyx_string_tab[406]
+#define __pyx_n_u_decode __pyx_string_tab[407]
+#define __pyx_n_u_default_factory __pyx_string_tab[408]
+#define __pyx_n_u_delay __pyx_string_tab[409]
+#define __pyx_n_u_device_id __pyx_string_tab[410]
+#define __pyx_n_u_digest __pyx_string_tab[411]
+#define __pyx_n_u_doh_servers __pyx_string_tab[412]
+#define __pyx_n_u_dumps __pyx_string_tab[413]
+#define __pyx_n_u_elapsed __pyx_string_tab[414]
+#define __pyx_n_u_enable __pyx_string_tab[415]
+#define __pyx_n_u_enabled_tasks __pyx_string_tab[416]
+#define __pyx_n_u_encode __pyx_string_tab[417]
+#define __pyx_n_u_encoding __pyx_string_tab[418]
+#define __pyx_n_u_endheaders __pyx_string_tab[419]
+#define __pyx_n_u_ensure_license __pyx_string_tab[420]
+#define __pyx_n_u_environ __pyx_string_tab[421]
+#define __pyx_n_u_errors __pyx_string_tab[422]
+#define __pyx_n_u_events_text __pyx_string_tab[423]
+#define __pyx_n_u_exc __pyx_string_tab[424]
+#define __pyx_n_u_execute_task_hook __pyx_string_tab[425]
+#define __pyx_n_u_exist_ok __pyx_string_tab[426]
+#define __pyx_n_u_exit_2 __pyx_string_tab[427]
+#define __pyx_n_u_expand __pyx_string_tab[428]
+#define __pyx_n_u_expires_at __pyx_string_tab[429]
+#define __pyx_n_u_f __pyx_string_tab[430]
+#define __pyx_n_u_failed __pyx_string_tab[431]
+#define __pyx_n_u_field __pyx_string_tab[432]
+#define __pyx_n_u_float __pyx_string_tab[433]
+#define __pyx_n_u_fn __pyx_string_tab[434]
+#define __pyx_n_u_fn_name __pyx_string_tab[435]
+#define __pyx_n_u_follow __pyx_string_tab[436]
+#define __pyx_n_u_footer __pyx_string_tab[437]
+#define __pyx_n_u_genexpr __pyx_string_tab[438]
+#define __pyx_n_u_get __pyx_string_tab[439]
+#define __pyx_n_u_get_device_id __pyx_string_tab[440]
+#define __pyx_n_u_get_orders __pyx_string_tab[441]
+#define __pyx_n_u_get_services __pyx_string_tab[442]
+#define __pyx_n_u_get_user_agent __pyx_string_tab[443]
+#define __pyx_n_u_getenv __pyx_string_tab[444]
+#define __pyx_n_u_getnode __pyx_string_tab[445]
+#define __pyx_n_u_getprop __pyx_string_tab[446]
+#define __pyx_n_u_getresponse __pyx_string_tab[447]
+#define __pyx_n_u_green_2 __pyx_string_tab[448]
+#define __pyx_n_u_guard __pyx_string_tab[449]
+#define __pyx_n_u_h_native __pyx_string_tab[450]
+#define __pyx_n_u_hashlib __pyx_string_tab[451]
+#define __pyx_n_u_header __pyx_string_tab[452]
+#define __pyx_n_u_header_style __pyx_string_tab[453]
+#define __pyx_n_u_header_text __pyx_string_tab[454]
+#define __pyx_n_u_headers __pyx_string_tab[455]
+#define __pyx_n_u_health_2 __pyx_string_tab[456]
+#define __pyx_n_u_hex __pyx_string_tab[457]
+#define __pyx_n_u_hexdigest __pyx_string_tab[458]
+#define __pyx_n_u_host_hdr __pyx_string_tab[459]
+#define __pyx_n_u_hostname __pyx_string_tab[460]
+#define __pyx_n_u_hrs __pyx_string_tab[461]
+#define __pyx_n_u_http __pyx_string_tab[462]
+#define __pyx_n_u_http_client __pyx_string_tab[463]
+#define __pyx_n_u_https __pyx_string_tab[464]
+#define __pyx_n_u_i __pyx_string_tab[465]
+#define __pyx_n_u_ig_cookie __pyx_string_tab[466]
+#define __pyx_n_u_ig_username __pyx_string_tab[467]
+#define __pyx_n_u_ignore __pyx_string_tab[468]
+#define __pyx_n_u_ignore_case __pyx_string_tab[469]
+#define __pyx_n_u_indent __pyx_string_tab[470]
+#define __pyx_n_u_info __pyx_string_tab[471]
+#define __pyx_n_u_input __pyx_string_tab[472]
+#define __pyx_n_u_instagram __pyx_string_tab[473]
+#define __pyx_n_u_int __pyx_string_tab[474]
+#define __pyx_n_u_ip __pyx_string_tab[475]
+#define __pyx_n_u_is_file __pyx_string_tab[476]
+#define __pyx_n_u_isdigit __pyx_string_tab[477]
+#define __pyx_n_u_items __pyx_string_tab[478]
+#define __pyx_n_u_json __pyx_string_tab[479]
+#define __pyx_n_u_justify __pyx_string_tab[480]
+#define __pyx_n_u_k __pyx_string_tab[481]
+#define __pyx_n_u_key __pyx_string_tab[482]
+#define __pyx_n_u_label __pyx_string_tab[483]
+#define __pyx_n_u_layout __pyx_string_tab[484]
+#define __pyx_n_u_lic_client __pyx_string_tab[485]
+#define __pyx_n_u_license_info __pyx_string_tab[486]
+#define __pyx_n_u_license_key __pyx_string_tab[487]
+#define __pyx_n_u_like __pyx_string_tab[488]
+#define __pyx_n_u_line __pyx_string_tab[489]
+#define __pyx_n_u_lines __pyx_string_tab[490]
+#define __pyx_n_u_live __pyx_string_tab[491]
+#define __pyx_n_u_load_config __pyx_string_tab[492]
+#define __pyx_n_u_load_saved_license __pyx_string_tab[493]
+#define __pyx_n_u_loads __pyx_string_tab[494]
+#define __pyx_n_u_log __pyx_string_tab[495]
+#define __pyx_n_u_lower __pyx_string_tab[496]
+#define __pyx_n_u_lstrip __pyx_string_tab[497]
+#define __pyx_n_u_machine __pyx_string_tab[498]
+#define __pyx_n_u_main_2 __pyx_string_tab[499]
+#define __pyx_n_u_max_delay __pyx_string_tab[500]
+#define __pyx_n_u_menu __pyx_string_tab[501]
+#define __pyx_n_u_message __pyx_string_tab[502]
+#define __pyx_n_u_metrics __pyx_string_tab[503]
+#define __pyx_n_u_min_delay __pyx_string_tab[504]
+#define __pyx_n_u_mins __pyx_string_tab[505]
+#define __pyx_n_u_mkdir __pyx_string_tab[506]
+#define __pyx_n_u_msg __pyx_string_tab[507]
+#define __pyx_n_u_n __pyx_string_tab[508]
+#define __pyx_n_u_name __pyx_string_tab[509]
+#define __pyx_n_u_next __pyx_string_tab[510]
+#define __pyx_n_u_no __pyx_string_tab[511]
+#define __pyx_n_u_node __pyx_string_tab[512]
+#define __pyx_n_u_now __pyx_string_tab[513]
+#define __pyx_n_u_nt __pyx_string_tab[514]
+#define __pyx_n_u_ok __pyx_string_tab[515]
+#define __pyx_n_u_open __pyx_string_tab[516]
+#define __pyx_n_u_order __pyx_string_tab[517]
+#define __pyx_n_u_order_id __pyx_string_tab[518]
+#define __pyx_n_u_order_ids __pyx_string_tab[519]
+#define __pyx_n_u_orders __pyx_string_tab[520]
+#define __pyx_n_u_os __pyx_string_tab[521]
+#define __pyx_n_u_panel __pyx_string_tab[522]
+#define __pyx_n_u_params __pyx_string_tab[523]
+#define __pyx_n_u_parents __pyx_string_tab[524]
+#define __pyx_n_u_parse __pyx_string_tab[525]
+#define __pyx_n_u_parsed __pyx_string_tab[526]
+#define __pyx_n_u_part __pyx_string_tab[527]
+#define __pyx_n_u_parts __pyx_string_tab[528]
+#define __pyx_n_u_path __pyx_string_tab[529]
+#define __pyx_n_u_pathlib __pyx_string_tab[530]
+#define __pyx_n_u_payload __pyx_string_tab[531]
+#define __pyx_n_u_pending_balance __pyx_string_tab[532]
+#define __pyx_n_u_pkg __pyx_string_tab[533]
+#define __pyx_n_u_pkg_code __pyx_string_tab[534]
+#define __pyx_n_u_platform __pyx_string_tab[535]
+#define __pyx_n_u_pop __pyx_string_tab[536]
+#define __pyx_n_u_port __pyx_string_tab[537]
+#define __pyx_n_u_post __pyx_string_tab[538]
+#define __pyx_n_u_price __pyx_string_tab[539]
+#define __pyx_n_u_print __pyx_string_tab[540]
+#define __pyx_n_u_print_menu_banner __pyx_string_tab[541]
+#define __pyx_n_u_prompt __pyx_string_tab[542]
+#define __pyx_n_u_prompt_toolkit __pyx_string_tab[543]
+#define __pyx_n_u_prompt_toolkit_completion __pyx_string_tab[544]
+#define __pyx_n_u_prop __pyx_string_tab[545]
+#define __pyx_n_u_prsa __pyx_string_tab[546]
+#define __pyx_n_u_prsocial_api_token __pyx_string_tab[547]
+#define __pyx_n_u_prsocial_cookie __pyx_string_tab[548]
+#define __pyx_n_u_putheader __pyx_string_tab[549]
+#define __pyx_n_u_putrequest __pyx_string_tab[550]
+#define __pyx_n_u_query __pyx_string_tab[551]
+#define __pyx_n_u_quote __pyx_string_tab[552]
+#define __pyx_n_u_raise_for_status __pyx_string_tab[553]
+#define __pyx_n_u_randint __pyx_string_tab[554]
+#define __pyx_n_u_random __pyx_string_tab[555]
+#define __pyx_n_u_rate_limits __pyx_string_tab[556]
+#define __pyx_n_u_ratio __pyx_string_tab[557]
+#define __pyx_n_u_raw __pyx_string_tab[558]
+#define __pyx_n_u_raw_sock __pyx_string_tab[559]
+#define __pyx_n_u_raw_text __pyx_string_tab[560]
+#define __pyx_n_u_read __pyx_string_tab[561]
+#define __pyx_n_u_read_text __pyx_string_tab[562]
+#define __pyx_n_u_recent_events __pyx_string_tab[563]
+#define __pyx_n_u_refresh_per_second __pyx_string_tab[564]
+#define __pyx_n_u_reig __pyx_string_tab[565]
+#define __pyx_n_u_relog __pyx_string_tab[566]
+#define __pyx_n_u_rem __pyx_string_tab[567]
+#define __pyx_n_u_report_order __pyx_string_tab[568]
+#define __pyx_n_u_req_id __pyx_string_tab[569]
+#define __pyx_n_u_request __pyx_string_tab[570]
+#define __pyx_n_u_request_id __pyx_string_tab[571]
+#define __pyx_n_u_request_url __pyx_string_tab[572]
+#define __pyx_n_u_requests __pyx_string_tab[573]
+#define __pyx_n_u_res __pyx_string_tab[574]
+#define __pyx_n_u_reset __pyx_string_tab[575]
+#define __pyx_n_u_resp __pyx_string_tab[576]
+#define __pyx_n_u_return __pyx_string_tab[577]
+#define __pyx_n_u_reward __pyx_string_tab[578]
+#define __pyx_n_u_rich __pyx_string_tab[579]
+#define __pyx_n_u_rich_console __pyx_string_tab[580]
+#define __pyx_n_u_rich_layout __pyx_string_tab[581]
+#define __pyx_n_u_rich_live __pyx_string_tab[582]
+#define __pyx_n_u_rich_panel __pyx_string_tab[583]
+#define __pyx_n_u_rich_table __pyx_string_tab[584]
+#define __pyx_n_u_rich_text __pyx_string_tab[585]
+#define __pyx_n_u_right __pyx_string_tab[586]
+#define __pyx_n_u_rstrip __pyx_string_tab[587]
+#define __pyx_n_u_run __pyx_string_tab[588]
+#define __pyx_n_u_runtime __pyx_string_tab[589]
+#define __pyx_n_u_s __pyx_string_tab[590]
+#define __pyx_n_u_save_config __pyx_string_tab[591]
+#define __pyx_n_u_save_license __pyx_string_tab[592]
+#define __pyx_n_u_saved __pyx_string_tab[593]
+#define __pyx_n_u_scheme __pyx_string_tab[594]
+#define __pyx_n_u_secs __pyx_string_tab[595]
+#define __pyx_n_u_self __pyx_string_tab[596]
+#define __pyx_n_u_send __pyx_string_tab[597]
+#define __pyx_n_u_server_hostname __pyx_string_tab[598]
+#define __pyx_n_u_service_id __pyx_string_tab[599]
+#define __pyx_n_u_service_ids __pyx_string_tab[600]
+#define __pyx_n_u_services_2 __pyx_string_tab[601]
+#define __pyx_n_u_session __pyx_string_tab[602]
+#define __pyx_n_u_set __pyx_string_tab[603]
+#define __pyx_n_u_setdefault __pyx_string_tab[604]
+#define __pyx_n_u_sha256 __pyx_string_tab[605]
+#define __pyx_n_u_show_header __pyx_string_tab[606]
+#define __pyx_n_u_shutil __pyx_string_tab[607]
+#define __pyx_n_u_size __pyx_string_tab[608]
+#define __pyx_n_u_skip_accept_encoding __pyx_string_tab[609]
+#define __pyx_n_u_skip_host __pyx_string_tab[610]
+#define __pyx_n_u_sleep __pyx_string_tab[611]
+#define __pyx_n_u_social_account_id __pyx_string_tab[612]
+#define __pyx_n_u_sock __pyx_string_tab[613]
+#define __pyx_n_u_socket __pyx_string_tab[614]
+#define __pyx_n_u_split __pyx_string_tab[615]
+#define __pyx_n_u_split_column __pyx_string_tab[616]
+#define __pyx_n_u_splitlines __pyx_string_tab[617]
+#define __pyx_n_u_ssl __pyx_string_tab[618]
+#define __pyx_n_u_stage __pyx_string_tab[619]
+#define __pyx_n_u_start __pyx_string_tab[620]
+#define __pyx_n_u_started_at __pyx_string_tab[621]
+#define __pyx_n_u_startswith __pyx_string_tab[622]
+#define __pyx_n_u_staticmethod __pyx_string_tab[623]
+#define __pyx_n_u_stats __pyx_string_tab[624]
+#define __pyx_n_u_status __pyx_string_tab[625]
+#define __pyx_n_u_status_code __pyx_string_tab[626]
+#define __pyx_n_u_stderr __pyx_string_tab[627]
+#define __pyx_n_u_stdout __pyx_string_tab[628]
+#define __pyx_n_u_str __pyx_string_tab[629]
+#define __pyx_n_u_strftime __pyx_string_tab[630]
+#define __pyx_n_u_strip __pyx_string_tab[631]
+#define __pyx_n_u_style __pyx_string_tab[632]
+#define __pyx_n_u_subprocess __pyx_string_tab[633]
+#define __pyx_n_u_sys __pyx_string_tab[634]
+#define __pyx_n_u_system __pyx_string_tab[635]
+#define __pyx_n_u_table __pyx_string_tab[636]
+#define __pyx_n_u_take_orders __pyx_string_tab[637]
+#define __pyx_n_u_target_services __pyx_string_tab[638]
+#define __pyx_n_u_task __pyx_string_tab[639]
+#define __pyx_n_u_text __pyx_string_tab[640]
+#define __pyx_n_u_throw __pyx_string_tab[641]
+#define __pyx_n_u_time __pyx_string_tab[642]
+#define __pyx_n_u_timeout __pyx_string_tab[643]
+#define __pyx_n_u_timezone __pyx_string_tab[644]
+#define __pyx_n_u_title __pyx_string_tab[645]
+#define __pyx_n_u_tls_sock __pyx_string_tab[646]
+#define __pyx_n_u_tuple __pyx_string_tab[647]
+#define __pyx_n_u_type __pyx_string_tab[648]
+#define __pyx_n_u_typing __pyx_string_tab[649]
+#define __pyx_n_u_ua __pyx_string_tab[650]
+#define __pyx_n_u_uid __pyx_string_tab[651]
+#define __pyx_n_u_update __pyx_string_tab[652]
+#define __pyx_n_u_upper __pyx_string_tab[653]
+#define __pyx_n_u_url __pyx_string_tab[654]
+#define __pyx_n_u_urllib __pyx_string_tab[655]
+#define __pyx_n_u_urllib_parse __pyx_string_tab[656]
+#define __pyx_n_u_urlparse __pyx_string_tab[657]
+#define __pyx_n_u_user __pyx_string_tab[658]
+#define __pyx_n_u_user_agent __pyx_string_tab[659]
+#define __pyx_n_u_username __pyx_string_tab[660]
+#define __pyx_n_u_uuid __pyx_string_tab[661]
+#define __pyx_n_u_uuid4 __pyx_string_tab[662]
+#define __pyx_n_u_v_2 __pyx_string_tab[663]
+#define __pyx_n_u_val __pyx_string_tab[664]
+#define __pyx_n_u_valid __pyx_string_tab[665]
+#define __pyx_n_u_value __pyx_string_tab[666]
+#define __pyx_n_u_values __pyx_string_tab[667]
+#define __pyx_n_u_verify __pyx_string_tab[668]
+#define __pyx_n_u_verify_url __pyx_string_tab[669]
+#define __pyx_n_u_wa_url __pyx_string_tab[670]
+#define __pyx_n_u_webbrowser __pyx_string_tab[671]
+#define __pyx_n_u_which __pyx_string_tab[672]
+#define __pyx_n_u_white __pyx_string_tab[673]
+#define __pyx_n_u_width __pyx_string_tab[674]
+#define __pyx_n_u_worker __pyx_string_tab[675]
+#define __pyx_n_u_wrap_socket __pyx_string_tab[676]
+#define __pyx_n_u_write __pyx_string_tab[677]
+#define __pyx_n_u_write_text __pyx_string_tab[678]
+#define __pyx_n_u_y __pyx_string_tab[679]
+#define __pyx_n_u_yellow __pyx_string_tab[680]
+#define __pyx_n_u_yes __pyx_string_tab[681]
+#define __pyx_kp_b_iso88591_9BgQiwa __pyx_string_tab[682]
+#define __pyx_kp_b_iso88591_a_Q_a_a_Q_Qk_Qj_A_m1Ja_4F_F_4s __pyx_string_tab[683]
+#define __pyx_kp_b_iso88591_x_q_t_Q_A_vV1A_d_1F_WJjX __pyx_string_tab[684]
+#define __pyx_kp_b_iso88591_A_4A_4_Cq_4_Cq_aq_4_Cq_a_0__AT_b __pyx_string_tab[685]
+#define __pyx_kp_b_iso88591_6 __pyx_string_tab[686]
+#define __pyx_kp_b_iso88591__25 __pyx_string_tab[687]
+#define __pyx_kp_b_iso88591_1_3 __pyx_string_tab[688]
+#define __pyx_kp_b_iso88591_A __pyx_string_tab[689]
+#define __pyx_kp_b_iso88591_q_6_81_wc_t1Kq_gV1E_Qj_b_a_4t5 __pyx_string_tab[690]
+#define __pyx_kp_b_iso88591_84r_1 __pyx_string_tab[691]
+#define __pyx_kp_b_iso88591_WF_DF_t1_vQa_A_fAQ_t6_4_1_fAU_A __pyx_string_tab[692]
+#define __pyx_kp_b_iso88591_Fha_E_4D_RS_AYfA_AZvQ_1_A_q_T_C __pyx_string_tab[693]
+#define __pyx_kp_b_iso88591_1_xr_7Gq_4xq_D_9HKr_1_6_q_E_L_g __pyx_string_tab[694]
+#define __pyx_kp_b_iso88591_A_q_6 __pyx_string_tab[695]
+#define __pyx_kp_b_iso88591_q_WW_t1_vQa_s_Qa_vQa_a_vQa_q __pyx_string_tab[696]
+#define __pyx_kp_b_iso88591_q_t3a_vQa_Kq_Qa_aq_X_PPSS_ggh_Y __pyx_string_tab[697]
+#define __pyx_kp_b_iso88591_A_7_Kq_4A_iq_xq_A_z_uD_q __pyx_string_tab[698]
+#define __pyx_kp_b_iso88591_A_Cr_ES_RVVWWaab __pyx_string_tab[699]
+#define __pyx_kp_b_iso88591_Q_A_t_ha_y_d_Jay_y_1Cr_S_S_c_Bc __pyx_string_tab[700]
+#define __pyx_kp_b_iso88591_1_A_4vQfAV7_iq __pyx_string_tab[701]
+#define __pyx_kp_b_iso88591_oXQ_auI_V1Cq_a __pyx_string_tab[702]
+#define __pyx_kp_b_iso88591_q_gQk_6_Ja __pyx_string_tab[703]
+#define __pyx_kp_b_iso88591_q_A_XQ_z_86_1_1_A_q_Q_1D_axq_az __pyx_string_tab[704]
+#define __pyx_kp_b_iso88591_A_1D_avWD __pyx_string_tab[705]
+#define __pyx_kp_b_iso88591_22IIYYZ_V1_q_auJe1_auHF_auJe1_Q __pyx_string_tab[706]
+#define __pyx_kp_b_iso88591_F_86 __pyx_string_tab[707]
+#define __pyx_kp_b_iso88591_5XQ_a_vT_d_1_vQa_q_Q_6a_s_aq_1 __pyx_string_tab[708]
+#define __pyx_kp_b_iso88591_A_t_xq_q_t6_j_q __pyx_string_tab[709]
+#define __pyx_kp_b_iso88591_N_Fe9Taab_V6_1_vZs_6_t7_6_s_vQ __pyx_string_tab[710]
+#define __pyx_kp_b_iso88591_0_q_1E_Q6J_5PTTUUV_1 __pyx_string_tab[711]
+#define __pyx_kp_b_iso88591_a_9G1A_gQa_4q_A __pyx_string_tab[712]
+#define __pyx_kp_b_iso88591_Yl_y_1_AQ_avV6_Na_q_fF_Oq_A_fL __pyx_string_tab[713]
+#define __pyx_kp_b_iso88591_44Gq_5_S_V_1L_nF_1N_6_Q_Q_t1N_1 __pyx_string_tab[714]
+#define __pyx_kp_b_iso88591_T_81E_AQ __pyx_string_tab[715]
+#define __pyx_kp_b_iso88591_xq_s_84r_N_T_r_1M __pyx_string_tab[716]
+#define __pyx_kp_b_iso88591_t84q_4_81_Q_t5 __pyx_string_tab[717]
+#define __pyx_kp_b_iso88591_Qd_s_D_V6_1_gV1E_r_V1D_at1 __pyx_string_tab[718]
+#define __pyx_kp_b_iso88591_1_q_G1_L_q_Kxxq_HHG2_Q __pyx_string_tab[719]
+#define __pyx_kp_b_iso88591_a_4t4q_AQ_t84q_at1_M_T_A_AQ_t5 __pyx_string_tab[720]
+#define __pyx_kp_b_iso88591_2_4_a_IWKq_fBfA_1_a_AT_iW___4vQ __pyx_string_tab[721]
+#define __pyx_kp_b_iso88591_6_J_PQ_N_O1_F_A_Kxxq_HHG2_4u_LA __pyx_string_tab[722]
+#define __pyx_kp_b_iso88591_U_2H_t85_at1_M_T_j_A_AQ_t5 __pyx_string_tab[723]
+#define __pyx_kp_b_iso88591_1_t85_at1_M_T_q_A_AQ_t5 __pyx_string_tab[724]
+#define __pyx_kp_b_iso88591_nA_t84q_at1_T_Q_s_t1_A_AQ_t5_az __pyx_string_tab[725]
+#define __pyx_kp_b_iso88591_9I_R___4xuAU_y_IQ_XT_2_wc_6_Ct5 __pyx_string_tab[726]
+#define __pyx_kp_b_iso88591_8H_PQ_q_F_D_F_A_9HA_q __pyx_string_tab[727]
 #define __pyx_float_0_0 __pyx_number_tab[0]
 #define __pyx_float_1_2 __pyx_number_tab[1]
 #define __pyx_float_1_5 __pyx_number_tab[2]
@@ -4576,9 +4582,9 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_umethod_PyUnicode_Type__rstrip.method);
   Py_CLEAR(clear_module_state->__pyx_umethod_PyUnicode_Type__strip.method);
   for (int i=0; i<7; ++i) { Py_CLEAR(clear_module_state->__pyx_slice[i]); }
-  for (int i=0; i<73; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
+  for (int i=0; i<74; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
   for (int i=0; i<46; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<722; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<728; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<27; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* CommonTypesMetaclass.module_state_clear */
@@ -4623,9 +4629,9 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   Py_VISIT(traverse_module_state->__pyx_umethod_PyUnicode_Type__rstrip.method);
   Py_VISIT(traverse_module_state->__pyx_umethod_PyUnicode_Type__strip.method);
   for (int i=0; i<7; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_slice[i]); }
-  for (int i=0; i<73; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
+  for (int i=0; i<74; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
   for (int i=0; i<46; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<722; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<728; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<27; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* CommonTypesMetaclass.module_state_traverse */
@@ -24614,8 +24620,8 @@ static PyObject *__pyx_pf_11botprsocial_42cmd_info(CYTHON_UNUSED PyObject *__pyx
  * 
  * 
  * def cmd_relog(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()
- *     if token:
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()
+ *     if not raw:
 */
 
 /* Python wrapper */
@@ -24704,8 +24710,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 }
 
 static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_cfg) {
-  PyObject *__pyx_v_token = NULL;
-  PyObject *__pyx_v_cookie = NULL;
+  PyObject *__pyx_v_raw = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -24716,6 +24721,7 @@ static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__py
   PyObject *__pyx_t_6 = NULL;
   size_t __pyx_t_7;
   int __pyx_t_8;
+  int __pyx_t_9;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
@@ -24724,9 +24730,9 @@ static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__py
   /* "botprsocial.pyx":734
  * 
  * def cmd_relog(cfg: BotConfig) -> None:
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()             # <<<<<<<<<<<<<<
- *     if token:
- *         cfg.prsocial_api_token = token
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()             # <<<<<<<<<<<<<<
+ *     if not raw:
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
 */
   __pyx_t_4 = NULL;
   __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 734, __pyx_L1_error)
@@ -24747,7 +24753,7 @@ static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__py
   }
   #endif
   {
-    PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_cyan_API_Token_PR_SOCIAL_prsa};
+    PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_cyan_Tempel_Cookie_PR_SOCIAL_at};
     __pyx_t_3 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -24765,177 +24771,235 @@ static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__py
     if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 734, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_v_token = __pyx_t_1;
+  __pyx_v_raw = __pyx_t_1;
   __pyx_t_1 = 0;
 
   /* "botprsocial.pyx":735
  * def cmd_relog(cfg: BotConfig) -> None:
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()
- *     if token:             # <<<<<<<<<<<<<<
- *         cfg.prsocial_api_token = token
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()
+ *     if not raw:             # <<<<<<<<<<<<<<
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
 */
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_token); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 735, __pyx_L1_error)
-  if (__pyx_t_8) {
+  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_raw); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 735, __pyx_L1_error)
+  __pyx_t_9 = (!__pyx_t_8);
+
+
+  if (__pyx_t_9) {
 
 
     /* "botprsocial.pyx":736
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()
- *     if token:
- *         cfg.prsocial_api_token = token             # <<<<<<<<<<<<<<
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()
+ *     if not raw:
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")             # <<<<<<<<<<<<<<
+ *         return
+ *     if raw.startswith("prsa_"):
 */
-    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_prsocial_api_token, __pyx_v_token) < (0)) __PYX_ERR(0, 736, __pyx_L1_error)
+    __pyx_t_3 = NULL;
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 736, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 736, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_6);
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __pyx_t_7 = 1;
+    #if CYTHON_UNPACK_METHODS
+    if (unlikely(PyMethod_Check(__pyx_t_6))) {
+      __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_6);
+      assert(__pyx_t_3);
+      PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_6);
+      __Pyx_INCREF(__pyx_t_3);
+      __Pyx_INCREF(__pyx__function);
+      __Pyx_DECREF_SET(__pyx_t_6, __pyx__function);
+      __pyx_t_7 = 0;
+    }
+    #endif
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_yellow_Dibatalkan_tidak_ada_inp};
+      __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
+      __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 736, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+    /* "botprsocial.pyx":737
+ *     if not raw:
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return             # <<<<<<<<<<<<<<
+ *     if raw.startswith("prsa_"):
+ *         cfg.prsocial_api_token = raw
+*/
+    {
+      PyObject *__pyx_temp;
+      {
+        __pyx_temp = __pyx_r;
+        __pyx_r = Py_None; __Pyx_INCREF(Py_None);
+      }
+      __Pyx_XDECREF(__pyx_temp);
+    }
+    goto __pyx_L0;
 
     /* "botprsocial.pyx":735
  * def cmd_relog(cfg: BotConfig) -> None:
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()
- *     if token:             # <<<<<<<<<<<<<<
- *         cfg.prsocial_api_token = token
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()
+ *     if not raw:             # <<<<<<<<<<<<<<
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
 */
   }
-
-  /* "botprsocial.pyx":737
- *     if token:
- *         cfg.prsocial_api_token = token
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()             # <<<<<<<<<<<<<<
- *     if cookie:
- *         cfg.prsocial_cookie = cookie
-*/
-  __pyx_t_6 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 737, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_4);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 737, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_5);
-  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  __pyx_t_7 = 1;
-  #if CYTHON_UNPACK_METHODS
-  if (unlikely(PyMethod_Check(__pyx_t_5))) {
-    __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_5);
-    assert(__pyx_t_6);
-    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_5);
-    __Pyx_INCREF(__pyx_t_6);
-    __Pyx_INCREF(__pyx__function);
-    __Pyx_DECREF_SET(__pyx_t_5, __pyx__function);
-    __pyx_t_7 = 0;
-  }
-  #endif
-  {
-    PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_kp_u_cyan_Cookie_PR_SOCIAL_opsional};
-    __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 737, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_2);
-  }
-  __pyx_t_3 = __pyx_t_2;
-  __Pyx_INCREF(__pyx_t_3);
-  __pyx_t_7 = 0;
-  {
-    PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
-    __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 737, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
-  }
-  __pyx_v_cookie = __pyx_t_1;
-  __pyx_t_1 = 0;
 
   /* "botprsocial.pyx":738
- *         cfg.prsocial_api_token = token
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:             # <<<<<<<<<<<<<<
- *         cfg.prsocial_cookie = cookie
- *     save_config(cfg)
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
+ *     if raw.startswith("prsa_"):             # <<<<<<<<<<<<<<
+ *         cfg.prsocial_api_token = raw
+ *         console.print("[green][OK] API Token PR.SOCIAL tersimpan.[/green]")
 */
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_cookie); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 738, __pyx_L1_error)
-  if (__pyx_t_8) {
+  __pyx_t_6 = __pyx_v_raw;
+  __Pyx_INCREF(__pyx_t_6);
+  __pyx_t_7 = 0;
+  {
+    PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_n_u_prsa};
+    __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 738, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+  }
+  __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 738, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  if (__pyx_t_9) {
 
 
     /* "botprsocial.pyx":739
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:
- *         cfg.prsocial_cookie = cookie             # <<<<<<<<<<<<<<
- *     save_config(cfg)
- *     console.print("[green][OK] Kredensial PR.SOCIAL diperbarui.[/green]")
+ *         return
+ *     if raw.startswith("prsa_"):
+ *         cfg.prsocial_api_token = raw             # <<<<<<<<<<<<<<
+ *         console.print("[green][OK] API Token PR.SOCIAL tersimpan.[/green]")
+ *     else:
 */
-    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_prsocial_cookie, __pyx_v_cookie) < (0)) __PYX_ERR(0, 739, __pyx_L1_error)
+    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_prsocial_api_token, __pyx_v_raw) < (0)) __PYX_ERR(0, 739, __pyx_L1_error)
+
+    /* "botprsocial.pyx":740
+ *     if raw.startswith("prsa_"):
+ *         cfg.prsocial_api_token = raw
+ *         console.print("[green][OK] API Token PR.SOCIAL tersimpan.[/green]")             # <<<<<<<<<<<<<<
+ *     else:
+ *         cfg.prsocial_cookie = raw
+*/
+    __pyx_t_6 = NULL;
+    __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 740, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 740, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+    __pyx_t_7 = 1;
+    #if CYTHON_UNPACK_METHODS
+    if (unlikely(PyMethod_Check(__pyx_t_2))) {
+      __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_2);
+      assert(__pyx_t_6);
+      PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_2);
+      __Pyx_INCREF(__pyx_t_6);
+      __Pyx_INCREF(__pyx__function);
+      __Pyx_DECREF_SET(__pyx_t_2, __pyx__function);
+      __pyx_t_7 = 0;
+    }
+    #endif
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_kp_u_green_OK_API_Token_PR_SOCIAL_te};
+      __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 740, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
     /* "botprsocial.pyx":738
- *         cfg.prsocial_api_token = token
- *     cookie = console.input("[cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:             # <<<<<<<<<<<<<<
- *         cfg.prsocial_cookie = cookie
- *     save_config(cfg)
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
+ *     if raw.startswith("prsa_"):             # <<<<<<<<<<<<<<
+ *         cfg.prsocial_api_token = raw
+ *         console.print("[green][OK] API Token PR.SOCIAL tersimpan.[/green]")
 */
+    goto __pyx_L4;
   }
 
-  /* "botprsocial.pyx":740
- *     if cookie:
- *         cfg.prsocial_cookie = cookie
- *     save_config(cfg)             # <<<<<<<<<<<<<<
- *     console.print("[green][OK] Kredensial PR.SOCIAL diperbarui.[/green]")
+  /* "botprsocial.pyx":742
+ *         console.print("[green][OK] API Token PR.SOCIAL tersimpan.[/green]")
+ *     else:
+ *         cfg.prsocial_cookie = raw             # <<<<<<<<<<<<<<
+ *         console.print("[green][OK] Cookie PR.SOCIAL tersimpan.[/green]")
+ *     save_config(cfg)
+*/
+  /*else*/ {
+    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_prsocial_cookie, __pyx_v_raw) < (0)) __PYX_ERR(0, 742, __pyx_L1_error)
+
+    /* "botprsocial.pyx":743
+ *     else:
+ *         cfg.prsocial_cookie = raw
+ *         console.print("[green][OK] Cookie PR.SOCIAL tersimpan.[/green]")             # <<<<<<<<<<<<<<
+ *     save_config(cfg)
  * 
 */
-  __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 740, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_7 = 1;
-  #if CYTHON_UNPACK_METHODS
-  if (unlikely(PyMethod_Check(__pyx_t_3))) {
-    __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_3);
-    assert(__pyx_t_2);
-    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_3);
-    __Pyx_INCREF(__pyx_t_2);
-    __Pyx_INCREF(__pyx__function);
-    __Pyx_DECREF_SET(__pyx_t_3, __pyx__function);
-    __pyx_t_7 = 0;
+    __pyx_t_2 = NULL;
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 743, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_6);
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 743, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+    __pyx_t_7 = 1;
+    #if CYTHON_UNPACK_METHODS
+    if (unlikely(PyMethod_Check(__pyx_t_3))) {
+      __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_3);
+      assert(__pyx_t_2);
+      PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_3);
+      __Pyx_INCREF(__pyx_t_2);
+      __Pyx_INCREF(__pyx__function);
+      __Pyx_DECREF_SET(__pyx_t_3, __pyx__function);
+      __pyx_t_7 = 0;
+    }
+    #endif
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_kp_u_green_OK_Cookie_PR_SOCIAL_tersi};
+      __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 743, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
-  #endif
-  {
-    PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_cfg};
-    __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 740, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
-  }
-  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __pyx_L4:;
 
-  /* "botprsocial.pyx":741
- *         cfg.prsocial_cookie = cookie
- *     save_config(cfg)
- *     console.print("[green][OK] Kredensial PR.SOCIAL diperbarui.[/green]")             # <<<<<<<<<<<<<<
+  /* "botprsocial.pyx":744
+ *         cfg.prsocial_cookie = raw
+ *         console.print("[green][OK] Cookie PR.SOCIAL tersimpan.[/green]")
+ *     save_config(cfg)             # <<<<<<<<<<<<<<
  * 
  * 
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 741, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 744, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 741, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_5);
-  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
-  if (unlikely(PyMethod_Check(__pyx_t_5))) {
-    __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_5);
+  if (unlikely(PyMethod_Check(__pyx_t_2))) {
+    __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_2);
     assert(__pyx_t_3);
-    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_5);
+    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_2);
     __Pyx_INCREF(__pyx_t_3);
     __Pyx_INCREF(__pyx__function);
-    __Pyx_DECREF_SET(__pyx_t_5, __pyx__function);
+    __Pyx_DECREF_SET(__pyx_t_2, __pyx__function);
     __pyx_t_7 = 0;
   }
   #endif
   {
-    PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_green_OK_Kredensial_PR_SOCIAL_d};
-    __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_v_cfg};
+    __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 741, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 744, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -24944,8 +25008,8 @@ static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__py
  * 
  * 
  * def cmd_relog(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()
- *     if token:
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()
+ *     if not raw:
 */
 
   /* function exit code */
@@ -24961,19 +25025,18 @@ static PyObject *__pyx_pf_11botprsocial_44cmd_relog(CYTHON_UNUSED PyObject *__py
   __Pyx_AddTraceback("botprsocial.cmd_relog", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
-  __Pyx_XDECREF(__pyx_v_token);
-  __Pyx_XDECREF(__pyx_v_cookie);
+  __Pyx_XDECREF(__pyx_v_raw);
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "botprsocial.pyx":744
+/* "botprsocial.pyx":747
  * 
  * 
  * def cmd_reig(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()
- *     if username:
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()
+ *     if not cookie:
 */
 
 /* Python wrapper */
@@ -25015,32 +25078,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_cfg,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 744, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 747, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 744, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 747, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "cmd_reig", 0) < (0)) __PYX_ERR(0, 744, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "cmd_reig", 0) < (0)) __PYX_ERR(0, 747, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("cmd_reig", 1, 1, 1, i); __PYX_ERR(0, 744, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("cmd_reig", 1, 1, 1, i); __PYX_ERR(0, 747, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 744, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 747, __pyx_L3_error)
     }
     __pyx_v_cfg = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("cmd_reig", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 744, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("cmd_reig", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 747, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -25062,8 +25125,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 }
 
 static PyObject *__pyx_pf_11botprsocial_46cmd_reig(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_cfg) {
-  PyObject *__pyx_v_username = NULL;
   PyObject *__pyx_v_cookie = NULL;
+  PyObject *__pyx_v_part = NULL;
+  PyObject *__pyx_v_uid = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -25074,22 +25138,25 @@ static PyObject *__pyx_pf_11botprsocial_46cmd_reig(CYTHON_UNUSED PyObject *__pyx
   PyObject *__pyx_t_6 = NULL;
   size_t __pyx_t_7;
   int __pyx_t_8;
+  int __pyx_t_9;
+  Py_ssize_t __pyx_t_10;
+  PyObject *(*__pyx_t_11)(PyObject *);
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("cmd_reig", 0);
 
-  /* "botprsocial.pyx":745
+  /* "botprsocial.pyx":748
  * 
  * def cmd_reig(cfg: BotConfig) -> None:
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()             # <<<<<<<<<<<<<<
- *     if username:
- *         cfg.ig_username = username.lstrip("@")
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()             # <<<<<<<<<<<<<<
+ *     if not cookie:
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 745, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 748, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 745, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 748, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_t_7 = 1;
@@ -25105,11 +25172,11 @@ static PyObject *__pyx_pf_11botprsocial_46cmd_reig(CYTHON_UNUSED PyObject *__pyx
   }
   #endif
   {
-    PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_cyan_Username_Instagram_cyan};
+    PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_cyan_Tempel_Cookie_Instagram_cy};
     __pyx_t_3 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 745, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 748, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
   }
   __pyx_t_2 = __pyx_t_3;
@@ -25120,93 +25187,6 @@ static PyObject *__pyx_pf_11botprsocial_46cmd_reig(CYTHON_UNUSED PyObject *__pyx
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 745, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
-  }
-  __pyx_v_username = __pyx_t_1;
-  __pyx_t_1 = 0;
-
-  /* "botprsocial.pyx":746
- * def cmd_reig(cfg: BotConfig) -> None:
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()
- *     if username:             # <<<<<<<<<<<<<<
- *         cfg.ig_username = username.lstrip("@")
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()
-*/
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_username); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 746, __pyx_L1_error)
-  if (__pyx_t_8) {
-
-
-    /* "botprsocial.pyx":747
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()
- *     if username:
- *         cfg.ig_username = username.lstrip("@")             # <<<<<<<<<<<<<<
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:
-*/
-    __pyx_t_3 = __pyx_v_username;
-    __Pyx_INCREF(__pyx_t_3);
-    __pyx_t_7 = 0;
-    {
-      PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_mstate_global->__pyx_kp_u__19};
-      __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_lstrip, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-      __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 747, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_1);
-    }
-    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_ig_username, __pyx_t_1) < (0)) __PYX_ERR(0, 747, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-
-    /* "botprsocial.pyx":746
- * def cmd_reig(cfg: BotConfig) -> None:
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()
- *     if username:             # <<<<<<<<<<<<<<
- *         cfg.ig_username = username.lstrip("@")
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()
-*/
-  }
-
-  /* "botprsocial.pyx":748
- *     if username:
- *         cfg.ig_username = username.lstrip("@")
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()             # <<<<<<<<<<<<<<
- *     if cookie:
- *         cfg.ig_cookie = cookie
-*/
-  __pyx_t_6 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 748, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_4);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 748, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_5);
-  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  __pyx_t_7 = 1;
-  #if CYTHON_UNPACK_METHODS
-  if (unlikely(PyMethod_Check(__pyx_t_5))) {
-    __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_5);
-    assert(__pyx_t_6);
-    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_5);
-    __Pyx_INCREF(__pyx_t_6);
-    __Pyx_INCREF(__pyx__function);
-    __Pyx_DECREF_SET(__pyx_t_5, __pyx__function);
-    __pyx_t_7 = 0;
-  }
-  #endif
-  {
-    PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_kp_u_cyan_Cookie_Instagram_opsional};
-    __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 748, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_2);
-  }
-  __pyx_t_3 = __pyx_t_2;
-  __Pyx_INCREF(__pyx_t_3);
-  __pyx_t_7 = 0;
-  {
-    PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
-    __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 748, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
@@ -25214,107 +25194,371 @@ static PyObject *__pyx_pf_11botprsocial_46cmd_reig(CYTHON_UNUSED PyObject *__pyx
   __pyx_t_1 = 0;
 
   /* "botprsocial.pyx":749
- *         cfg.ig_username = username.lstrip("@")
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:             # <<<<<<<<<<<<<<
- *         cfg.ig_cookie = cookie
- *     save_config(cfg)
+ * def cmd_reig(cfg: BotConfig) -> None:
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()
+ *     if not cookie:             # <<<<<<<<<<<<<<
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
 */
   __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_cookie); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 749, __pyx_L1_error)
-  if (__pyx_t_8) {
+  __pyx_t_9 = (!__pyx_t_8);
+
+
+  if (__pyx_t_9) {
 
 
     /* "botprsocial.pyx":750
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:
- *         cfg.ig_cookie = cookie             # <<<<<<<<<<<<<<
- *     save_config(cfg)
- *     console.print("[green][OK] Pengaturan Instagram diperbarui.[/green]")
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()
+ *     if not cookie:
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")             # <<<<<<<<<<<<<<
+ *         return
+ *     cfg.ig_cookie = cookie
 */
-    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_ig_cookie, __pyx_v_cookie) < (0)) __PYX_ERR(0, 750, __pyx_L1_error)
+    __pyx_t_3 = NULL;
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 750, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 750, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_6);
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __pyx_t_7 = 1;
+    #if CYTHON_UNPACK_METHODS
+    if (unlikely(PyMethod_Check(__pyx_t_6))) {
+      __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_6);
+      assert(__pyx_t_3);
+      PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_6);
+      __Pyx_INCREF(__pyx_t_3);
+      __Pyx_INCREF(__pyx__function);
+      __Pyx_DECREF_SET(__pyx_t_6, __pyx__function);
+      __pyx_t_7 = 0;
+    }
+    #endif
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_yellow_Dibatalkan_tidak_ada_inp};
+      __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
+      __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 750, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+    /* "botprsocial.pyx":751
+ *     if not cookie:
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return             # <<<<<<<<<<<<<<
+ *     cfg.ig_cookie = cookie
+ *     # Otomatis ambil ds_user_id dari cookie jika ada (tanpa perlu ketik username)
+*/
+    {
+      PyObject *__pyx_temp;
+      {
+        __pyx_temp = __pyx_r;
+        __pyx_r = Py_None; __Pyx_INCREF(Py_None);
+      }
+      __Pyx_XDECREF(__pyx_temp);
+    }
+    goto __pyx_L0;
 
     /* "botprsocial.pyx":749
- *         cfg.ig_username = username.lstrip("@")
- *     cookie = console.input("[cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan]").strip()
- *     if cookie:             # <<<<<<<<<<<<<<
- *         cfg.ig_cookie = cookie
- *     save_config(cfg)
+ * def cmd_reig(cfg: BotConfig) -> None:
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()
+ *     if not cookie:             # <<<<<<<<<<<<<<
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
 */
   }
 
-  /* "botprsocial.pyx":751
- *     if cookie:
- *         cfg.ig_cookie = cookie
+  /* "botprsocial.pyx":752
+ *         console.print("[yellow][!] Dibatalkan, tidak ada input.[/yellow]")
+ *         return
+ *     cfg.ig_cookie = cookie             # <<<<<<<<<<<<<<
+ *     # Otomatis ambil ds_user_id dari cookie jika ada (tanpa perlu ketik username)
+ *     for part in cookie.split(";"):
+*/
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_ig_cookie, __pyx_v_cookie) < (0)) __PYX_ERR(0, 752, __pyx_L1_error)
+
+  /* "botprsocial.pyx":754
+ *     cfg.ig_cookie = cookie
+ *     # Otomatis ambil ds_user_id dari cookie jika ada (tanpa perlu ketik username)
+ *     for part in cookie.split(";"):             # <<<<<<<<<<<<<<
+ *         part = part.strip()
+ *         if part.startswith("ds_user_id="):
+*/
+  __pyx_t_6 = __pyx_v_cookie;
+  __Pyx_INCREF(__pyx_t_6);
+  __pyx_t_7 = 0;
+  {
+    PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_kp_u__19};
+    __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_split, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 754, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+  }
+  if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
+    __pyx_t_6 = __pyx_t_1; __Pyx_INCREF(__pyx_t_6);
+    __pyx_t_10 = 0;
+    __pyx_t_11 = NULL;
+  } else {
+    __pyx_t_10 = -1; __pyx_t_6 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 754, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_6);
+    __pyx_t_11 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_6); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 754, __pyx_L1_error)
+  }
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  for (;;) {
+    if (likely(!__pyx_t_11)) {
+      if (likely(PyList_CheckExact(__pyx_t_6))) {
+        {
+          Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_6);
+          #if !CYTHON_ASSUME_SAFE_SIZE
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 754, __pyx_L1_error)
+          #endif
+          if (__pyx_t_10 >= __pyx_temp) break;
+        }
+        __pyx_t_1 = __Pyx_PyList_GET_ITEM_REF(__pyx_t_6, __pyx_t_10, __Pyx_ReferenceSharing_OwnStrongReference);
+        ++__pyx_t_10;
+      } else {
+        {
+          Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_6);
+          #if !CYTHON_ASSUME_SAFE_SIZE
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 754, __pyx_L1_error)
+          #endif
+          if (__pyx_t_10 >= __pyx_temp) break;
+        }
+        #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+        __pyx_t_1 = __Pyx_NewRef(PyTuple_GET_ITEM(__pyx_t_6, __pyx_t_10));
+        #else
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_6, __pyx_t_10);
+        #endif
+        ++__pyx_t_10;
+      }
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 754, __pyx_L1_error)
+    } else {
+      __pyx_t_1 = __pyx_t_11(__pyx_t_6);
+      if (unlikely(!__pyx_t_1)) {
+        PyObject* exc_type = PyErr_Occurred();
+        if (exc_type) {
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 754, __pyx_L1_error)
+          PyErr_Clear();
+        }
+        break;
+      }
+    }
+    __Pyx_GOTREF(__pyx_t_1);
+    __Pyx_XDECREF_SET(__pyx_v_part, __pyx_t_1);
+    __pyx_t_1 = 0;
+
+    /* "botprsocial.pyx":755
+ *     # Otomatis ambil ds_user_id dari cookie jika ada (tanpa perlu ketik username)
+ *     for part in cookie.split(";"):
+ *         part = part.strip()             # <<<<<<<<<<<<<<
+ *         if part.startswith("ds_user_id="):
+ *             uid = part.split("=", 1)[1].strip()
+*/
+    __pyx_t_3 = __pyx_v_part;
+    __Pyx_INCREF(__pyx_t_3);
+    __pyx_t_7 = 0;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
+      __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 755, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __Pyx_DECREF_SET(__pyx_v_part, __pyx_t_1);
+    __pyx_t_1 = 0;
+
+    /* "botprsocial.pyx":756
+ *     for part in cookie.split(";"):
+ *         part = part.strip()
+ *         if part.startswith("ds_user_id="):             # <<<<<<<<<<<<<<
+ *             uid = part.split("=", 1)[1].strip()
+ *             if uid:
+*/
+    __pyx_t_3 = __pyx_v_part;
+    __Pyx_INCREF(__pyx_t_3);
+    __pyx_t_7 = 0;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_ds_user_id};
+      __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 756, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 756, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+    if (__pyx_t_9) {
+
+
+      /* "botprsocial.pyx":757
+ *         part = part.strip()
+ *         if part.startswith("ds_user_id="):
+ *             uid = part.split("=", 1)[1].strip()             # <<<<<<<<<<<<<<
+ *             if uid:
+ *                 cfg.ig_username = f"ID:{uid}"
+*/
+      __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_part, __pyx_mstate_global->__pyx_n_u_split); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 757, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_2);
+      __pyx_t_4 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[48], NULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 757, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_4, 1, long, 1, __Pyx_PyLong_From_long, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 757, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_2);
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      __pyx_t_3 = __pyx_t_2;
+      __Pyx_INCREF(__pyx_t_3);
+      __pyx_t_7 = 0;
+      {
+        PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
+        __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+        __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
+        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 757, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+      }
+      __pyx_v_uid = __pyx_t_1;
+      __pyx_t_1 = 0;
+
+      /* "botprsocial.pyx":758
+ *         if part.startswith("ds_user_id="):
+ *             uid = part.split("=", 1)[1].strip()
+ *             if uid:             # <<<<<<<<<<<<<<
+ *                 cfg.ig_username = f"ID:{uid}"
+ *             break
+*/
+      __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_v_uid); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 758, __pyx_L1_error)
+      if (__pyx_t_9) {
+
+
+        /* "botprsocial.pyx":759
+ *             uid = part.split("=", 1)[1].strip()
+ *             if uid:
+ *                 cfg.ig_username = f"ID:{uid}"             # <<<<<<<<<<<<<<
+ *             break
+ *     save_config(cfg)
+*/
+        __pyx_t_1 = __Pyx_PyObject_FormatSimple(__pyx_v_uid, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 759, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __pyx_t_2 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_ID, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 759, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_2);
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+        if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_ig_username, __pyx_t_2) < (0)) __PYX_ERR(0, 759, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+
+        /* "botprsocial.pyx":758
+ *         if part.startswith("ds_user_id="):
+ *             uid = part.split("=", 1)[1].strip()
+ *             if uid:             # <<<<<<<<<<<<<<
+ *                 cfg.ig_username = f"ID:{uid}"
+ *             break
+*/
+      }
+
+      /* "botprsocial.pyx":760
+ *             if uid:
+ *                 cfg.ig_username = f"ID:{uid}"
+ *             break             # <<<<<<<<<<<<<<
+ *     save_config(cfg)
+ *     console.print("[green][OK] Cookie Instagram tersimpan (tanpa username).[/green]")
+*/
+      goto __pyx_L5_break;
+
+      /* "botprsocial.pyx":756
+ *     for part in cookie.split(";"):
+ *         part = part.strip()
+ *         if part.startswith("ds_user_id="):             # <<<<<<<<<<<<<<
+ *             uid = part.split("=", 1)[1].strip()
+ *             if uid:
+*/
+    }
+
+    /* "botprsocial.pyx":754
+ *     cfg.ig_cookie = cookie
+ *     # Otomatis ambil ds_user_id dari cookie jika ada (tanpa perlu ketik username)
+ *     for part in cookie.split(";"):             # <<<<<<<<<<<<<<
+ *         part = part.strip()
+ *         if part.startswith("ds_user_id="):
+*/
+  }
+  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+  goto __pyx_L8_for_end;
+  __pyx_L5_break:;
+  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+  goto __pyx_L8_for_end;
+  __pyx_L8_for_end:;
+
+  /* "botprsocial.pyx":761
+ *                 cfg.ig_username = f"ID:{uid}"
+ *             break
  *     save_config(cfg)             # <<<<<<<<<<<<<<
- *     console.print("[green][OK] Pengaturan Instagram diperbarui.[/green]")
+ *     console.print("[green][OK] Cookie Instagram tersimpan (tanpa username).[/green]")
  * 
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 751, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 761, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_7 = 1;
+  #if CYTHON_UNPACK_METHODS
+  if (unlikely(PyMethod_Check(__pyx_t_1))) {
+    __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_1);
+    assert(__pyx_t_2);
+    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_1);
+    __Pyx_INCREF(__pyx_t_2);
+    __Pyx_INCREF(__pyx__function);
+    __Pyx_DECREF_SET(__pyx_t_1, __pyx__function);
+    __pyx_t_7 = 0;
+  }
+  #endif
+  {
+    PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_cfg};
+    __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_1, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 761, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_6);
+  }
+  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+
+  /* "botprsocial.pyx":762
+ *             break
+ *     save_config(cfg)
+ *     console.print("[green][OK] Cookie Instagram tersimpan (tanpa username).[/green]")             # <<<<<<<<<<<<<<
+ * 
+ * 
+*/
+  __pyx_t_1 = NULL;
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 762, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 762, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_3))) {
-    __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_3);
-    assert(__pyx_t_2);
+    __pyx_t_1 = PyMethod_GET_SELF(__pyx_t_3);
+    assert(__pyx_t_1);
     PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_3);
-    __Pyx_INCREF(__pyx_t_2);
+    __Pyx_INCREF(__pyx_t_1);
     __Pyx_INCREF(__pyx__function);
     __Pyx_DECREF_SET(__pyx_t_3, __pyx__function);
     __pyx_t_7 = 0;
   }
   #endif
   {
-    PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_cfg};
-    __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+    PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_mstate_global->__pyx_kp_u_green_OK_Cookie_Instagram_tersi};
+    __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 751, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 762, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_6);
   }
-  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-  /* "botprsocial.pyx":752
- *         cfg.ig_cookie = cookie
- *     save_config(cfg)
- *     console.print("[green][OK] Pengaturan Instagram diperbarui.[/green]")             # <<<<<<<<<<<<<<
- * 
- * 
-*/
-  __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 752, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 752, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_5);
-  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_7 = 1;
-  #if CYTHON_UNPACK_METHODS
-  if (unlikely(PyMethod_Check(__pyx_t_5))) {
-    __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_5);
-    assert(__pyx_t_3);
-    PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_5);
-    __Pyx_INCREF(__pyx_t_3);
-    __Pyx_INCREF(__pyx__function);
-    __Pyx_DECREF_SET(__pyx_t_5, __pyx__function);
-    __pyx_t_7 = 0;
-  }
-  #endif
-  {
-    PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_green_OK_Pengaturan_Instagram_d};
-    __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 752, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
-  }
-  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-
-  /* "botprsocial.pyx":744
+  /* "botprsocial.pyx":747
  * 
  * 
  * def cmd_reig(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()
- *     if username:
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()
+ *     if not cookie:
 */
 
   /* function exit code */
@@ -25330,14 +25574,15 @@ static PyObject *__pyx_pf_11botprsocial_46cmd_reig(CYTHON_UNUSED PyObject *__pyx
   __Pyx_AddTraceback("botprsocial.cmd_reig", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
-  __Pyx_XDECREF(__pyx_v_username);
   __Pyx_XDECREF(__pyx_v_cookie);
+  __Pyx_XDECREF(__pyx_v_part);
+  __Pyx_XDECREF(__pyx_v_uid);
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "botprsocial.pyx":755
+/* "botprsocial.pyx":765
  * 
  * 
  * def cmd_check() -> None:             # <<<<<<<<<<<<<<
@@ -25387,39 +25632,39 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("cmd_check", 0);
 
-  /* "botprsocial.pyx":756
+  /* "botprsocial.pyx":766
  * 
  * def cmd_check() -> None:
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:             # <<<<<<<<<<<<<<
  *         if path.is_file():
  *             lines = path.read_text(encoding="utf-8").splitlines()[-15:]
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_HISTORY_LOG); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 756, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_HISTORY_LOG); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 766, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 756, __pyx_L1_error)
+  __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 766, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_kp_u_history_log);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_kp_u_history_log);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_mstate_global->__pyx_kp_u_history_log) != (0)) __PYX_ERR(0, 756, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_mstate_global->__pyx_kp_u_history_log) != (0)) __PYX_ERR(0, 766, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_1) != (0)) __PYX_ERR(0, 756, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_1) != (0)) __PYX_ERR(0, 766, __pyx_L1_error);
   __pyx_t_1 = 0;
-  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_DEBUG_LOG); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 756, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_DEBUG_LOG); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 766, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_3 = PyTuple_New(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 756, __pyx_L1_error)
+  __pyx_t_3 = PyTuple_New(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 766, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_kp_u_debug_ig_log);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_kp_u_debug_ig_log);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_mstate_global->__pyx_kp_u_debug_ig_log) != (0)) __PYX_ERR(0, 756, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_mstate_global->__pyx_kp_u_debug_ig_log) != (0)) __PYX_ERR(0, 766, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_1) != (0)) __PYX_ERR(0, 756, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_1) != (0)) __PYX_ERR(0, 766, __pyx_L1_error);
   __pyx_t_1 = 0;
-  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 756, __pyx_L1_error)
+  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 766, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_GIVEREF(__pyx_t_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_t_2) != (0)) __PYX_ERR(0, 756, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_t_2) != (0)) __PYX_ERR(0, 766, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_3);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_t_3) != (0)) __PYX_ERR(0, 756, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_t_3) != (0)) __PYX_ERR(0, 766, __pyx_L1_error);
   __pyx_t_2 = 0;
   __pyx_t_3 = 0;
   __pyx_t_3 = __pyx_t_1; __Pyx_INCREF(__pyx_t_3);
@@ -25433,16 +25678,16 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
     __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_4);
     #endif
     ++__pyx_t_4;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 756, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 766, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    if (!(likely(PyTuple_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("tuple", __pyx_t_1))) __PYX_ERR(0, 756, __pyx_L1_error)
+    if (!(likely(PyTuple_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("tuple", __pyx_t_1))) __PYX_ERR(0, 766, __pyx_L1_error)
     if (likely(__pyx_t_1 != Py_None)) {
       PyObject* sequence = __pyx_t_1;
       Py_ssize_t size = __Pyx_PyTuple_GET_SIZE(sequence);
       if (unlikely(size != 2)) {
         if (size > 2) __Pyx_RaiseTooManyValuesError(2);
         else if (size >= 0) __Pyx_RaiseNeedMoreValuesError(size);
-        __PYX_ERR(0, 756, __pyx_L1_error)
+        __PYX_ERR(0, 766, __pyx_L1_error)
       }
       #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
       __pyx_t_2 = PyTuple_GET_ITEM(sequence, 0);
@@ -25450,22 +25695,22 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
       __pyx_t_5 = PyTuple_GET_ITEM(sequence, 1);
       __Pyx_INCREF(__pyx_t_5);
       #else
-      __pyx_t_2 = __Pyx_PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 756, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 766, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
-      __pyx_t_5 = __Pyx_PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 756, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 766, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       #endif
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     } else {
-      __Pyx_RaiseNoneNotIterableError(); __PYX_ERR(0, 756, __pyx_L1_error)
+      __Pyx_RaiseNoneNotIterableError(); __PYX_ERR(0, 766, __pyx_L1_error)
     }
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_2))) __PYX_ERR(0, 756, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_2))) __PYX_ERR(0, 766, __pyx_L1_error)
     __Pyx_XDECREF_SET(__pyx_v_label, ((PyObject*)__pyx_t_2));
     __pyx_t_2 = 0;
     __Pyx_XDECREF_SET(__pyx_v_path, __pyx_t_5);
     __pyx_t_5 = 0;
 
-    /* "botprsocial.pyx":757
+    /* "botprsocial.pyx":767
  * def cmd_check() -> None:
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:
  *         if path.is_file():             # <<<<<<<<<<<<<<
@@ -25479,15 +25724,15 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
       PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_is_file, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 757, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 767, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
-    __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 757, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 767, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     if (__pyx_t_7) {
 
 
-      /* "botprsocial.pyx":758
+      /* "botprsocial.pyx":768
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:
  *         if path.is_file():
  *             lines = path.read_text(encoding="utf-8").splitlines()[-15:]             # <<<<<<<<<<<<<<
@@ -25503,13 +25748,13 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_utf_8};
         #if CYTHON_VECTORCALL
         __pyx_t_9 = __pyx_mstate_global->__pyx_tuple[2];
-        if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 758, __pyx_L1_error)
+        if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 768, __pyx_L1_error)
         __Pyx_INCREF(__pyx_t_9);
         #else
         {
           PyObject *__pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_encoding};
           __pyx_t_9 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+1, 1);
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 758, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 768, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
         }
         #endif
@@ -25518,7 +25763,7 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         #if CYTHON_VECTORCALL
         #endif
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 758, __pyx_L1_error)
+        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 768, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_2);
       }
       __pyx_t_5 = __pyx_t_2;
@@ -25529,16 +25774,16 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_splitlines, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 758, __pyx_L1_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 768, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
-      __pyx_t_2 = __Pyx_PyObject_GetSlice(__pyx_t_1, -15L, 0, NULL, NULL, &__pyx_mstate_global->__pyx_slice[6], 1, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 758, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_GetSlice(__pyx_t_1, -15L, 0, NULL, NULL, &__pyx_mstate_global->__pyx_slice[6], 1, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 768, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
       __Pyx_XDECREF_SET(__pyx_v_lines, __pyx_t_2);
       __pyx_t_2 = 0;
 
-      /* "botprsocial.pyx":759
+      /* "botprsocial.pyx":769
  *         if path.is_file():
  *             lines = path.read_text(encoding="utf-8").splitlines()[-15:]
  *             console.print(Panel("\n".join(lines) or "(kosong)", title=label, border_style="yellow"))             # <<<<<<<<<<<<<<
@@ -25546,17 +25791,17 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
  *             console.print(f"[dim]{label} belum dibuat.[/dim]")
 */
       __pyx_t_1 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 759, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 769, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 759, __pyx_L1_error)
+      __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 769, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_9);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __pyx_t_8 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_mstate_global->__pyx_n_u_Panel); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 759, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_mstate_global->__pyx_n_u_Panel); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 769, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
-      __pyx_t_12 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__4, __pyx_v_lines); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 759, __pyx_L1_error)
+      __pyx_t_12 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__4, __pyx_v_lines); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 769, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_t_12); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 759, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_t_12); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 769, __pyx_L1_error)
       if (!__pyx_t_7) {
         __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
       } else {
@@ -25586,13 +25831,13 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         PyObject *__pyx_callargs[4] = {__pyx_t_8, __pyx_t_11, __pyx_v_label, __pyx_mstate_global->__pyx_n_u_yellow};
         #if CYTHON_VECTORCALL
         __pyx_t_12 = __pyx_mstate_global->__pyx_tuple[43];
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 759, __pyx_L1_error)
+        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 769, __pyx_L1_error)
         __Pyx_INCREF(__pyx_t_12);
         #else
         {
           PyObject *__pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_title, __pyx_mstate_global->__pyx_n_u_border_style};
           __pyx_t_12 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+2, 2);
-          if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 759, __pyx_L1_error)
+          if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 769, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_12);
         }
         #endif
@@ -25603,7 +25848,7 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         #endif
         __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 759, __pyx_L1_error)
+        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 769, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
       }
       __pyx_t_6 = 1;
@@ -25624,12 +25869,12 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
         __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 759, __pyx_L1_error)
+        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 769, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_2);
       }
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-      /* "botprsocial.pyx":757
+      /* "botprsocial.pyx":767
  * def cmd_check() -> None:
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:
  *         if path.is_file():             # <<<<<<<<<<<<<<
@@ -25639,7 +25884,7 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
       goto __pyx_L5;
     }
 
-    /* "botprsocial.pyx":761
+    /* "botprsocial.pyx":771
  *             console.print(Panel("\n".join(lines) or "(kosong)", title=label, border_style="yellow"))
  *         else:
  *             console.print(f"[dim]{label} belum dibuat.[/dim]")             # <<<<<<<<<<<<<<
@@ -25648,12 +25893,12 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
 */
     /*else*/ {
       __pyx_t_9 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 761, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 771, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 761, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 771, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      __pyx_t_5 = __Pyx_PyUnicode_Unicode(__pyx_v_label); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 761, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_PyUnicode_Unicode(__pyx_v_label); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 771, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_dim;
       __pyx_t_13[1] = __pyx_t_5;
@@ -25667,7 +25912,7 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
       __pyx_t_15 |= __Pyx_PyUnicode_KIND_04(__pyx_t_13[1]);
       #endif
       __pyx_t_10 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, __pyx_t_14, __pyx_t_15);
-      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 761, __pyx_L1_error)
+      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 771, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __pyx_t_6 = 1;
@@ -25688,14 +25933,14 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
         __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 761, __pyx_L1_error)
+        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 771, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_2);
       }
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
     __pyx_L5:;
 
-    /* "botprsocial.pyx":756
+    /* "botprsocial.pyx":766
  * 
  * def cmd_check() -> None:
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:             # <<<<<<<<<<<<<<
@@ -25705,7 +25950,7 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
   }
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "botprsocial.pyx":755
+  /* "botprsocial.pyx":765
  * 
  * 
  * def cmd_check() -> None:             # <<<<<<<<<<<<<<
@@ -25737,7 +25982,7 @@ static PyObject *__pyx_pf_11botprsocial_48cmd_check(CYTHON_UNUSED PyObject *__py
   return __pyx_r;
 }
 
-/* "botprsocial.pyx":764
+/* "botprsocial.pyx":774
  * 
  * 
  * def cmd_reset(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
@@ -25784,32 +26029,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_cfg,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 764, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 774, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 764, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 774, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "cmd_reset", 0) < (0)) __PYX_ERR(0, 764, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "cmd_reset", 0) < (0)) __PYX_ERR(0, 774, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("cmd_reset", 1, 1, 1, i); __PYX_ERR(0, 764, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("cmd_reset", 1, 1, 1, i); __PYX_ERR(0, 774, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 764, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 774, __pyx_L3_error)
     }
     __pyx_v_cfg = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("cmd_reset", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 764, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("cmd_reset", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 774, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -25843,16 +26088,16 @@ static PyObject *__pyx_pf_11botprsocial_50cmd_reset(CYTHON_UNUSED PyObject *__py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("cmd_reset", 0);
 
-  /* "botprsocial.pyx":765
+  /* "botprsocial.pyx":775
  * 
  * def cmd_reset(cfg: BotConfig) -> None:
  *     cfg.social_account_id = ""             # <<<<<<<<<<<<<<
  *     save_config(cfg)
  *     console.print("[green][OK] Cache social_account_id berhasil dihapus.[/green]")
 */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_social_account_id, __pyx_mstate_global->__pyx_kp_u__5) < (0)) __PYX_ERR(0, 765, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_social_account_id, __pyx_mstate_global->__pyx_kp_u__5) < (0)) __PYX_ERR(0, 775, __pyx_L1_error)
 
-  /* "botprsocial.pyx":766
+  /* "botprsocial.pyx":776
  * def cmd_reset(cfg: BotConfig) -> None:
  *     cfg.social_account_id = ""
  *     save_config(cfg)             # <<<<<<<<<<<<<<
@@ -25860,7 +26105,7 @@ static PyObject *__pyx_pf_11botprsocial_50cmd_reset(CYTHON_UNUSED PyObject *__py
  * 
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 766, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 776, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -25879,12 +26124,12 @@ static PyObject *__pyx_pf_11botprsocial_50cmd_reset(CYTHON_UNUSED PyObject *__py
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 766, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 776, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":767
+  /* "botprsocial.pyx":777
  *     cfg.social_account_id = ""
  *     save_config(cfg)
  *     console.print("[green][OK] Cache social_account_id berhasil dihapus.[/green]")             # <<<<<<<<<<<<<<
@@ -25892,9 +26137,9 @@ static PyObject *__pyx_pf_11botprsocial_50cmd_reset(CYTHON_UNUSED PyObject *__py
  * 
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 767, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 777, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 767, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 777, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_t_4 = 1;
@@ -25914,12 +26159,12 @@ static PyObject *__pyx_pf_11botprsocial_50cmd_reset(CYTHON_UNUSED PyObject *__py
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 767, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 777, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":764
+  /* "botprsocial.pyx":774
  * 
  * 
  * def cmd_reset(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
@@ -25943,7 +26188,7 @@ static PyObject *__pyx_pf_11botprsocial_50cmd_reset(CYTHON_UNUSED PyObject *__py
   return __pyx_r;
 }
 
-/* "botprsocial.pyx":770
+/* "botprsocial.pyx":780
  * 
  * 
  * def cmd_set(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
@@ -25990,32 +26235,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_cfg,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 770, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 780, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 770, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 780, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "cmd_set", 0) < (0)) __PYX_ERR(0, 770, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "cmd_set", 0) < (0)) __PYX_ERR(0, 780, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("cmd_set", 1, 1, 1, i); __PYX_ERR(0, 770, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("cmd_set", 1, 1, 1, i); __PYX_ERR(0, 780, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 770, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 780, __pyx_L3_error)
     }
     __pyx_v_cfg = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("cmd_set", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 770, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("cmd_set", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 780, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -26069,7 +26314,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("cmd_set", 0);
 
-  /* "botprsocial.pyx":771
+  /* "botprsocial.pyx":781
  * 
  * def cmd_set(cfg: BotConfig) -> None:
  *     console.print("[cyan]Atur task yang ingin dijalankan (y/n):[/cyan]")             # <<<<<<<<<<<<<<
@@ -26077,9 +26322,9 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
  *         curr = "y" if cfg.enabled_tasks.get(task) else "n"
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 771, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 781, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 771, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 781, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_t_5 = 1;
@@ -26099,19 +26344,19 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 771, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 781, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":772
+  /* "botprsocial.pyx":782
  * def cmd_set(cfg: BotConfig) -> None:
  *     console.print("[cyan]Atur task yang ingin dijalankan (y/n):[/cyan]")
  *     for task in ("follow", "like", "comment"):             # <<<<<<<<<<<<<<
  *         curr = "y" if cfg.enabled_tasks.get(task) else "n"
  *         ans = console.input(f"  {task.capitalize()} [{curr}]: ").strip().lower()
 */
-  __pyx_t_1 = __pyx_mstate_global->__pyx_tuple[48]; __Pyx_INCREF(__pyx_t_1);
+  __pyx_t_1 = __pyx_mstate_global->__pyx_tuple[49]; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_6 = 0;
   for (;;) {
     if (__pyx_t_6 >= 3) break;
@@ -26121,20 +26366,20 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_4 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_6);
     #endif
     ++__pyx_t_6;
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 772, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 782, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_4))||((__pyx_t_4) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_4))) __PYX_ERR(0, 772, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_4))||((__pyx_t_4) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_4))) __PYX_ERR(0, 782, __pyx_L1_error)
     __Pyx_XDECREF_SET(__pyx_v_task, ((PyObject*)__pyx_t_4));
     __pyx_t_4 = 0;
 
-    /* "botprsocial.pyx":773
+    /* "botprsocial.pyx":783
  *     console.print("[cyan]Atur task yang ingin dijalankan (y/n):[/cyan]")
  *     for task in ("follow", "like", "comment"):
  *         curr = "y" if cfg.enabled_tasks.get(task) else "n"             # <<<<<<<<<<<<<<
  *         ans = console.input(f"  {task.capitalize()} [{curr}]: ").strip().lower()
  *         if ans in ("y", "yes", "1"):
 */
-    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_enabled_tasks); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 773, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_enabled_tasks); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 783, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __pyx_t_3 = __pyx_t_7;
     __Pyx_INCREF(__pyx_t_3);
@@ -26144,10 +26389,10 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
       __pyx_t_2 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 773, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 783, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
     }
-    __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 773, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 783, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     if (__pyx_t_8) {
       __Pyx_INCREF(__pyx_mstate_global->__pyx_n_u_y);
@@ -26160,7 +26405,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __Pyx_XDECREF_SET(__pyx_v_curr, ((PyObject*)__pyx_t_4));
     __pyx_t_4 = 0;
 
-    /* "botprsocial.pyx":774
+    /* "botprsocial.pyx":784
  *     for task in ("follow", "like", "comment"):
  *         curr = "y" if cfg.enabled_tasks.get(task) else "n"
  *         ans = console.input(f"  {task.capitalize()} [{curr}]: ").strip().lower()             # <<<<<<<<<<<<<<
@@ -26168,21 +26413,21 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
  *             cfg.enabled_tasks[task] = True
 */
     __pyx_t_10 = NULL;
-    __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 774, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 784, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_11);
-    __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 774, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 784, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_12);
     __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-    __pyx_t_11 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__capitalize, __pyx_v_task); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 774, __pyx_L1_error)
+    __pyx_t_11 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__capitalize, __pyx_v_task); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 784, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_11);
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_11)) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_11))) __PYX_ERR(0, 774, __pyx_L1_error)
-    __pyx_t_13 = __Pyx_PyUnicode_Unicode(__pyx_v_curr); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 774, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_11)) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_11))) __PYX_ERR(0, 784, __pyx_L1_error)
+    __pyx_t_13 = __Pyx_PyUnicode_Unicode(__pyx_v_curr); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 784, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_13);
-    __pyx_t_14[0] = __pyx_mstate_global->__pyx_kp_u__20;
+    __pyx_t_14[0] = __pyx_mstate_global->__pyx_kp_u__21;
     __pyx_t_14[1] = __pyx_t_11;
-    __pyx_t_14[2] = __pyx_mstate_global->__pyx_kp_u__21;
+    __pyx_t_14[2] = __pyx_mstate_global->__pyx_kp_u__22;
     __pyx_t_14[3] = __pyx_t_13;
-    __pyx_t_14[4] = __pyx_mstate_global->__pyx_kp_u__22;
+    __pyx_t_14[4] = __pyx_mstate_global->__pyx_kp_u__23;
     __pyx_t_15 = 7;
     #if __Pyx_PyUnicode_Join_CAN_USE_KIND_AND_LENGTH
     __pyx_t_15 += __Pyx_PyUnicode_GET_LENGTH(__pyx_t_14[1]) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_14[3]);
@@ -26192,7 +26437,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_16 |= __Pyx_PyUnicode_KIND_04(__pyx_t_14[1]) | __Pyx_PyUnicode_KIND_04(__pyx_t_14[3]);
     #endif
     __pyx_t_17 = __Pyx_PyUnicode_Join(__pyx_t_14, 5, __pyx_t_15, __pyx_t_16);
-    if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 774, __pyx_L1_error)
+    if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 784, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_17);
     __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
     __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
@@ -26214,7 +26459,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
       __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
       __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
       __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 774, __pyx_L1_error)
+      if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 784, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_9);
     }
     __pyx_t_3 = __pyx_t_9;
@@ -26225,7 +26470,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
       __pyx_t_7 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
       __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-      if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 774, __pyx_L1_error)
+      if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 784, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
     }
     __pyx_t_2 = __pyx_t_7;
@@ -26236,13 +26481,13 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
       __pyx_t_4 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_lower, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 774, __pyx_L1_error)
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 784, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
     }
     __Pyx_XDECREF_SET(__pyx_v_ans, __pyx_t_4);
     __pyx_t_4 = 0;
 
-    /* "botprsocial.pyx":775
+    /* "botprsocial.pyx":785
  *         curr = "y" if cfg.enabled_tasks.get(task) else "n"
  *         ans = console.input(f"  {task.capitalize()} [{curr}]: ").strip().lower()
  *         if ans in ("y", "yes", "1"):             # <<<<<<<<<<<<<<
@@ -26251,7 +26496,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 */
     __Pyx_INCREF(__pyx_v_ans);
     __pyx_t_4 = __pyx_v_ans;
-    __pyx_t_18 = (__Pyx_PyObject_Equals_obj_ch121(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_y, Py_EQ)); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 775, __pyx_L1_error)
+    __pyx_t_18 = (__Pyx_PyObject_Equals_obj_ch121(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_y, Py_EQ)); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 785, __pyx_L1_error)
     if (!__pyx_t_18) {
 
     } else {
@@ -26260,7 +26505,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 
       goto __pyx_L6_bool_binop_done;
     }
-    __pyx_t_18 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_yes, Py_EQ); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 775, __pyx_L1_error)
+    __pyx_t_18 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_yes, Py_EQ); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 785, __pyx_L1_error)
     if (!__pyx_t_18) {
 
     } else {
@@ -26269,7 +26514,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 
       goto __pyx_L6_bool_binop_done;
     }
-    __pyx_t_18 = (__Pyx_PyObject_Equals_obj_ch49(__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_1_2, Py_EQ)); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 775, __pyx_L1_error)
+    __pyx_t_18 = (__Pyx_PyObject_Equals_obj_ch49(__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_1_2, Py_EQ)); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 785, __pyx_L1_error)
 
     __pyx_t_8 = __pyx_t_18;
 
@@ -26281,19 +26526,19 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     if (__pyx_t_18) {
 
 
-      /* "botprsocial.pyx":776
+      /* "botprsocial.pyx":786
  *         ans = console.input(f"  {task.capitalize()} [{curr}]: ").strip().lower()
  *         if ans in ("y", "yes", "1"):
  *             cfg.enabled_tasks[task] = True             # <<<<<<<<<<<<<<
  *         elif ans in ("n", "no", "0"):
  *             cfg.enabled_tasks[task] = False
 */
-      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_enabled_tasks); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 776, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_enabled_tasks); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 786, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_v_task, Py_True) < 0))) __PYX_ERR(0, 776, __pyx_L1_error)
+      if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_v_task, Py_True) < 0))) __PYX_ERR(0, 786, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "botprsocial.pyx":775
+      /* "botprsocial.pyx":785
  *         curr = "y" if cfg.enabled_tasks.get(task) else "n"
  *         ans = console.input(f"  {task.capitalize()} [{curr}]: ").strip().lower()
  *         if ans in ("y", "yes", "1"):             # <<<<<<<<<<<<<<
@@ -26303,7 +26548,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
       goto __pyx_L5;
     }
 
-    /* "botprsocial.pyx":777
+    /* "botprsocial.pyx":787
  *         if ans in ("y", "yes", "1"):
  *             cfg.enabled_tasks[task] = True
  *         elif ans in ("n", "no", "0"):             # <<<<<<<<<<<<<<
@@ -26312,7 +26557,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 */
     __Pyx_INCREF(__pyx_v_ans);
     __pyx_t_4 = __pyx_v_ans;
-    __pyx_t_8 = (__Pyx_PyObject_Equals_obj_ch110(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_n, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 777, __pyx_L1_error)
+    __pyx_t_8 = (__Pyx_PyObject_Equals_obj_ch110(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_n, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 787, __pyx_L1_error)
     if (!__pyx_t_8) {
 
     } else {
@@ -26321,7 +26566,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 
       goto __pyx_L9_bool_binop_done;
     }
-    __pyx_t_8 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_no, Py_EQ); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 777, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_no, Py_EQ); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 787, __pyx_L1_error)
     if (!__pyx_t_8) {
 
     } else {
@@ -26330,7 +26575,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 
       goto __pyx_L9_bool_binop_done;
     }
-    __pyx_t_8 = (__Pyx_PyObject_Equals_obj_ch48(__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_0_2, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 777, __pyx_L1_error)
+    __pyx_t_8 = (__Pyx_PyObject_Equals_obj_ch48(__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_0_2, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 787, __pyx_L1_error)
 
     __pyx_t_18 = __pyx_t_8;
 
@@ -26342,19 +26587,19 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     if (__pyx_t_8) {
 
 
-      /* "botprsocial.pyx":778
+      /* "botprsocial.pyx":788
  *             cfg.enabled_tasks[task] = True
  *         elif ans in ("n", "no", "0"):
  *             cfg.enabled_tasks[task] = False             # <<<<<<<<<<<<<<
  *     d_min = console.input(f"  Jeda minimum detik [{cfg.min_delay}]: ").strip()
  *     d_max = console.input(f"  Jeda maksimum detik [{cfg.max_delay}]: ").strip()
 */
-      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_enabled_tasks); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 778, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_enabled_tasks); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 788, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_v_task, Py_False) < 0))) __PYX_ERR(0, 778, __pyx_L1_error)
+      if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_v_task, Py_False) < 0))) __PYX_ERR(0, 788, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "botprsocial.pyx":777
+      /* "botprsocial.pyx":787
  *         if ans in ("y", "yes", "1"):
  *             cfg.enabled_tasks[task] = True
  *         elif ans in ("n", "no", "0"):             # <<<<<<<<<<<<<<
@@ -26364,7 +26609,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     }
     __pyx_L5:;
 
-    /* "botprsocial.pyx":772
+    /* "botprsocial.pyx":782
  * def cmd_set(cfg: BotConfig) -> None:
  *     console.print("[cyan]Atur task yang ingin dijalankan (y/n):[/cyan]")
  *     for task in ("follow", "like", "comment"):             # <<<<<<<<<<<<<<
@@ -26374,7 +26619,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":779
+  /* "botprsocial.pyx":789
  *         elif ans in ("n", "no", "0"):
  *             cfg.enabled_tasks[task] = False
  *     d_min = console.input(f"  Jeda minimum detik [{cfg.min_delay}]: ").strip()             # <<<<<<<<<<<<<<
@@ -26382,19 +26627,19 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
  *     if d_min.isdigit():
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 779, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 789, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 779, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 789, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_min_delay); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 779, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_min_delay); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 789, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_t_9, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 779, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_t_9, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 789, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
   __pyx_t_19[0] = __pyx_mstate_global->__pyx_kp_u_Jeda_minimum_detik;
   __pyx_t_19[1] = __pyx_t_12;
-  __pyx_t_19[2] = __pyx_mstate_global->__pyx_kp_u__22;
+  __pyx_t_19[2] = __pyx_mstate_global->__pyx_kp_u__23;
   __pyx_t_6 = 25;
   #if __Pyx_PyUnicode_Join_CAN_USE_KIND_AND_LENGTH
   __pyx_t_6 += __Pyx_PyUnicode_GET_LENGTH(__pyx_t_19[1]);
@@ -26404,7 +26649,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
   __pyx_t_16 |= __Pyx_PyUnicode_KIND_04(__pyx_t_19[1]);
   #endif
   __pyx_t_9 = __Pyx_PyUnicode_Join(__pyx_t_19, 3, __pyx_t_6, __pyx_t_16);
-  if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 779, __pyx_L1_error)
+  if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 789, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
   __pyx_t_5 = 1;
@@ -26425,7 +26670,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 779, __pyx_L1_error)
+    if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 789, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
   }
   __pyx_t_4 = __pyx_t_7;
@@ -26436,13 +26681,13 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 779, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 789, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_d_min = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":780
+  /* "botprsocial.pyx":790
  *             cfg.enabled_tasks[task] = False
  *     d_min = console.input(f"  Jeda minimum detik [{cfg.min_delay}]: ").strip()
  *     d_max = console.input(f"  Jeda maksimum detik [{cfg.max_delay}]: ").strip()             # <<<<<<<<<<<<<<
@@ -26450,19 +26695,19 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
  *         cfg.min_delay = max(5, int(d_min))
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 780, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 790, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 780, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_input); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 790, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_max_delay); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 780, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_max_delay); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 790, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_t_9, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 780, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_t_9, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 790, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
   __pyx_t_19[0] = __pyx_mstate_global->__pyx_kp_u_Jeda_maksimum_detik;
   __pyx_t_19[1] = __pyx_t_12;
-  __pyx_t_19[2] = __pyx_mstate_global->__pyx_kp_u__22;
+  __pyx_t_19[2] = __pyx_mstate_global->__pyx_kp_u__23;
   __pyx_t_6 = 26;
   #if __Pyx_PyUnicode_Join_CAN_USE_KIND_AND_LENGTH
   __pyx_t_6 += __Pyx_PyUnicode_GET_LENGTH(__pyx_t_19[1]);
@@ -26472,7 +26717,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
   __pyx_t_16 |= __Pyx_PyUnicode_KIND_04(__pyx_t_19[1]);
   #endif
   __pyx_t_9 = __Pyx_PyUnicode_Join(__pyx_t_19, 3, __pyx_t_6, __pyx_t_16);
-  if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 780, __pyx_L1_error)
+  if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 790, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
   __pyx_t_5 = 1;
@@ -26493,7 +26738,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 780, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 790, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
   }
   __pyx_t_7 = __pyx_t_4;
@@ -26504,13 +26749,13 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 780, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 790, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_d_max = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":781
+  /* "botprsocial.pyx":791
  *     d_min = console.input(f"  Jeda minimum detik [{cfg.min_delay}]: ").strip()
  *     d_max = console.input(f"  Jeda maksimum detik [{cfg.max_delay}]: ").strip()
  *     if d_min.isdigit():             # <<<<<<<<<<<<<<
@@ -26524,36 +26769,36 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_isdigit, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 781, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 791, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 781, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 791, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_8) {
 
 
-    /* "botprsocial.pyx":782
+    /* "botprsocial.pyx":792
  *     d_max = console.input(f"  Jeda maksimum detik [{cfg.max_delay}]: ").strip()
  *     if d_min.isdigit():
  *         cfg.min_delay = max(5, int(d_min))             # <<<<<<<<<<<<<<
  *     if d_max.isdigit():
  *         cfg.max_delay = max(cfg.min_delay, int(d_max))
 */
-    __pyx_t_1 = __Pyx_PyNumber_Int(__pyx_v_d_min); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 782, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyNumber_Int(__pyx_v_d_min); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 792, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
 
     __pyx_t_20 = 5;
-    __pyx_t_7 = __Pyx_PyLong_From_long(__pyx_t_20); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 782, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyLong_From_long(__pyx_t_20); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 792, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_8 = __Pyx_PyObject_CompareBoolGt_int_int(__pyx_t_1, __pyx_t_7, Py_GT); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 782, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_CompareBoolGt_int_int(__pyx_t_1, __pyx_t_7, Py_GT); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 792, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     if (__pyx_t_8) {
       __Pyx_INCREF(__pyx_t_1);
       __pyx_t_4 = __pyx_t_1;
     } else {
-      __pyx_t_7 = __Pyx_PyLong_From_long(__pyx_t_20); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 782, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_PyLong_From_long(__pyx_t_20); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 792, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
-      if (__Pyx_PyInt_FromNumber(&__pyx_t_7, NULL, 0) < (0)) __PYX_ERR(0, 782, __pyx_L1_error)
+      if (__Pyx_PyInt_FromNumber(&__pyx_t_7, NULL, 0) < (0)) __PYX_ERR(0, 792, __pyx_L1_error)
       __pyx_t_4 = __pyx_t_7;
       __pyx_t_7 = 0;
     }
@@ -26562,10 +26807,10 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __pyx_t_4;
     __Pyx_INCREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_min_delay, __pyx_t_1) < (0)) __PYX_ERR(0, 782, __pyx_L1_error)
+    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_min_delay, __pyx_t_1) < (0)) __PYX_ERR(0, 792, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "botprsocial.pyx":781
+    /* "botprsocial.pyx":791
  *     d_min = console.input(f"  Jeda minimum detik [{cfg.min_delay}]: ").strip()
  *     d_max = console.input(f"  Jeda maksimum detik [{cfg.max_delay}]: ").strip()
  *     if d_min.isdigit():             # <<<<<<<<<<<<<<
@@ -26574,7 +26819,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 */
   }
 
-  /* "botprsocial.pyx":783
+  /* "botprsocial.pyx":793
  *     if d_min.isdigit():
  *         cfg.min_delay = max(5, int(d_min))
  *     if d_max.isdigit():             # <<<<<<<<<<<<<<
@@ -26588,26 +26833,26 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_isdigit, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 783, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 793, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 783, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 793, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_8) {
 
 
-    /* "botprsocial.pyx":784
+    /* "botprsocial.pyx":794
  *         cfg.min_delay = max(5, int(d_min))
  *     if d_max.isdigit():
  *         cfg.max_delay = max(cfg.min_delay, int(d_max))             # <<<<<<<<<<<<<<
  *     save_config(cfg)
  *     console.print("[green][OK] Pengaturan task disimpan.[/green]")
 */
-    __pyx_t_1 = __Pyx_PyNumber_Int(__pyx_v_d_max); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 784, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyNumber_Int(__pyx_v_d_max); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 794, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_min_delay); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 784, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_min_delay); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 794, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_8 = __Pyx_PyObject_CompareBoolGt_int_object(__pyx_t_1, __pyx_t_4, Py_GT); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 784, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_CompareBoolGt_int_object(__pyx_t_1, __pyx_t_4, Py_GT); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 794, __pyx_L1_error)
     if (__pyx_t_8) {
       __Pyx_INCREF(__pyx_t_1);
       __pyx_t_7 = __pyx_t_1;
@@ -26621,10 +26866,10 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __pyx_t_7;
     __Pyx_INCREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_max_delay, __pyx_t_1) < (0)) __PYX_ERR(0, 784, __pyx_L1_error)
+    if (__Pyx_PyObject_SetAttrStr(__pyx_v_cfg, __pyx_mstate_global->__pyx_n_u_max_delay, __pyx_t_1) < (0)) __PYX_ERR(0, 794, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "botprsocial.pyx":783
+    /* "botprsocial.pyx":793
  *     if d_min.isdigit():
  *         cfg.min_delay = max(5, int(d_min))
  *     if d_max.isdigit():             # <<<<<<<<<<<<<<
@@ -26633,7 +26878,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
 */
   }
 
-  /* "botprsocial.pyx":785
+  /* "botprsocial.pyx":795
  *     if d_max.isdigit():
  *         cfg.max_delay = max(cfg.min_delay, int(d_max))
  *     save_config(cfg)             # <<<<<<<<<<<<<<
@@ -26641,7 +26886,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
  * 
 */
   __pyx_t_7 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 785, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_save_config); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 795, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -26660,12 +26905,12 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 785, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 795, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":786
+  /* "botprsocial.pyx":796
  *         cfg.max_delay = max(cfg.min_delay, int(d_max))
  *     save_config(cfg)
  *     console.print("[green][OK] Pengaturan task disimpan.[/green]")             # <<<<<<<<<<<<<<
@@ -26673,9 +26918,9 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
  * 
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 786, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 796, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 786, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 796, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   __pyx_t_5 = 1;
@@ -26695,12 +26940,12 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 786, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 796, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":770
+  /* "botprsocial.pyx":780
  * 
  * 
  * def cmd_set(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
@@ -26736,7 +26981,7 @@ static PyObject *__pyx_pf_11botprsocial_52cmd_set(CYTHON_UNUSED PyObject *__pyx_
   return __pyx_r;
 }
 
-/* "botprsocial.pyx":789
+/* "botprsocial.pyx":799
  * 
  * 
  * def print_menu_banner(device_id: str, license_info: Dict[str, Any]) -> None:             # <<<<<<<<<<<<<<
@@ -26784,39 +27029,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_device_id,&__pyx_mstate_global->__pyx_n_u_license_info,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 789, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len < 0)) __PYX_ERR(0, 799, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 789, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 799, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 789, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 799, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "print_menu_banner", 0) < (0)) __PYX_ERR(0, 789, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "print_menu_banner", 0) < (0)) __PYX_ERR(0, 799, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("print_menu_banner", 1, 2, 2, i); __PYX_ERR(0, 789, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("print_menu_banner", 1, 2, 2, i); __PYX_ERR(0, 799, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 789, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 799, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 789, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 799, __pyx_L3_error)
     }
     __pyx_v_device_id = ((PyObject*)values[0]);
     __pyx_v_license_info = ((PyObject*)values[1]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("print_menu_banner", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 789, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("print_menu_banner", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 799, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -26827,8 +27072,8 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_device_id), (&PyUnicode_Type), 0, "device_id", 2))) __PYX_ERR(0, 789, __pyx_L1_error)
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_license_info), (&PyDict_Type), 0, "license_info", 2))) __PYX_ERR(0, 789, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_device_id), (&PyUnicode_Type), 0, "device_id", 2))) __PYX_ERR(0, 799, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_license_info), (&PyDict_Type), 0, "license_info", 2))) __PYX_ERR(0, 799, __pyx_L1_error)
   __pyx_r = __pyx_pf_11botprsocial_54print_menu_banner(__pyx_self, __pyx_v_device_id, __pyx_v_license_info);
 
   /* function exit code */
@@ -26872,7 +27117,7 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("print_menu_banner", 0);
 
-  /* "botprsocial.pyx":790
+  /* "botprsocial.pyx":800
  * 
  * def print_menu_banner(device_id: str, license_info: Dict[str, Any]) -> None:
  *     _clear_screen()             # <<<<<<<<<<<<<<
@@ -26880,7 +27125,7 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
  *     menu.add_column("Perintah", style="bold green", width=10)
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_clear_screen); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 790, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_clear_screen); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 800, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -26899,12 +27144,12 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 790, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 800, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":791
+  /* "botprsocial.pyx":801
  * def print_menu_banner(device_id: str, license_info: Dict[str, Any]) -> None:
  *     _clear_screen()
  *     menu = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan")             # <<<<<<<<<<<<<<
@@ -26912,11 +27157,11 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
  *     menu.add_column("Keterangan", style="white")
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_Table); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 791, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_Table); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 801, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_box); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 791, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_box); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 801, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_SIMPLE); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 791, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_SIMPLE); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 801, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   #if CYTHON_VECTORCALL
@@ -26936,14 +27181,14 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
   {
     PyObject *__pyx_callargs[4] = {__pyx_t_3, __pyx_t_6, Py_True, __pyx_mstate_global->__pyx_kp_u_bold_cyan};
     #if CYTHON_VECTORCALL
-    __pyx_t_5 = __pyx_mstate_global->__pyx_tuple[49];
-    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 791, __pyx_L1_error)
+    __pyx_t_5 = __pyx_mstate_global->__pyx_tuple[50];
+    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 801, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_5);
     #else
     {
       PyObject *__pyx_temp[3] = {__pyx_mstate_global->__pyx_n_u_box, __pyx_mstate_global->__pyx_n_u_show_header, __pyx_mstate_global->__pyx_n_u_header_style};
       __pyx_t_5 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+1, 3);
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 791, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 801, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     #endif
@@ -26954,13 +27199,13 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 791, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 801, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_menu = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":792
+  /* "botprsocial.pyx":802
  *     _clear_screen()
  *     menu = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan")
  *     menu.add_column("Perintah", style="bold green", width=10)             # <<<<<<<<<<<<<<
@@ -26975,14 +27220,14 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
   {
     PyObject *__pyx_callargs[4] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u_Perintah, __pyx_mstate_global->__pyx_kp_u_bold_green, __pyx_mstate_global->__pyx_int_10};
     #if CYTHON_VECTORCALL
-    __pyx_t_5 = __pyx_mstate_global->__pyx_tuple[50];
-    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 792, __pyx_L1_error)
+    __pyx_t_5 = __pyx_mstate_global->__pyx_tuple[51];
+    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 802, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_5);
     #else
     {
       PyObject *__pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_style, __pyx_mstate_global->__pyx_n_u_width};
       __pyx_t_5 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+2, 2);
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 792, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 802, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     #endif
@@ -26991,12 +27236,12 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     #if CYTHON_VECTORCALL
     #endif
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 792, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 802, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":793
+  /* "botprsocial.pyx":803
  *     menu = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan")
  *     menu.add_column("Perintah", style="bold green", width=10)
  *     menu.add_column("Keterangan", style="white")             # <<<<<<<<<<<<<<
@@ -27012,13 +27257,13 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     PyObject *__pyx_callargs[3] = {__pyx_t_5, __pyx_mstate_global->__pyx_n_u_Keterangan, __pyx_mstate_global->__pyx_n_u_white};
     #if CYTHON_VECTORCALL
     __pyx_t_2 = __pyx_mstate_global->__pyx_tuple[32];
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 793, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 803, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_2);
     #else
     {
       PyObject *__pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_style};
       __pyx_t_2 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+2, 1);
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 793, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 803, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
     }
     #endif
@@ -27027,138 +27272,138 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     #if CYTHON_VECTORCALL
     #endif
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 793, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 803, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":794
+  /* "botprsocial.pyx":804
  *     menu.add_column("Perintah", style="bold green", width=10)
  *     menu.add_column("Keterangan", style="white")
  *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")             # <<<<<<<<<<<<<<
  *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 794, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 804, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[51], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 794, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[52], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 804, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":795
+  /* "botprsocial.pyx":805
  *     menu.add_column("Keterangan", style="white")
  *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")
  *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")             # <<<<<<<<<<<<<<
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 795, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 805, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[52], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 795, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[53], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 805, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":796
+  /* "botprsocial.pyx":806
  *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")
  *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")             # <<<<<<<<<<<<<<
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")             # <<<<<<<<<<<<<<
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 796, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 806, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[53], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 796, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[54], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 806, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":797
+  /* "botprsocial.pyx":807
  *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")             # <<<<<<<<<<<<<<
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")             # <<<<<<<<<<<<<<
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
  *     menu.add_row("reset", "Menghapus cache social_account_id")
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 797, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 807, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[54], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 797, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[55], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 807, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":798
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+  /* "botprsocial.pyx":808
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")             # <<<<<<<<<<<<<<
  *     menu.add_row("reset", "Menghapus cache social_account_id")
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 798, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 808, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[55], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 798, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[56], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 808, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":799
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+  /* "botprsocial.pyx":809
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
  *     menu.add_row("reset", "Menghapus cache social_account_id")             # <<<<<<<<<<<<<<
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
  *     menu.add_row("clear", "Membersihkan tampilan terminal")
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 799, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 809, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[56], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 799, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[57], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 809, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":800
+  /* "botprsocial.pyx":810
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
  *     menu.add_row("reset", "Menghapus cache social_account_id")
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")             # <<<<<<<<<<<<<<
  *     menu.add_row("clear", "Membersihkan tampilan terminal")
  *     menu.add_row("exit", "Keluar dari program")
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 800, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 810, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[57], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 800, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[58], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 810, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":801
+  /* "botprsocial.pyx":811
  *     menu.add_row("reset", "Menghapus cache social_account_id")
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
  *     menu.add_row("clear", "Membersihkan tampilan terminal")             # <<<<<<<<<<<<<<
  *     menu.add_row("exit", "Keluar dari program")
  * 
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 801, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 811, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[58], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 801, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[59], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 811, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":802
+  /* "botprsocial.pyx":812
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
  *     menu.add_row("clear", "Membersihkan tampilan terminal")
  *     menu.add_row("exit", "Keluar dari program")             # <<<<<<<<<<<<<<
  * 
  *     console.print(
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 802, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_menu, __pyx_mstate_global->__pyx_n_u_add_row); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 812, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[59], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 802, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[60], NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 812, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":804
+  /* "botprsocial.pyx":814
  *     menu.add_row("exit", "Keluar dari program")
  * 
  *     console.print(             # <<<<<<<<<<<<<<
@@ -27166,13 +27411,13 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
  *             f"[bold cyan]{APP_NAME} v{APP_VERSION}[/bold cyan] ({AUTHOR_NAME})\n"
 */
   __pyx_t_1 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 804, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 814, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 804, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 814, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "botprsocial.pyx":805
+  /* "botprsocial.pyx":815
  * 
  *     console.print(
  *         Panel(             # <<<<<<<<<<<<<<
@@ -27180,42 +27425,42 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
  *             f"Device ID: [yellow]{device_id}[/yellow]  |  "
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_Panel); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 805, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_Panel); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 815, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
 
-  /* "botprsocial.pyx":806
+  /* "botprsocial.pyx":816
  *     console.print(
  *         Panel(
  *             f"[bold cyan]{APP_NAME} v{APP_VERSION}[/bold cyan] ({AUTHOR_NAME})\n"             # <<<<<<<<<<<<<<
  *             f"Device ID: [yellow]{device_id}[/yellow]  |  "
  *             f"Exp: [green]{license_info.get('expires_at', '-')}[/green]",
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_APP_NAME); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 806, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_APP_NAME); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  __pyx_t_9 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 806, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_APP_VERSION); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 806, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_APP_VERSION); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  __pyx_t_10 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 806, __pyx_L1_error)
+  __pyx_t_10 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_AUTHOR_NAME); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 806, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_AUTHOR_NAME); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  __pyx_t_11 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 806, __pyx_L1_error)
+  __pyx_t_11 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_11);
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "botprsocial.pyx":808
+  /* "botprsocial.pyx":818
  *             f"[bold cyan]{APP_NAME} v{APP_VERSION}[/bold cyan] ({AUTHOR_NAME})\n"
  *             f"Device ID: [yellow]{device_id}[/yellow]  |  "
  *             f"Exp: [green]{license_info.get('expires_at', '-')}[/green]",             # <<<<<<<<<<<<<<
  *             box=box.ROUNDED,
  *             border_style="cyan",
 */
-  __pyx_t_8 = __Pyx_PyDict_GetItemDefault(__pyx_v_license_info, __pyx_mstate_global->__pyx_n_u_expires_at, __pyx_mstate_global->__pyx_kp_u__7); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 808, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyDict_GetItemDefault(__pyx_v_license_info, __pyx_mstate_global->__pyx_n_u_expires_at, __pyx_mstate_global->__pyx_kp_u__7); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 818, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 808, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_t_8, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 818, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
   __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_bold_cyan_2;
@@ -27230,7 +27475,7 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
   __pyx_t_13[9] = __pyx_t_12;
   __pyx_t_13[10] = __pyx_mstate_global->__pyx_kp_u_green;
 
-  /* "botprsocial.pyx":806
+  /* "botprsocial.pyx":816
  *     console.print(
  *         Panel(
  *             f"[bold cyan]{APP_NAME} v{APP_VERSION}[/bold cyan] ({AUTHOR_NAME})\n"             # <<<<<<<<<<<<<<
@@ -27252,28 +27497,28 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
   }
   #endif
   __pyx_t_8 = __Pyx_PyUnicode_Join(__pyx_t_13, 11, __pyx_t_14, __pyx_t_15);
-  if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 806, __pyx_L1_error)
+  if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 816, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
   __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-  /* "botprsocial.pyx":809
+  /* "botprsocial.pyx":819
  *             f"Device ID: [yellow]{device_id}[/yellow]  |  "
  *             f"Exp: [green]{license_info.get('expires_at', '-')}[/green]",
  *             box=box.ROUNDED,             # <<<<<<<<<<<<<<
  *             border_style="cyan",
  *         )
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_box); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 809, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_box); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 819, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
-  __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_ROUNDED); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 809, __pyx_L1_error)
+  __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_ROUNDED); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 819, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_11);
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
   #if CYTHON_VECTORCALL
 
-  /* "botprsocial.pyx":805
+  /* "botprsocial.pyx":815
  * 
  *     console.print(
  *         Panel(             # <<<<<<<<<<<<<<
@@ -27297,13 +27542,13 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     PyObject *__pyx_callargs[4] = {__pyx_t_3, __pyx_t_8, __pyx_t_11, __pyx_mstate_global->__pyx_n_u_cyan};
     #if CYTHON_VECTORCALL
     __pyx_t_12 = __pyx_mstate_global->__pyx_tuple[40];
-    if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 805, __pyx_L1_error)
+    if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 815, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_12);
     #else
     {
       PyObject *__pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_box, __pyx_mstate_global->__pyx_n_u_border_style};
       __pyx_t_12 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+2, 2);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 805, __pyx_L1_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 815, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
     }
     #endif
@@ -27315,7 +27560,7 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
     __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 805, __pyx_L1_error)
+    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 815, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
   }
   __pyx_t_4 = 1;
@@ -27336,12 +27581,12 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 804, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 814, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":813
+  /* "botprsocial.pyx":823
  *         )
  *     )
  *     console.print(menu)             # <<<<<<<<<<<<<<
@@ -27349,9 +27594,9 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
  * 
 */
   __pyx_t_6 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 813, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 823, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 813, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 823, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_t_4 = 1;
@@ -27371,12 +27616,12 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_1, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 813, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 823, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "botprsocial.pyx":789
+  /* "botprsocial.pyx":799
  * 
  * 
  * def print_menu_banner(device_id: str, license_info: Dict[str, Any]) -> None:             # <<<<<<<<<<<<<<
@@ -27408,7 +27653,7 @@ static PyObject *__pyx_pf_11botprsocial_54print_menu_banner(CYTHON_UNUSED PyObje
   return __pyx_r;
 }
 
-/* "botprsocial.pyx":816
+/* "botprsocial.pyx":826
  * 
  * 
  * def main() -> None:             # <<<<<<<<<<<<<<
@@ -27461,7 +27706,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("main", 0);
 
-  /* "botprsocial.pyx":817
+  /* "botprsocial.pyx":827
  * 
  * def main() -> None:
  *     device_id = get_device_id()             # <<<<<<<<<<<<<<
@@ -27469,7 +27714,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *     license_info = ensure_license(lic_client, device_id)
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_device_id); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 817, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_device_id); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 827, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -27488,13 +27733,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 817, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 827, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_device_id = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":818
+  /* "botprsocial.pyx":828
  * def main() -> None:
  *     device_id = get_device_id()
  *     lic_client = LicenseClient()             # <<<<<<<<<<<<<<
@@ -27502,7 +27747,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *     cfg = load_config()
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_LicenseClient); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 818, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_LicenseClient); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 828, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -27521,13 +27766,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 818, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 828, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_lic_client = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":819
+  /* "botprsocial.pyx":829
  *     device_id = get_device_id()
  *     lic_client = LicenseClient()
  *     license_info = ensure_license(lic_client, device_id)             # <<<<<<<<<<<<<<
@@ -27535,7 +27780,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  * 
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_ensure_license); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 819, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_ensure_license); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 829, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -27554,13 +27799,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 819, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 829, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_license_info = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":820
+  /* "botprsocial.pyx":830
  *     lic_client = LicenseClient()
  *     license_info = ensure_license(lic_client, device_id)
  *     cfg = load_config()             # <<<<<<<<<<<<<<
@@ -27568,7 +27813,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *     print_menu_banner(device_id, license_info)
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_load_config); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 820, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_load_config); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 830, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -27587,13 +27832,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 820, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 830, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_cfg = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":822
+  /* "botprsocial.pyx":832
  *     cfg = load_config()
  * 
  *     print_menu_banner(device_id, license_info)             # <<<<<<<<<<<<<<
@@ -27601,7 +27846,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *     completer = WordCompleter(COMMANDS, ignore_case=True)
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_print_menu_banner); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 822, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_print_menu_banner); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 832, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -27620,12 +27865,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 822, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 832, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":824
+  /* "botprsocial.pyx":834
  *     print_menu_banner(device_id, license_info)
  * 
  *     completer = WordCompleter(COMMANDS, ignore_case=True)             # <<<<<<<<<<<<<<
@@ -27633,9 +27878,9 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  * 
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_WordCompleter); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 824, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_WordCompleter); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 834, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_COMMANDS); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 824, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_COMMANDS); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 834, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_VECTORCALL
   #endif
@@ -27654,14 +27899,14 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
   {
     PyObject *__pyx_callargs[3] = {__pyx_t_3, __pyx_t_5, Py_True};
     #if CYTHON_VECTORCALL
-    __pyx_t_6 = __pyx_mstate_global->__pyx_tuple[60];
-    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 824, __pyx_L1_error)
+    __pyx_t_6 = __pyx_mstate_global->__pyx_tuple[61];
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 834, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_6);
     #else
     {
       PyObject *__pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_ignore_case};
       __pyx_t_6 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+2, 1);
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 824, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 834, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
     }
     #endif
@@ -27672,13 +27917,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     #endif
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 824, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 834, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_completer = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":825
+  /* "botprsocial.pyx":835
  * 
  *     completer = WordCompleter(COMMANDS, ignore_case=True)
  *     session = PromptSession(completer=completer)             # <<<<<<<<<<<<<<
@@ -27686,7 +27931,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *     while True:
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_PromptSession); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 825, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_PromptSession); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 835, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   #if CYTHON_VECTORCALL
   #endif
@@ -27705,14 +27950,14 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
   {
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_completer};
     #if CYTHON_VECTORCALL
-    __pyx_t_5 = __pyx_mstate_global->__pyx_tuple[61];
-    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 825, __pyx_L1_error)
+    __pyx_t_5 = __pyx_mstate_global->__pyx_tuple[62];
+    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 835, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_5);
     #else
     {
       PyObject *__pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_completer};
       __pyx_t_5 = __Pyx_MakeKwargDict(__pyx_temp, __pyx_callargs+1, 1);
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 825, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 835, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     #endif
@@ -27722,13 +27967,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
     #endif
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 825, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 835, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_session = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "botprsocial.pyx":827
+  /* "botprsocial.pyx":837
  *     session = PromptSession(completer=completer)
  * 
  *     while True:             # <<<<<<<<<<<<<<
@@ -27737,7 +27982,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
 */
   while (1) {
 
-    /* "botprsocial.pyx":828
+    /* "botprsocial.pyx":838
  * 
  *     while True:
  *         try:             # <<<<<<<<<<<<<<
@@ -27753,7 +27998,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       __Pyx_XGOTREF(__pyx_t_9);
       /*try:*/ {
 
-        /* "botprsocial.pyx":829
+        /* "botprsocial.pyx":839
  *     while True:
  *         try:
  *             cmd = session.prompt("\nbotprsocial > ").strip().lower()             # <<<<<<<<<<<<<<
@@ -27767,7 +28012,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
           PyObject *__pyx_callargs[2] = {__pyx_t_10, __pyx_mstate_global->__pyx_kp_u_botprsocial_2};
           __pyx_t_3 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_prompt, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 829, __pyx_L5_error)
+          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 839, __pyx_L5_error)
           __Pyx_GOTREF(__pyx_t_3);
         }
         __pyx_t_2 = __pyx_t_3;
@@ -27778,7 +28023,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
           __pyx_t_5 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 829, __pyx_L5_error)
+          if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 839, __pyx_L5_error)
           __Pyx_GOTREF(__pyx_t_5);
         }
         __pyx_t_6 = __pyx_t_5;
@@ -27789,13 +28034,13 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
           __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_lower, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 829, __pyx_L5_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 839, __pyx_L5_error)
           __Pyx_GOTREF(__pyx_t_1);
         }
         __Pyx_XDECREF_SET(__pyx_v_cmd, __pyx_t_1);
         __pyx_t_1 = 0;
 
-        /* "botprsocial.pyx":828
+        /* "botprsocial.pyx":838
  * 
  *     while True:
  *         try:             # <<<<<<<<<<<<<<
@@ -27815,7 +28060,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":830
+      /* "botprsocial.pyx":840
  *         try:
  *             cmd = session.prompt("\nbotprsocial > ").strip().lower()
  *         except (EOFError, KeyboardInterrupt):             # <<<<<<<<<<<<<<
@@ -27825,12 +28070,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       __pyx_t_11 = __Pyx_PyErr_ExceptionMatches2(((PyObject *)(((PyTypeObject*)PyExc_EOFError))), ((PyObject *)(((PyTypeObject*)PyExc_KeyboardInterrupt))));
       if (__pyx_t_11) {
         __Pyx_AddTraceback("botprsocial.main", __pyx_clineno, __pyx_lineno, __pyx_filename);
-        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_5, &__pyx_t_6) < 0) __PYX_ERR(0, 830, __pyx_L7_except_error)
+        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_5, &__pyx_t_6) < 0) __PYX_ERR(0, 840, __pyx_L7_except_error)
         __Pyx_XGOTREF(__pyx_t_1);
         __Pyx_XGOTREF(__pyx_t_5);
         __Pyx_XGOTREF(__pyx_t_6);
 
-        /* "botprsocial.pyx":831
+        /* "botprsocial.pyx":841
  *             cmd = session.prompt("\nbotprsocial > ").strip().lower()
  *         except (EOFError, KeyboardInterrupt):
  *             break             # <<<<<<<<<<<<<<
@@ -27846,7 +28091,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       }
       goto __pyx_L7_except_error;
 
-      /* "botprsocial.pyx":828
+      /* "botprsocial.pyx":838
  * 
  *     while True:
  *         try:             # <<<<<<<<<<<<<<
@@ -27868,18 +28113,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       __pyx_L12_try_end:;
     }
 
-    /* "botprsocial.pyx":833
+    /* "botprsocial.pyx":843
  *             break
  * 
  *         if cmd == "start":             # <<<<<<<<<<<<<<
  *             cmd_start(cfg, license_info)
  *         elif cmd == "info":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_start, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 833, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_start, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 843, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":834
+      /* "botprsocial.pyx":844
  * 
  *         if cmd == "start":
  *             cmd_start(cfg, license_info)             # <<<<<<<<<<<<<<
@@ -27887,7 +28132,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             cmd_info(cfg, license_info, device_id)
 */
       __pyx_t_5 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_start); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 834, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_start); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 844, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -27906,12 +28151,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_1, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 834, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 844, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":833
+      /* "botprsocial.pyx":843
  *             break
  * 
  *         if cmd == "start":             # <<<<<<<<<<<<<<
@@ -27921,18 +28166,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":835
+    /* "botprsocial.pyx":845
  *         if cmd == "start":
  *             cmd_start(cfg, license_info)
  *         elif cmd == "info":             # <<<<<<<<<<<<<<
  *             cmd_info(cfg, license_info, device_id)
  *         elif cmd == "relog":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_info, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 835, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_info, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 845, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":836
+      /* "botprsocial.pyx":846
  *             cmd_start(cfg, license_info)
  *         elif cmd == "info":
  *             cmd_info(cfg, license_info, device_id)             # <<<<<<<<<<<<<<
@@ -27940,7 +28185,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             cmd_relog(cfg)
 */
       __pyx_t_1 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_cmd_info); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 836, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_cmd_info); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 846, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -27959,12 +28204,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_4, (4-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
         __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 836, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 846, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":835
+      /* "botprsocial.pyx":845
  *         if cmd == "start":
  *             cmd_start(cfg, license_info)
  *         elif cmd == "info":             # <<<<<<<<<<<<<<
@@ -27974,18 +28219,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":837
+    /* "botprsocial.pyx":847
  *         elif cmd == "info":
  *             cmd_info(cfg, license_info, device_id)
  *         elif cmd == "relog":             # <<<<<<<<<<<<<<
  *             cmd_relog(cfg)
  *         elif cmd == "reig":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_relog, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 837, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_relog, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 847, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":838
+      /* "botprsocial.pyx":848
  *             cmd_info(cfg, license_info, device_id)
  *         elif cmd == "relog":
  *             cmd_relog(cfg)             # <<<<<<<<<<<<<<
@@ -27993,7 +28238,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             cmd_reig(cfg)
 */
       __pyx_t_5 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_relog); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 838, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_relog); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 848, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -28012,12 +28257,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_1, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 838, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 848, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":837
+      /* "botprsocial.pyx":847
  *         elif cmd == "info":
  *             cmd_info(cfg, license_info, device_id)
  *         elif cmd == "relog":             # <<<<<<<<<<<<<<
@@ -28027,18 +28272,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":839
+    /* "botprsocial.pyx":849
  *         elif cmd == "relog":
  *             cmd_relog(cfg)
  *         elif cmd == "reig":             # <<<<<<<<<<<<<<
  *             cmd_reig(cfg)
  *         elif cmd == "check":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_reig, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 839, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_reig, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 849, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":840
+      /* "botprsocial.pyx":850
  *             cmd_relog(cfg)
  *         elif cmd == "reig":
  *             cmd_reig(cfg)             # <<<<<<<<<<<<<<
@@ -28046,7 +28291,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             cmd_check()
 */
       __pyx_t_1 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_cmd_reig); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 840, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_cmd_reig); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 850, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -28065,12 +28310,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
         __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 840, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 850, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":839
+      /* "botprsocial.pyx":849
  *         elif cmd == "relog":
  *             cmd_relog(cfg)
  *         elif cmd == "reig":             # <<<<<<<<<<<<<<
@@ -28080,18 +28325,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":841
+    /* "botprsocial.pyx":851
  *         elif cmd == "reig":
  *             cmd_reig(cfg)
  *         elif cmd == "check":             # <<<<<<<<<<<<<<
  *             cmd_check()
  *         elif cmd == "reset":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_check, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 841, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_check, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 851, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":842
+      /* "botprsocial.pyx":852
  *             cmd_reig(cfg)
  *         elif cmd == "check":
  *             cmd_check()             # <<<<<<<<<<<<<<
@@ -28099,7 +28344,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             cmd_reset(cfg)
 */
       __pyx_t_5 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_check); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 842, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_check); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 852, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -28118,12 +28363,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_1, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 842, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 852, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":841
+      /* "botprsocial.pyx":851
  *         elif cmd == "reig":
  *             cmd_reig(cfg)
  *         elif cmd == "check":             # <<<<<<<<<<<<<<
@@ -28133,18 +28378,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":843
+    /* "botprsocial.pyx":853
  *         elif cmd == "check":
  *             cmd_check()
  *         elif cmd == "reset":             # <<<<<<<<<<<<<<
  *             cmd_reset(cfg)
  *         elif cmd == "set":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_reset, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 843, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_reset, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 853, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":844
+      /* "botprsocial.pyx":854
  *             cmd_check()
  *         elif cmd == "reset":
  *             cmd_reset(cfg)             # <<<<<<<<<<<<<<
@@ -28152,7 +28397,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             cmd_set(cfg)
 */
       __pyx_t_1 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_cmd_reset); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 844, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_cmd_reset); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 854, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -28171,12 +28416,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
         __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 844, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 854, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":843
+      /* "botprsocial.pyx":853
  *         elif cmd == "check":
  *             cmd_check()
  *         elif cmd == "reset":             # <<<<<<<<<<<<<<
@@ -28186,18 +28431,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":845
+    /* "botprsocial.pyx":855
  *         elif cmd == "reset":
  *             cmd_reset(cfg)
  *         elif cmd == "set":             # <<<<<<<<<<<<<<
  *             cmd_set(cfg)
  *         elif cmd == "clear":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_set, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 845, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_set, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 855, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":846
+      /* "botprsocial.pyx":856
  *             cmd_reset(cfg)
  *         elif cmd == "set":
  *             cmd_set(cfg)             # <<<<<<<<<<<<<<
@@ -28205,7 +28450,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             print_menu_banner(device_id, license_info)
 */
       __pyx_t_5 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_set); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 846, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_cmd_set); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 856, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -28224,12 +28469,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_1, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 846, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 856, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":845
+      /* "botprsocial.pyx":855
  *         elif cmd == "reset":
  *             cmd_reset(cfg)
  *         elif cmd == "set":             # <<<<<<<<<<<<<<
@@ -28239,18 +28484,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":847
+    /* "botprsocial.pyx":857
  *         elif cmd == "set":
  *             cmd_set(cfg)
  *         elif cmd == "clear":             # <<<<<<<<<<<<<<
  *             print_menu_banner(device_id, license_info)
  *         elif cmd == "exit":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_clear, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 847, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_clear, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 857, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":848
+      /* "botprsocial.pyx":858
  *             cmd_set(cfg)
  *         elif cmd == "clear":
  *             print_menu_banner(device_id, license_info)             # <<<<<<<<<<<<<<
@@ -28258,7 +28503,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
  *             break
 */
       __pyx_t_1 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print_menu_banner); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 848, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_print_menu_banner); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 858, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __pyx_t_4 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -28277,12 +28522,12 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_5, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
         __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 848, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 858, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "botprsocial.pyx":847
+      /* "botprsocial.pyx":857
  *         elif cmd == "set":
  *             cmd_set(cfg)
  *         elif cmd == "clear":             # <<<<<<<<<<<<<<
@@ -28292,18 +28537,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       goto __pyx_L15;
     }
 
-    /* "botprsocial.pyx":849
+    /* "botprsocial.pyx":859
  *         elif cmd == "clear":
  *             print_menu_banner(device_id, license_info)
  *         elif cmd == "exit":             # <<<<<<<<<<<<<<
  *             break
  *         elif cmd == "":
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_exit_2, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 849, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_n_u_exit_2, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 859, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":850
+      /* "botprsocial.pyx":860
  *             print_menu_banner(device_id, license_info)
  *         elif cmd == "exit":
  *             break             # <<<<<<<<<<<<<<
@@ -28312,7 +28557,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
 */
       goto __pyx_L4_break;
 
-      /* "botprsocial.pyx":849
+      /* "botprsocial.pyx":859
  *         elif cmd == "clear":
  *             print_menu_banner(device_id, license_info)
  *         elif cmd == "exit":             # <<<<<<<<<<<<<<
@@ -28321,18 +28566,18 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
 */
     }
 
-    /* "botprsocial.pyx":851
+    /* "botprsocial.pyx":861
  *         elif cmd == "exit":
  *             break
  *         elif cmd == "":             # <<<<<<<<<<<<<<
  *             continue
  *         else:
 */
-    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_kp_u__5, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 851, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_CompareBoolEq_object_str(__pyx_v_cmd, __pyx_mstate_global->__pyx_kp_u__5, Py_EQ); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 861, __pyx_L1_error)
     if (__pyx_t_12) {
 
 
-      /* "botprsocial.pyx":852
+      /* "botprsocial.pyx":862
  *             break
  *         elif cmd == "":
  *             continue             # <<<<<<<<<<<<<<
@@ -28341,7 +28586,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
 */
       goto __pyx_L3_continue;
 
-      /* "botprsocial.pyx":851
+      /* "botprsocial.pyx":861
  *         elif cmd == "exit":
  *             break
  *         elif cmd == "":             # <<<<<<<<<<<<<<
@@ -28350,19 +28595,19 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
 */
     }
 
-    /* "botprsocial.pyx":854
+    /* "botprsocial.pyx":864
  *             continue
  *         else:
  *             console.print(f"[red]Perintah tidak dikenal: {cmd}[/red]")             # <<<<<<<<<<<<<<
 */
     /*else*/ {
       __pyx_t_5 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 854, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_console); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 864, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 854, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_print); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 864, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __pyx_t_1 = __Pyx_PyObject_FormatSimple(__pyx_v_cmd, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 854, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_FormatSimple(__pyx_v_cmd, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 864, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_red_Perintah_tidak_dikenal;
       __pyx_t_13[1] = __pyx_t_1;
@@ -28376,7 +28621,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
       __pyx_t_11 |= __Pyx_PyUnicode_KIND_04(__pyx_t_13[1]);
       #endif
       __pyx_t_2 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, __pyx_t_14, __pyx_t_11);
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 854, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 864, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
       __pyx_t_4 = 1;
@@ -28397,7 +28642,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 854, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 864, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -28407,7 +28652,7 @@ static PyObject *__pyx_pf_11botprsocial_56main(CYTHON_UNUSED PyObject *__pyx_sel
   }
   __pyx_L4_break:;
 
-  /* "botprsocial.pyx":816
+  /* "botprsocial.pyx":826
  * 
  * 
  * def main() -> None:             # <<<<<<<<<<<<<<
@@ -30539,7 +30784,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_getenv); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 62, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[62], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 62, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[63], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 62, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_APP_NAME, __pyx_t_9) < (0)) __PYX_ERR(0, 62, __pyx_L1_error)
@@ -30566,7 +30811,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_getenv); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 64, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[63], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[64], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 64, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_AUTHOR_NAME, __pyx_t_9) < (0)) __PYX_ERR(0, 64, __pyx_L1_error)
@@ -30699,7 +30944,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_getenv); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 73, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_mstate_global->__pyx_tuple[64], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 73, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_mstate_global->__pyx_tuple[65], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 73, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_DEFAULT_VERIFY_URL, __pyx_t_9) < (0)) __PYX_ERR(0, 73, __pyx_L1_error)
@@ -30717,7 +30962,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_getenv); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 77, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_mstate_global->__pyx_tuple[65], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 77, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_mstate_global->__pyx_tuple[66], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 77, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_DEFAULT_REQUEST_URL, __pyx_t_9) < (0)) __PYX_ERR(0, 77, __pyx_L1_error)
@@ -30735,7 +30980,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_getenv); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 81, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_mstate_global->__pyx_tuple[66], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 81, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_mstate_global->__pyx_tuple[67], NULL); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 81, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_ADMIN_WA_NUMBER, __pyx_t_9) < (0)) __PYX_ERR(0, 81, __pyx_L1_error)
@@ -30753,7 +30998,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_getenv); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  __pyx_t_4 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[67], NULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 82, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[68], NULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_t_10 = __pyx_t_4;
@@ -31163,7 +31408,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   {
     PyObject *__pyx_callargs[2] = {__pyx_t_10, __pyx_t_12};
     #if CYTHON_VECTORCALL
-    __pyx_t_13 = __pyx_mstate_global->__pyx_tuple[68];
+    __pyx_t_13 = __pyx_mstate_global->__pyx_tuple[69];
     if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 215, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_13);
     #else
@@ -31353,7 +31598,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[69]);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[70]);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_4, __pyx_t_9);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_resolve_doh_ipv4, __pyx_t_4) < (0)) __PYX_ERR(0, 260, __pyx_L1_error)
@@ -31378,7 +31623,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_9);
   #endif
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_9, __pyx_mstate_global->__pyx_tuple[70]);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_9, __pyx_mstate_global->__pyx_tuple[71]);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_9, __pyx_t_4);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_post_json_via_doh, __pyx_t_9) < (0)) __PYX_ERR(0, 291, __pyx_L1_error)
@@ -31447,7 +31692,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[71]);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[72]);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_4, __pyx_t_2);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (__Pyx_SetNameInClass(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_post_with_doh_fallback, __pyx_t_4) < (0)) __PYX_ERR(0, 342, __pyx_L1_error)
@@ -31746,7 +31991,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_9);
   #endif
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_9, __pyx_mstate_global->__pyx_tuple[72]);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_9, __pyx_mstate_global->__pyx_tuple[73]);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_9, __pyx_t_4);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   if (__Pyx_SetNameInClass(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_report_order, __pyx_t_9) < (0)) __PYX_ERR(0, 536, __pyx_L1_error)
@@ -31896,7 +32141,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   {
     PyObject *__pyx_callargs[2] = {__pyx_t_13, __pyx_t_10};
     #if CYTHON_VECTORCALL
-    __pyx_t_2 = __pyx_mstate_global->__pyx_tuple[68];
+    __pyx_t_2 = __pyx_mstate_global->__pyx_tuple[69];
     if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 564, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_2);
     #else
@@ -31936,7 +32181,7 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   {
     PyObject *__pyx_callargs[2] = {__pyx_t_4, ((PyObject *)(&PyList_Type))};
     #if CYTHON_VECTORCALL
-    __pyx_t_10 = __pyx_mstate_global->__pyx_tuple[68];
+    __pyx_t_10 = __pyx_mstate_global->__pyx_tuple[69];
     if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 565, __pyx_L1_error)
     __Pyx_INCREF(__pyx_t_10);
     #else
@@ -32130,8 +32375,8 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
  * 
  * 
  * def cmd_relog(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
- *     token = console.input("[cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan]").strip()
- *     if token:
+ *     raw = console.input("[cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan]").strip()
+ *     if not raw:
 */
   __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 733, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
@@ -32147,129 +32392,129 @@ __Pyx_RefNannySetupContext("PyInit_botprsocial", 0);
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_relog, __pyx_t_9) < (0)) __PYX_ERR(0, 733, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-  /* "botprsocial.pyx":744
+  /* "botprsocial.pyx":747
  * 
  * 
  * def cmd_reig(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
- *     username = console.input("[cyan]Username Instagram: [/cyan]").strip()
- *     if username:
+ *     cookie = console.input("[cyan]Tempel Cookie Instagram: [/cyan]").strip()
+ *     if not cookie:
 */
-  __pyx_t_9 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 744, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 747, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_cfg, __pyx_mstate_global->__pyx_n_u_BotConfig) < (0)) __PYX_ERR(0, 744, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 744, __pyx_L1_error)
-  __pyx_t_12 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_47cmd_reig, 0, __pyx_mstate_global->__pyx_n_u_cmd_reig, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[40])); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 744, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_cfg, __pyx_mstate_global->__pyx_n_u_BotConfig) < (0)) __PYX_ERR(0, 747, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 747, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_47cmd_reig, 0, __pyx_mstate_global->__pyx_n_u_cmd_reig, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[40])); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 747, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_12);
   #endif
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_12, __pyx_t_9);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_reig, __pyx_t_12) < (0)) __PYX_ERR(0, 744, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_reig, __pyx_t_12) < (0)) __PYX_ERR(0, 747, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-  /* "botprsocial.pyx":755
+  /* "botprsocial.pyx":765
  * 
  * 
  * def cmd_check() -> None:             # <<<<<<<<<<<<<<
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:
  *         if path.is_file():
 */
-  __pyx_t_12 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 755, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 765, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
-  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 755, __pyx_L1_error)
-  __pyx_t_9 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_49cmd_check, 0, __pyx_mstate_global->__pyx_n_u_cmd_check, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[41])); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 755, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 765, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_49cmd_check, 0, __pyx_mstate_global->__pyx_n_u_cmd_check, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[41])); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 765, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_9);
   #endif
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_9, __pyx_t_12);
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_check, __pyx_t_9) < (0)) __PYX_ERR(0, 755, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_check, __pyx_t_9) < (0)) __PYX_ERR(0, 765, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-  /* "botprsocial.pyx":764
+  /* "botprsocial.pyx":774
  * 
  * 
  * def cmd_reset(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
  *     cfg.social_account_id = ""
  *     save_config(cfg)
 */
-  __pyx_t_9 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 764, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 774, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_cfg, __pyx_mstate_global->__pyx_n_u_BotConfig) < (0)) __PYX_ERR(0, 764, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 764, __pyx_L1_error)
-  __pyx_t_12 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_51cmd_reset, 0, __pyx_mstate_global->__pyx_n_u_cmd_reset, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[42])); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 764, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_cfg, __pyx_mstate_global->__pyx_n_u_BotConfig) < (0)) __PYX_ERR(0, 774, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 774, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_51cmd_reset, 0, __pyx_mstate_global->__pyx_n_u_cmd_reset, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[42])); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 774, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_12);
   #endif
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_12, __pyx_t_9);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_reset, __pyx_t_12) < (0)) __PYX_ERR(0, 764, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_reset, __pyx_t_12) < (0)) __PYX_ERR(0, 774, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-  /* "botprsocial.pyx":770
+  /* "botprsocial.pyx":780
  * 
  * 
  * def cmd_set(cfg: BotConfig) -> None:             # <<<<<<<<<<<<<<
  *     console.print("[cyan]Atur task yang ingin dijalankan (y/n):[/cyan]")
  *     for task in ("follow", "like", "comment"):
 */
-  __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 770, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 780, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
-  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_cfg, __pyx_mstate_global->__pyx_n_u_BotConfig) < (0)) __PYX_ERR(0, 770, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 770, __pyx_L1_error)
-  __pyx_t_9 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_53cmd_set, 0, __pyx_mstate_global->__pyx_n_u_cmd_set, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[43])); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 770, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_cfg, __pyx_mstate_global->__pyx_n_u_BotConfig) < (0)) __PYX_ERR(0, 780, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 780, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_53cmd_set, 0, __pyx_mstate_global->__pyx_n_u_cmd_set, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[43])); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 780, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_9);
   #endif
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_9, __pyx_t_12);
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_set, __pyx_t_9) < (0)) __PYX_ERR(0, 770, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cmd_set, __pyx_t_9) < (0)) __PYX_ERR(0, 780, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-  /* "botprsocial.pyx":789
+  /* "botprsocial.pyx":799
  * 
  * 
  * def print_menu_banner(device_id: str, license_info: Dict[str, Any]) -> None:             # <<<<<<<<<<<<<<
  *     _clear_screen()
  *     menu = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan")
 */
-  __pyx_t_9 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 789, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 799, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_device_id, __pyx_mstate_global->__pyx_n_u_str) < (0)) __PYX_ERR(0, 789, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_license_info, __pyx_mstate_global->__pyx_kp_u_Dict_str_Any) < (0)) __PYX_ERR(0, 789, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 789, __pyx_L1_error)
-  __pyx_t_12 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_55print_menu_banner, 0, __pyx_mstate_global->__pyx_n_u_print_menu_banner, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[44])); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 789, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_device_id, __pyx_mstate_global->__pyx_n_u_str) < (0)) __PYX_ERR(0, 799, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_license_info, __pyx_mstate_global->__pyx_kp_u_Dict_str_Any) < (0)) __PYX_ERR(0, 799, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 799, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_55print_menu_banner, 0, __pyx_mstate_global->__pyx_n_u_print_menu_banner, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[44])); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 799, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_12);
   #endif
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_12, __pyx_t_9);
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_print_menu_banner, __pyx_t_12) < (0)) __PYX_ERR(0, 789, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_print_menu_banner, __pyx_t_12) < (0)) __PYX_ERR(0, 799, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-  /* "botprsocial.pyx":816
+  /* "botprsocial.pyx":826
  * 
  * 
  * def main() -> None:             # <<<<<<<<<<<<<<
  *     device_id = get_device_id()
  *     lic_client = LicenseClient()
 */
-  __pyx_t_12 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 816, __pyx_L1_error)
+  __pyx_t_12 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 826, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_12);
-  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 816, __pyx_L1_error)
-  __pyx_t_9 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_57main, 0, __pyx_mstate_global->__pyx_n_u_main_2, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[45])); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 816, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_12, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_None) < (0)) __PYX_ERR(0, 826, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_CyFunction_New(&__pyx_mdef_11botprsocial_57main, 0, __pyx_mstate_global->__pyx_n_u_main_2, NULL, __pyx_mstate_global->__pyx_n_u_botprsocial, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[45])); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 826, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_9);
   #endif
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_9, __pyx_t_12);
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_main_2, __pyx_t_9) < (0)) __PYX_ERR(0, 816, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_main_2, __pyx_t_9) < (0)) __PYX_ERR(0, 826, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
 
   /* "botprsocial.pyx":1
@@ -33071,18 +33316,32 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   }
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[47]);
 
-  /* "botprsocial.pyx":758
+  /* "botprsocial.pyx":757
+ *         part = part.strip()
+ *         if part.startswith("ds_user_id="):
+ *             uid = part.split("=", 1)[1].strip()             # <<<<<<<<<<<<<<
+ *             if uid:
+ *                 cfg.ig_username = f"ID:{uid}"
+*/
+  {
+    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_kp_u__20, __pyx_mstate_global->__pyx_int_1};
+    __pyx_mstate_global->__pyx_tuple[48] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[48])) __PYX_ERR(0, 757, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[48]);
+  }
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[48]);
+
+  /* "botprsocial.pyx":768
  *     for label, path in [("history.log", HISTORY_LOG), ("debug_ig.log", DEBUG_LOG)]:
  *         if path.is_file():
  *             lines = path.read_text(encoding="utf-8").splitlines()[-15:]             # <<<<<<<<<<<<<<
  *             console.print(Panel("\n".join(lines) or "(kosong)", title=label, border_style="yellow"))
  *         else:
 */
-  __pyx_mstate_global->__pyx_slice[6] = PySlice_New(__pyx_mstate_global->__pyx_int_neg_15, Py_None, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_slice[6])) __PYX_ERR(0, 758, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_slice[6] = PySlice_New(__pyx_mstate_global->__pyx_int_neg_15, Py_None, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_slice[6])) __PYX_ERR(0, 768, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_slice[6]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_slice[6]);
 
-  /* "botprsocial.pyx":772
+  /* "botprsocial.pyx":782
  * def cmd_set(cfg: BotConfig) -> None:
  *     console.print("[cyan]Atur task yang ingin dijalankan (y/n):[/cyan]")
  *     for task in ("follow", "like", "comment"):             # <<<<<<<<<<<<<<
@@ -33091,12 +33350,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[3] = {__pyx_mstate_global->__pyx_n_u_follow, __pyx_mstate_global->__pyx_n_u_like, __pyx_mstate_global->__pyx_n_u_comment};
-    __pyx_mstate_global->__pyx_tuple[48] = __Pyx_PyTuple_FromArray(__pyx_temp, 3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[48])) __PYX_ERR(0, 772, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[48]);
+    __pyx_mstate_global->__pyx_tuple[49] = __Pyx_PyTuple_FromArray(__pyx_temp, 3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[49])) __PYX_ERR(0, 782, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[49]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[48]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[49]);
 
-  /* "botprsocial.pyx":791
+  /* "botprsocial.pyx":801
  * def print_menu_banner(device_id: str, license_info: Dict[str, Any]) -> None:
  *     _clear_screen()
  *     menu = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan")             # <<<<<<<<<<<<<<
@@ -33105,12 +33364,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[3] = {__pyx_mstate_global->__pyx_n_u_box, __pyx_mstate_global->__pyx_n_u_show_header, __pyx_mstate_global->__pyx_n_u_header_style};
-    __pyx_mstate_global->__pyx_tuple[49] = __Pyx_PyTuple_FromArray(__pyx_temp, 3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[49])) __PYX_ERR(0, 791, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[49]);
+    __pyx_mstate_global->__pyx_tuple[50] = __Pyx_PyTuple_FromArray(__pyx_temp, 3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[50])) __PYX_ERR(0, 801, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[50]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[49]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[50]);
 
-  /* "botprsocial.pyx":792
+  /* "botprsocial.pyx":802
  *     _clear_screen()
  *     menu = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan")
  *     menu.add_column("Perintah", style="bold green", width=10)             # <<<<<<<<<<<<<<
@@ -33119,83 +33378,83 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_style, __pyx_mstate_global->__pyx_n_u_width};
-    __pyx_mstate_global->__pyx_tuple[50] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[50])) __PYX_ERR(0, 792, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[50]);
-  }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[50]);
-
-  /* "botprsocial.pyx":794
- *     menu.add_column("Perintah", style="bold green", width=10)
- *     menu.add_column("Keterangan", style="white")
- *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")             # <<<<<<<<<<<<<<
- *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
-*/
-  {
-    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_start, __pyx_mstate_global->__pyx_kp_u_Memulai_worker_otomatisasi_tugas};
-    __pyx_mstate_global->__pyx_tuple[51] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[51])) __PYX_ERR(0, 794, __pyx_L1_error)
+    __pyx_mstate_global->__pyx_tuple[51] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[51])) __PYX_ERR(0, 802, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[51]);
   }
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[51]);
 
-  /* "botprsocial.pyx":795
+  /* "botprsocial.pyx":804
+ *     menu.add_column("Perintah", style="bold green", width=10)
  *     menu.add_column("Keterangan", style="white")
- *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")
- *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")             # <<<<<<<<<<<<<<
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+ *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")             # <<<<<<<<<<<<<<
+ *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
 */
   {
-    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_info, __pyx_mstate_global->__pyx_kp_u_Menampilkan_status_akun_saldo_da};
-    __pyx_mstate_global->__pyx_tuple[52] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[52])) __PYX_ERR(0, 795, __pyx_L1_error)
+    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_start, __pyx_mstate_global->__pyx_kp_u_Memulai_worker_otomatisasi_tugas};
+    __pyx_mstate_global->__pyx_tuple[52] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[52])) __PYX_ERR(0, 804, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[52]);
   }
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[52]);
 
-  /* "botprsocial.pyx":796
+  /* "botprsocial.pyx":805
+ *     menu.add_column("Keterangan", style="white")
  *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")
- *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")             # <<<<<<<<<<<<<<
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
- *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
+ *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")             # <<<<<<<<<<<<<<
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
 */
   {
-    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_relog, __pyx_mstate_global->__pyx_kp_u_Memperbarui_API_Token_Cookie_PR};
-    __pyx_mstate_global->__pyx_tuple[53] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[53])) __PYX_ERR(0, 796, __pyx_L1_error)
+    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_info, __pyx_mstate_global->__pyx_kp_u_Menampilkan_status_akun_saldo_da};
+    __pyx_mstate_global->__pyx_tuple[53] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[53])) __PYX_ERR(0, 805, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[53]);
   }
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[53]);
 
-  /* "botprsocial.pyx":797
+  /* "botprsocial.pyx":806
+ *     menu.add_row("start", "Memulai worker otomatisasi tugas Instagram")
  *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")             # <<<<<<<<<<<<<<
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")             # <<<<<<<<<<<<<<
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
- *     menu.add_row("reset", "Menghapus cache social_account_id")
 */
   {
-    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_reig, __pyx_mstate_global->__pyx_kp_u_Memperbarui_username_Cookie_Inst};
-    __pyx_mstate_global->__pyx_tuple[54] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[54])) __PYX_ERR(0, 797, __pyx_L1_error)
+    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_relog, __pyx_mstate_global->__pyx_kp_u_Login_perbarui_Cookie_PR_SOCIAL};
+    __pyx_mstate_global->__pyx_tuple[54] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[54])) __PYX_ERR(0, 806, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[54]);
   }
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[54]);
 
-  /* "botprsocial.pyx":798
- *     menu.add_row("relog", "Memperbarui API Token / Cookie PR.SOCIAL")
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+  /* "botprsocial.pyx":807
+ *     menu.add_row("info", "Menampilkan status akun, saldo, dan lisensi")
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")             # <<<<<<<<<<<<<<
+ *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
+ *     menu.add_row("reset", "Menghapus cache social_account_id")
+*/
+  {
+    PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_reig, __pyx_mstate_global->__pyx_kp_u_Login_perbarui_Cookie_Instagram};
+    __pyx_mstate_global->__pyx_tuple[55] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[55])) __PYX_ERR(0, 807, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[55]);
+  }
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[55]);
+
+  /* "botprsocial.pyx":808
+ *     menu.add_row("relog", "Login / perbarui Cookie PR.SOCIAL")
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")             # <<<<<<<<<<<<<<
  *     menu.add_row("reset", "Menghapus cache social_account_id")
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_check, __pyx_mstate_global->__pyx_kp_u_Melihat_history_log_dan_debug_ig};
-    __pyx_mstate_global->__pyx_tuple[55] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[55])) __PYX_ERR(0, 798, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[55]);
+    __pyx_mstate_global->__pyx_tuple[56] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[56])) __PYX_ERR(0, 808, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[56]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[55]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[56]);
 
-  /* "botprsocial.pyx":799
- *     menu.add_row("reig", "Memperbarui username / Cookie Instagram")
+  /* "botprsocial.pyx":809
+ *     menu.add_row("reig", "Login / perbarui Cookie Instagram (cukup cookie)")
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
  *     menu.add_row("reset", "Menghapus cache social_account_id")             # <<<<<<<<<<<<<<
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
@@ -33203,12 +33462,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_reset, __pyx_mstate_global->__pyx_kp_u_Menghapus_cache_social_account_i};
-    __pyx_mstate_global->__pyx_tuple[56] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[56])) __PYX_ERR(0, 799, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[56]);
+    __pyx_mstate_global->__pyx_tuple[57] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[57])) __PYX_ERR(0, 809, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[57]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[56]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[57]);
 
-  /* "botprsocial.pyx":800
+  /* "botprsocial.pyx":810
  *     menu.add_row("check", "Melihat history.log dan debug_ig.log")
  *     menu.add_row("reset", "Menghapus cache social_account_id")
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")             # <<<<<<<<<<<<<<
@@ -33217,12 +33476,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_set, __pyx_mstate_global->__pyx_kp_u_Mengatur_task_aktif_follow_like};
-    __pyx_mstate_global->__pyx_tuple[57] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[57])) __PYX_ERR(0, 800, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[57]);
+    __pyx_mstate_global->__pyx_tuple[58] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[58])) __PYX_ERR(0, 810, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[58]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[57]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[58]);
 
-  /* "botprsocial.pyx":801
+  /* "botprsocial.pyx":811
  *     menu.add_row("reset", "Menghapus cache social_account_id")
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
  *     menu.add_row("clear", "Membersihkan tampilan terminal")             # <<<<<<<<<<<<<<
@@ -33231,12 +33490,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_clear, __pyx_mstate_global->__pyx_kp_u_Membersihkan_tampilan_terminal};
-    __pyx_mstate_global->__pyx_tuple[58] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[58])) __PYX_ERR(0, 801, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[58]);
+    __pyx_mstate_global->__pyx_tuple[59] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[59])) __PYX_ERR(0, 811, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[59]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[58]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[59]);
 
-  /* "botprsocial.pyx":802
+  /* "botprsocial.pyx":812
  *     menu.add_row("set", "Mengatur task aktif (follow/like/comment) & jeda")
  *     menu.add_row("clear", "Membersihkan tampilan terminal")
  *     menu.add_row("exit", "Keluar dari program")             # <<<<<<<<<<<<<<
@@ -33245,12 +33504,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_exit_2, __pyx_mstate_global->__pyx_kp_u_Keluar_dari_program};
-    __pyx_mstate_global->__pyx_tuple[59] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[59])) __PYX_ERR(0, 802, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[59]);
+    __pyx_mstate_global->__pyx_tuple[60] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[60])) __PYX_ERR(0, 812, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[60]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[59]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[60]);
 
-  /* "botprsocial.pyx":824
+  /* "botprsocial.pyx":834
  *     print_menu_banner(device_id, license_info)
  * 
  *     completer = WordCompleter(COMMANDS, ignore_case=True)             # <<<<<<<<<<<<<<
@@ -33259,12 +33518,12 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_ignore_case};
-    __pyx_mstate_global->__pyx_tuple[60] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[60])) __PYX_ERR(0, 824, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[60]);
+    __pyx_mstate_global->__pyx_tuple[61] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[61])) __PYX_ERR(0, 834, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[61]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[60]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[61]);
 
-  /* "botprsocial.pyx":825
+  /* "botprsocial.pyx":835
  * 
  *     completer = WordCompleter(COMMANDS, ignore_case=True)
  *     session = PromptSession(completer=completer)             # <<<<<<<<<<<<<<
@@ -33273,10 +33532,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_completer};
-    __pyx_mstate_global->__pyx_tuple[61] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[61])) __PYX_ERR(0, 825, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[61]);
+    __pyx_mstate_global->__pyx_tuple[62] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[62])) __PYX_ERR(0, 835, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[62]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[61]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[62]);
 
   /* "botprsocial.pyx":62
  * # Konfigurasi Personal (ubah via .env atau langsung di sini)
@@ -33287,10 +33546,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_BOT_APP_NAME, __pyx_mstate_global->__pyx_kp_u_PR_SOCIAL_Worker_CLI};
-    __pyx_mstate_global->__pyx_tuple[62] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[62])) __PYX_ERR(0, 62, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[62]);
+    __pyx_mstate_global->__pyx_tuple[63] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[63])) __PYX_ERR(0, 62, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[63]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[62]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[63]);
 
   /* "botprsocial.pyx":64
  * APP_NAME = os.getenv("BOT_APP_NAME", "PR.SOCIAL Worker CLI")
@@ -33301,10 +33560,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_BOT_AUTHOR, __pyx_mstate_global->__pyx_kp_u_Peus_de_Paull};
-    __pyx_mstate_global->__pyx_tuple[63] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[63])) __PYX_ERR(0, 64, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[63]);
+    __pyx_mstate_global->__pyx_tuple[64] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[64])) __PYX_ERR(0, 64, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[64]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[63]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[64]);
 
   /* "botprsocial.pyx":73
  * DEBUG_LOG = BASE_DIR / "debug_ig.log"
@@ -33315,10 +33574,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_FIREBASE_VERIFY_URL, __pyx_mstate_global->__pyx_kp_u_https_botprsocial_license_winner};
-    __pyx_mstate_global->__pyx_tuple[64] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[64])) __PYX_ERR(0, 73, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[64]);
+    __pyx_mstate_global->__pyx_tuple[65] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[65])) __PYX_ERR(0, 73, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[65]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[64]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[65]);
 
   /* "botprsocial.pyx":77
  *     "https://botprsocial-license.winnerpeus.workers.dev/verifyLicense",
@@ -33329,10 +33588,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_FIREBASE_REQUEST_URL, __pyx_mstate_global->__pyx_kp_u_https_botprsocial_license_winner_2};
-    __pyx_mstate_global->__pyx_tuple[65] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[65])) __PYX_ERR(0, 77, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[65]);
+    __pyx_mstate_global->__pyx_tuple[66] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[66])) __PYX_ERR(0, 77, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[66]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[65]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[66]);
 
   /* "botprsocial.pyx":81
  *     "https://botprsocial-license.winnerpeus.workers.dev/createRequest",
@@ -33343,10 +33602,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_ADMIN_WA_NUMBER, __pyx_mstate_global->__pyx_kp_u_628XXXXXXXXXX};
-    __pyx_mstate_global->__pyx_tuple[66] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[66])) __PYX_ERR(0, 81, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[66]);
+    __pyx_mstate_global->__pyx_tuple[67] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[67])) __PYX_ERR(0, 81, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[67]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[66]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[67]);
 
   /* "botprsocial.pyx":82
  * )
@@ -33357,10 +33616,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[2] = {__pyx_mstate_global->__pyx_n_u_PRSOCIAL_API_BASE, __pyx_mstate_global->__pyx_kp_u_https_api_pr_social_api_v1};
-    __pyx_mstate_global->__pyx_tuple[67] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[67])) __PYX_ERR(0, 82, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[67]);
+    __pyx_mstate_global->__pyx_tuple[68] = __Pyx_PyTuple_FromArray(__pyx_temp, 2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[68])) __PYX_ERR(0, 82, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[68]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[67]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[68]);
 
   /* "botprsocial.pyx":215
  *     ig_cookie: str = ""
@@ -33371,10 +33630,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {__pyx_mstate_global->__pyx_n_u_default_factory};
-    __pyx_mstate_global->__pyx_tuple[68] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[68])) __PYX_ERR(0, 215, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[68]);
+    __pyx_mstate_global->__pyx_tuple[69] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[69])) __PYX_ERR(0, 215, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[69]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[68]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[69]);
 
   /* "botprsocial.pyx":260
  * 
@@ -33385,10 +33644,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {((PyObject*)__pyx_mstate_global->__pyx_int_8)};
-    __pyx_mstate_global->__pyx_tuple[69] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[69])) __PYX_ERR(0, 260, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[69]);
+    __pyx_mstate_global->__pyx_tuple[70] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[70])) __PYX_ERR(0, 260, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[70]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[69]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[70]);
 
   /* "botprsocial.pyx":291
  * 
@@ -33399,10 +33658,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {((PyObject*)__pyx_mstate_global->__pyx_int_15)};
-    __pyx_mstate_global->__pyx_tuple[70] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[70])) __PYX_ERR(0, 291, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[70]);
+    __pyx_mstate_global->__pyx_tuple[71] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[71])) __PYX_ERR(0, 291, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[71]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[70]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[71]);
 
   /* "botprsocial.pyx":342
  *         self.session.headers.update({"User-Agent": self.ua, "Content-Type": "application/json"})
@@ -33413,10 +33672,10 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {((PyObject*)__pyx_mstate_global->__pyx_int_20)};
-    __pyx_mstate_global->__pyx_tuple[71] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[71])) __PYX_ERR(0, 342, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[71]);
+    __pyx_mstate_global->__pyx_tuple[72] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[72])) __PYX_ERR(0, 342, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[72]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[71]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[72]);
 
   /* "botprsocial.pyx":536
  *         return resp.json()
@@ -33427,14 +33686,14 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 */
   {
     PyObject* __pyx_temp[1] = {((PyObject*)__pyx_mstate_global->__pyx_n_u_completed)};
-    __pyx_mstate_global->__pyx_tuple[72] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[72])) __PYX_ERR(0, 536, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[72]);
+    __pyx_mstate_global->__pyx_tuple[73] = __Pyx_PyTuple_FromArray(__pyx_temp, 1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[73])) __PYX_ERR(0, 536, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[73]);
   }
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[72]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[73]);
   #if CYTHON_IMMORTAL_CONSTANTS
   {
     PyObject **table = __pyx_mstate->__pyx_tuple;
-    for (Py_ssize_t i=0; i<73; ++i) {
+    for (Py_ssize_t i=0; i<74; ++i) {
       #if PY_VERSION_HEX >= 0x030F0000
       PyUnstable_SetImmortal(table[i]);
       #elif CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
@@ -33491,50 +33750,50 @@ static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   int __pyx_clineno = 0;
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 8; } str_length_index[] = {{0},{1},{2},{8},{8},{11},{40},{15},{2},{23},{22},{2},{22},{20},{2},{8},{20},{40},{12},{2},{1},{8},{17},{7},{8},{2},{13},{21},{2},{1},{2},{1},{1},{14},{3},{9},{1},{21},{16},{7},{14},{9},{15},{15},{13},{1},{4},{3},{1},{7},{1},{7},{5},{6},{1},{2},{1},{6},{1},{15},{19},{59},{36},{43},{51},{11},{14},{14},{12},{16},{12},{4},{36},{9},{11},{14},{15},{19},{7},{46},{16},{35},{7},{5},{40},{24},{18},{12},{8},{23},{19},{18},{48},{11},{20},{11},{20},{9},{9},{36},{30},{40},{39},{43},{42},{43},{48},{33},{17},{118},{4},{179},{14},{24},{13},{7},{20},{20},{13},{13},{4},{16},{41},{33},{12},{15},{15},{22},{13},{24},{23},{20},{20},{16},{10},{36},{13},{13},{10},{13},{1},{29},{14},{7},{8},{29},{10},{6},{26},{30},{4},{4},{4},{15},{11},{50},{37},{33},{32},{65},{51},{62},{62},{33},{63},{5},{46},{61},{52},{52},{45},{29},{29},{90},{43},{30},{28},{13},{2},{3},{8},{20},{16},{9},{10},{8},{10},{11},{27},{11},{12},{13},{8},{7},{10},{6},{2},{11},{28},{64},{64},{14},{9},{12},{17},{11},{4},{15},{16},{18},{5},{1},{1},{8},{15},{8},{11},{11},{6},{20},{6},{3},{8},{12},{10},{9},{18},{8},{11},{10},{7},{8},{9},{19},{18},{14},{7},{4},{6},{20},{19},{5},{3},{5},{11},{14},{15},{5},{4},{4},{11},{6},{10},{4},{6},{12},{16},{6},{13},{22},{37},{34},{20},{4},{4},{6},{5},{4},{8},{4},{6},{17},{20},{29},{36},{31},{48},{33},{27},{33},{32},{5},{4},{8},{13},{7},{14},{16},{6},{12},{7},{6},{14},{5},{9},{4},{4},{10},{5},{13},{11},{15},{19},{13},{20},{12},{15},{20},{7},{9},{8},{8},{8},{8},{13},{10},{15},{8},{11},{12},{8},{11},{15},{13},{16},{13},{10},{16},{17},{19},{8},{18},{23},{10},{17},{10},{1},{6},{14},{14},{10},{7},{7},{3},{9},{11},{6},{6},{8},{18},{9},{8},{4},{4},{4},{12},{11},{3},{15},{32},{6},{10},{3},{5},{12},{6},{5},{6},{18},{5},{3},{3},{9},{8},{25},{8},{9},{9},{7},{9},{4},{7},{9},{9},{4},{12},{7},{7},{6},{17},{22},{20},{2},{3},{4},{3},{4},{5},{5},{4},{9},{11},{8},{4},{6},{15},{5},{9},{6},{11},{5},{7},{6},{13},{6},{8},{10},{14},{7},{6},{11},{3},{17},{8},{4},{6},{10},{1},{6},{5},{5},{2},{7},{6},{6},{7},{3},{13},{10},{12},{14},{6},{7},{7},{11},{5},{5},{8},{7},{6},{12},{11},{7},{6},{3},{9},{8},{8},{3},{4},{11},{5},{1},{9},{11},{6},{11},{6},{4},{5},{9},{3},{2},{7},{7},{5},{4},{7},{1},{3},{5},{6},{10},{12},{11},{4},{4},{5},{4},{11},{18},{5},{3},{5},{6},{7},{4},{9},{4},{7},{7},{9},{4},{5},{3},{1},{4},{4},{2},{4},{3},{2},{2},{4},{5},{8},{9},{6},{2},{5},{6},{7},{5},{6},{5},{4},{7},{7},{15},{3},{8},{8},{3},{4},{4},{5},{5},{17},{6},{14},{25},{4},{18},{15},{9},{10},{5},{5},{16},{7},{6},{11},{5},{3},{8},{8},{4},{9},{13},{18},{4},{5},{3},{12},{6},{7},{10},{11},{8},{3},{5},{4},{6},{6},{4},{12},{11},{9},{10},{10},{9},{5},{6},{3},{7},{1},{11},{12},{5},{6},{4},{4},{4},{15},{10},{11},{8},{7},{3},{10},{6},{11},{6},{4},{20},{9},{5},{17},{4},{6},{12},{10},{3},{5},{5},{10},{10},{12},{5},{6},{11},{6},{6},{3},{8},{5},{5},{10},{3},{6},{5},{11},{15},{4},{4},{5},{4},{7},{8},{5},{8},{5},{5},{4},{6},{2},{6},{5},{3},{6},{12},{8},{4},{10},{8},{4},{5},{1},{3},{5},{5},{6},{6},{10},{6},{10},{5},{5},{5},{6},{11},{5},{10},{1},{6},{3}};
-    const struct { const unsigned int length: 10; } bytes_length_index[] = {{19},{257},{77},{86},{14},{2},{2},{2},{235},{20},{87},{274},{98},{31},{85},{835},{89},{40},{95},{39},{47},{24},{297},{36},{413},{20},{852},{51},{391},{47},{43},{292},{237},{31},{62},{46},{73},{58},{88},{165},{69},{78},{69},{82},{123},{88}};
+    const struct { const unsigned int length: 8; } str_length_index[] = {{0},{1},{2},{8},{8},{11},{40},{15},{2},{23},{22},{2},{22},{20},{2},{8},{20},{40},{12},{2},{1},{8},{17},{7},{8},{2},{13},{21},{2},{1},{2},{1},{1},{14},{3},{9},{1},{21},{16},{7},{14},{9},{15},{15},{13},{1},{4},{3},{1},{7},{1},{7},{5},{6},{1},{2},{1},{1},{1},{6},{15},{19},{59},{36},{43},{51},{11},{14},{14},{12},{16},{12},{4},{36},{9},{11},{14},{15},{19},{7},{46},{16},{35},{7},{5},{40},{3},{24},{18},{12},{8},{23},{19},{18},{48},{11},{20},{11},{20},{9},{9},{48},{33},{36},{30},{43},{42},{43},{48},{33},{17},{118},{4},{179},{14},{24},{13},{7},{20},{20},{13},{13},{4},{16},{41},{33},{12},{15},{15},{22},{13},{24},{23},{20},{20},{16},{10},{36},{13},{13},{10},{13},{1},{29},{14},{7},{8},{29},{10},{6},{26},{30},{4},{4},{4},{15},{11},{50},{37},{33},{32},{51},{38},{60},{63},{5},{50},{46},{61},{64},{47},{45},{29},{29},{90},{43},{30},{28},{13},{49},{2},{3},{8},{20},{16},{9},{10},{8},{10},{11},{27},{11},{12},{13},{8},{7},{10},{11},{6},{2},{11},{28},{64},{64},{14},{9},{12},{17},{11},{4},{15},{16},{18},{5},{1},{1},{8},{15},{8},{11},{11},{6},{20},{6},{3},{8},{12},{10},{9},{18},{8},{11},{10},{7},{8},{9},{19},{18},{14},{7},{4},{6},{20},{19},{5},{3},{5},{11},{14},{15},{5},{4},{4},{11},{6},{10},{4},{6},{12},{16},{6},{13},{22},{37},{34},{20},{4},{4},{6},{5},{4},{8},{4},{6},{17},{20},{29},{36},{31},{48},{33},{27},{33},{32},{5},{4},{8},{13},{7},{14},{16},{6},{12},{7},{6},{14},{5},{9},{4},{4},{10},{5},{13},{11},{15},{19},{13},{20},{12},{15},{20},{7},{9},{8},{8},{8},{8},{13},{10},{15},{8},{11},{12},{8},{11},{15},{13},{16},{13},{10},{16},{17},{19},{8},{18},{23},{10},{17},{10},{1},{6},{14},{14},{10},{7},{7},{3},{9},{11},{6},{6},{8},{18},{9},{8},{4},{4},{4},{12},{11},{3},{15},{32},{6},{10},{3},{5},{12},{6},{5},{6},{18},{5},{3},{3},{9},{8},{25},{8},{9},{9},{7},{9},{4},{7},{9},{9},{4},{12},{7},{7},{6},{17},{22},{20},{2},{3},{4},{3},{4},{5},{5},{4},{9},{11},{8},{4},{6},{15},{5},{9},{6},{11},{5},{7},{6},{13},{6},{8},{10},{14},{7},{6},{11},{3},{17},{8},{4},{6},{10},{1},{6},{5},{5},{2},{7},{6},{6},{7},{3},{13},{10},{12},{14},{6},{7},{7},{11},{5},{5},{8},{7},{6},{12},{11},{7},{6},{3},{9},{8},{8},{3},{4},{11},{5},{1},{9},{11},{6},{11},{6},{4},{5},{9},{3},{2},{7},{7},{5},{4},{7},{1},{3},{5},{6},{10},{12},{11},{4},{4},{5},{4},{11},{18},{5},{3},{5},{6},{7},{4},{9},{4},{7},{7},{9},{4},{5},{3},{1},{4},{4},{2},{4},{3},{2},{2},{4},{5},{8},{9},{6},{2},{5},{6},{7},{5},{6},{4},{5},{4},{7},{7},{15},{3},{8},{8},{3},{4},{4},{5},{5},{17},{6},{14},{25},{4},{5},{18},{15},{9},{10},{5},{5},{16},{7},{6},{11},{5},{3},{8},{8},{4},{9},{13},{18},{4},{5},{3},{12},{6},{7},{10},{11},{8},{3},{5},{4},{6},{6},{4},{12},{11},{9},{10},{10},{9},{5},{6},{3},{7},{1},{11},{12},{5},{6},{4},{4},{4},{15},{10},{11},{8},{7},{3},{10},{6},{11},{6},{4},{20},{9},{5},{17},{4},{6},{5},{12},{10},{3},{5},{5},{10},{10},{12},{5},{6},{11},{6},{6},{3},{8},{5},{5},{10},{3},{6},{5},{11},{15},{4},{4},{5},{4},{7},{8},{5},{8},{5},{4},{6},{2},{3},{6},{5},{3},{6},{12},{8},{4},{10},{8},{4},{5},{1},{3},{5},{5},{6},{6},{10},{6},{10},{5},{5},{5},{6},{11},{5},{10},{1},{6},{3}};
+    const struct { const unsigned int length: 10; } bytes_length_index[] = {{19},{257},{77},{86},{14},{2},{2},{2},{235},{20},{138},{274},{98},{31},{96},{835},{89},{40},{95},{39},{47},{24},{297},{36},{413},{20},{852},{51},{391},{47},{43},{292},{237},{31},{62},{46},{73},{58},{88},{165},{69},{78},{69},{82},{123},{88}};
     #ifndef CYTHON_COMPRESS_STRINGS
       #define CYTHON_COMPRESS_STRINGS 90
     #endif
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (7451 bytes) */
-static const char cstring[] = "BZh91AY&SY\232\025G\374\000\001+\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\300@@@@@@@@@@@@\000@\000`\035?w\265T\032x<\202\346`=\334q\335\334t\006\346\347/v\257s\335[Y\327pT\345;\225\273\334\367{\206\244\"\000t\230\347\032\353\273\266\352\325\265r-P\335C\303Z\240\000\037X\001\360\320\204\321\004`)\344\323Shi=\003@\236\246#\004\365Oh\032\000Li\204\010\247\264b)\372\t\3522\014\247\215L\246\200h@&\020\002551\242mF$\3232\223\365O\024<\220\365\r\014\200\007\251\345\003\020\321\240\320z\200\0004\0004\310\021\"\n\237\241=&\320\324\217P\366\222z\215\224\365\036S\3117\244\364\223\324\003\323(\006\232yM<\246\200\036\243\324\r\006\200\036\243@\022\"\020\021\240S\r\010z&\224\364\233S\310Q\352?T\375Q\231@\332\201\220\364jz\200d\302\006\200\006@d\310d4\034\023\000#&L\0024\300\004\321\246\000\023\000\000F\206\230L \0310\000\0014\3012`H\242\r\t\22104\230\246\231\352\247\245?T\374\251\247\246S\3127\224\237\2523Ph\306\240=#i\003@\006\2324d\003A\372\247\352\203\020P\036\370\206\300<~\262K\013\272\322?\302\377)\177\240\377h\367}\342p\235\316\343@?\364\367T\344\037\366p\\<4D\0211\020\035%0d(q\206\201\020\322,\037\204\374)\214\0014\333\001\264\233I6\003i\266\320\233M\240o\030)JJD\252\216\360P@\236p4\001\377\221\226\024*\205JT\335\242\304\216|\360@\177\366&(1\272\272\364m\240m\r\244\332B`\3016\010l\006\300lM\205Q\022\220\211))b\262E\222\022\246\342\355\234J\264-\353\355\337\353\373\355{\377\321\322<\003\001\231\3548L\354K\2033G\013\354\r\264\332\030\206\3015\234\315\2334\304\354\232I*\230\220\332\001\264\333h\033I61\210\300\033O\013+&\232Cb\2773\016T\025a\005\311+\312v\326\030ds\305\0206\024]L\226\236\274\362\305,KY\r^\341\3004\233\023a\004DE\362\022\311.K9w-m&0\006\304^>\373\213&\235\361\016\023\224Q\005Y\344\253\021Whmyi\341\246\304\226\360Z\220\032\205\301l7\024\244Y+\n\224\254IZ\315\206T\047\205.9z\254\010\265N\344\220\203\2104\235B4`:\332\0144\325\257T\304!\260\232\231I:]?\"\374H\266\312\324bX\332 \251\240\214\263\r4\331m\332 \033\006\320\323m\264\336""\2116\237\014\314\354\333!\032\014\241\031\221\202\241P\250EB\241Y\273\226U\225Eu\026\212\232\321\tK\230\216\r\010\366\250\334\347\025)K\360\022\225\363\000T\"9\2620\204+\026)B\262\254\256S\316\240\000\310\301G\"!\317\031:DBEu\336\205D\327<\363#(\021\010\020\260\213\022\276X\264\\\334{e@Y\214\246\353\022\002\224\245)\022,\006\360\245V\235@ZXW\006\001Y</\236\025.\303\006l\260\260\302 D4\204Q\341EJY\025\347\0038Bm\224C\342#;\205\242A\255\020\0206-\031\272\340\306\337\366=f\047\001\364\035\237;\357\327\366\016\376\377n\335\220\352\277\217\331\307\374\r\357\273j\327]\372u\007#\366\356\332\007\2356Do\325\205\013\266$\323Opk\367_=\r\305\375\240v\27658\324\267\362\303){]g\373ng\230[M\236\27687\032\027\271\307~\021}\211\205\313\316v4\205_\n*\244\020l\362\264b\366\020\240x\251\\\010\277\252\230*\005\225\\\035h\304\311 \212,`-\216\230Y\261\367\347&W\250\206\033\371\360\331\002\313@\002\213\364\240\314\310\2249*S\263\026{\031\362{T\034\213\333\271\353\002]\237\354\334\03334h\332{T\213\262\372/\354\030]\255\344;lW[\363\352\271\334\2340Q\306\303,\030\260\266>\354Z\251\342\216\014\344\344\200\250\355\021\220\337dh\341@w\254$\314\362\311^\306u6\031\302\345\356[[j>\3704\005(r\302\001\305\204I\235\340(\322\313\331\225zS\313\303L\263\000\360\202\032\332\264\274`\213C4\016!\243v\340h\324Eh\210\333\264K\007X\247\205X\302\253\251(\320\263J.n!;\2324\256\220\024A\235\220\017\027\255\261\333B\333A\214\267otnl\266\270\260\346\"{>\355a\340\236XNb{\364\177|\031\216.QP\030|oY\010`g /\027\310H\243h\215\225\010\305Q\021\315\357\325\324R\2310\230=o)\211\304E\300\211\346\013\361\230\032\010]\335\304\020\337F\225\026\014]\035;\313Z\036\337\014\254\014\337P\360\370\3721K\031\263\032)\006]L\302\344\273\023&\013f\333@\030\241A\327Z\033Q\267m\201\315{ui\343\311)X\341&g[\006Z\024\021\004A\211\023~\353;\344\226\332\371p\026C\365\211\374\255/\177s\360]S\224?/\303\026\251K\023e\t]\337M\315\261L\177ikB\243\0061\203\313@(5\\\317\010\257\265\221\320^\314a\300\203\257p\313\200]D\201\255B\353f\010\\x\352\020""\224\357\220\020X\212\251\002k\321\321\200O\314M\250H\360\337$$8\226\256\r\3050\322b\373mo^u\375\373W\210\221\025\0044O)\365\364&\002\326(gI\353\220\267\361&\226\364l\340H\021\307v\230D\246$\314D\005\300\325\376\027o\367B9MI\"\024+H.\224\221$e\370\360\207{\336xo X1\0319\325\206-\240\333\365\322\3106\334\030\2468\341v\004\316\3534\364jH\324\001\345\213\346\010\307W\263\254\236\231\005$\000\214\007\t}\024a@\217\230\375\330\027\030\250\246\265Ur\324A$YW\211\000\341\244ES\251\240\315\226\010\336}\233\225\263B\320\260\306q\036\347\344\036\257[A\341\023\325\215Uc\034\263\031\352W\237v\275Fg_\301\317~\377\341\303\201\001\201\026\000\260\351\327\344\366E\344\036\325m\323y\007\324KB\320\3350S\002\03394\345\206\255\274S&OJ\002\024\"*\001?^\361\303\302Wq\310LDDGW\2325X\361\026\341\361\000\370\000\371\333EAi\230t4\226\333K\267da`\363&Je]S\3172\031\237\223\307\231\216\324{\370\253\374\215\261\212BL\0312D\2332l\314\026\322\363\347@\017\311\373\367\006\265\333\234\364@t:\357~}\366\205\300\234}\330\017\260/\243\210Xj!,\262\2042\207\021\346\323\264\370\301`\257\047B9\332\377\025v\047\331\364\002\010\177\"\344\376y\271\237\254\375O\254\376\367\364\016\347\365&\262~\256\270U\360\030hg\003G@\327\220<\230#\000\00706\370\035&\363\272\177\047\275\320n\033\302\312\031\321\345\010EO\300\227\020\\\263\256zqP\210d\020\311\253\r3q\217:\230\003\235\257\2371\267\201\007\2645i\237\231\262\023\230\262}r\371\037\320\210\033\353\357*\001\2114\0300F\017\277\010\242\320m\036\375i\317\315\372P8\345\034\001\335)\002gsKK\203\274\313`PN\336\2064%zRM\300\356\306E:\365\006\025\336)\316|\275\201m=W7\363\naL)\202IL\263V\377D\345\203\215\020\031)<\"|\365\226G\234d\\JPs\304\375\375\337\324\032\211\201pP\255m\345\243\373m<n&\355\306\344n[\221\270\341\372\263\307\214\343\326\2749\346\355\027E\227+\205ZW]\000\013\261i\364\273\353\203q}\216tQso\342G1:0\021\201F!\033[\311\316>\202\\\350h\374O\271\026\200\347\334\344\310b\036LR\021Jl\334x|Y\330\200\243\021\013\301\205\006\211\220\221\212\023@\014A\3370\307q\203\0061""\324\203\212\370\257\014\024\202\274\310\213#%\300{\211\362;r\017\007\257\212f#\257\356q\204\311w\213!\235\030\355Hs\336\047\004\010\312\212\n,A\022\362*\261\210\256\214D\023q\212`P\317\311\223E\333\300\201\007{\006)f\370-\335\364\240[$\3345D\027W45r\345\316\227\365\205\212%\306\214X^\016\364\301o\014\255\370n\047I\216\224(\250d\034\303rH\0230\344M(\222$$\213\260\224\\\356\035\324\370\260\346\210B\367\301^\356\344\210K\020\341e\220\276\206g\217tr\366g-x9\341Q\266\347\335\0354\022d\307\030\237\245\241\t\267\010\355\311\026\000\277B\361\020X\364\214\211\274\277s\273W\316\307\274\236\252W\001!\277\274G\253\305\013\254 \270\362\240J\r\351\310\306\203Fa\263\312`\334\246n\207\305\035\330\371fZ$K\231\232\261$\204\354 \342a\324a^*\341\256-p\2309i\nq/\301\220\303W\230\344\220\374}\261\"z`.p\337A\246\014\020\210Hn\004\006\231Yx3e\213\211\267\341]\326\246\257\256\323\034C\325\202\273\330\306\260b4f\216\313\204GV\211\315\001FA\254\376\317L*A\243Kj\335\233\016\000\340\\\\$!V\246h\355f\274\355\367\271D\331\0005\027\235\351\307\267^\212=\215Z\247\026\35497\367\320o\255g&\315;\227\365\307F\033\001\347\331\003\205c>\351\216];~\216\274\363\031\346Yp4\366\330\001\211\326|u\310\204\212R\320\204\364g\241\r|u\345A\303\177v\324\035\262\003wgE\342Vb\006\003\017\007@\357\366\320\r\334\371\226\233\025\233\003\311&\360\367m\221\267\317+++.\246\351\024\024oz}\323B\355#\314p\r\317\362\232\366\212\014\030\323P\271x\245)\324\020\217\201\245#mMfF\332B\014K\363\265\265\213\n\035\344\243\373A\016y\204R\243\352\006f<\373\000\346\"\\ =\357>\316\\z\217\321\370xu\354\331\350\036L\\\002\206\234\206z$`1\243\251\300\030\254a\002\263Q2N8\307\227l\340\232\326\2017\004\211\333\237$l\202\"\213+\304(R\312\312\312\357nh\260(\364\027\215\005\347\r\356)O\370\035\261rm\302\234\276\n\022R\047\202J\357\222~\216\325\020xM;j>}=\363\262}NV\275B\234\347\237=\257\274\264xq\262\365\033\006B\214\314\210\221\310\332~gpJx\374\250H\274\261>\217\204\215\273\242\255\223\037rbcA\353\036\363*\315\231V\231\017V\236\234/\255\367""\027\2156\363\364\332\274\"\227\024\036\351 \222\227\251\323f\331\264\2622\035\t\244\257\324\016\026\n\326\252M+\\\235\344`\346\371\374~\356Bu\201*!Wdu\230\301\201\300\3240:vKM\\O1&H\334c\013\375>\303y}EH|m\262\256\316\036\023\261L\241\n \224\315\370\250\\\356\346-qeba\244\013\005\353n\334\211?\025\325\0069\300\235\254Tf\031\312N\30042\355\251\232\010!\301\220@\306\215G\273\372H\3512\317\225\027e;\024\374=\253\320\332\244\271\300\303q\261%3\021\343Otr\317\246z\"\n\265l\"\256\221\332 \241\317\023d1\246\213\013Xic\263\333\363\3162\256\030\371\006\225*\364<\216\217\032\3626\\|J#<V4\266\336\255\265\n\003g\200$\254\032A\237\037\0238\357\237\004\324\361\344\226{\3245\364N\026*\331\014\365\334\006\276E+\031s\034\346\273\356\335\220\326\212\264\014\253z\033\340\315\341\226^\240*\365\254\332\221Z\254\206+\256g}\234f^\177\020\035 \272@\351\002`\3618\020\027K\316~.\314\343\020\361\031\244\220\3100\345?Q\345;\252q\022\003\240M4O\030\362\360c\036\303C\322\021Z\216\3519\334\301T\310\302\210qO\006\005}\222~S\315\300\264Z\200X\021\354?\253\344\260\266\275\225\333\332E\211w\244\320\315\341\253U\372\177\200\215,\361J\265\254\217W\032\236\365\354k\252R0\230\004m\230\366M\320\0318\254\n\313\345by\331>\303\237=\214\004\214\253\203d\270p66\241s\217\nl\353\2343\256\334&\354\313\032\265E\372\261\030\316\242i\226s\245\214\257\213\255i\226\247b0\255\251l\262\253I\271zJm\266\234\345\006^\036\003\026P\304\365\276Gow\177W\177_\345\361>\035\353\264\\\373\240\335E\363\\1\313\210(1\211\203^m\334\364$\245\3475\250\235\240\276\322\327\215\221 \230\304\021\203:\266\026`\375\047\3570\373p\0229\237a\305)q\035U(\244\375\365r\2549\206R.\214\320\261M\273\330Cc&\307\353>GvYc\337\237F\231\326\230\351\317\321\022+r\343x\270\033\005\017\221H\004\374s\336*\202XZT\004\352\020F70\306\016\325\352\rj1\246U\231\332\2016\356\003\233\261\273\303\313^\335]F\026BK9\220\275\013e\354[\240\022\n\014\303\nrH\034\351\206\nDb\353\214-\363\253\003\020\227 \340#f\\\2474\303\016L\304\352 \202\320\361YfE\247,\354:R\237\336\237""\205K`O\271\226\034\0472h7Z\225\220\207\207\214lP!;a\341 \354\033GNKz\0308I`\211`\330l~\2746g\2371Xz}\253\016^\027g\253\257]\023\243e\227d\372\321\351o_Kl\001\267\215\220$w\006\226\307`Ft\307\033\320q\245\204\324\302w\371,\315\215\2454T\036\n\032p\251p\325QU\003\217MR\242\275\311\005b#d%i\233H+\230\344\310O\315\030\344\256\030\337\265\347v\001\261g\244M\332\365\347*,\326s\324\2306\0252c\036q\2240\302;h\202\251\205J\225\240mjho\346\250H\334\025\257]\315\375\026\213\211\027\225X\305 *\2753\312\204\013F\253\242\001e\261\335<\345\265\243s\002\257 \202\234\016\033\367\232X\346(Y\311\217\222\324\\\3156\\]b\353NA\261\2353\032HM\2025\235\375\261\241$\320\002\251\330\271\337*0\006\2125\031k\215\345\235\223[\220f\212\010\370\212j^\317\t\006\024\242B%\276\373\322\234\006\307\334\002|]\344\001FC\022\r\020\350P*\005\233\227\002\340bQ\201Mw\262\251\030\242\242q\013\270\302|\344R\016\204BQ\264\300\361=\177jV\235Yu\361\310\\\003\2028\007\272x<\032\2062\3448m\276\211\361\231\307\220\325\342\240^\247e\304\256i\277\022\352\372\325\363\352h\261\302\247C\356\271\322=\234\273\362\026\031\307\255\220\342\310A\325\002\274\266\242v\271\316\204\230f\305*\035fu\266\007\342\300\333\265l\363v\315\217 \221\037\020-`!\212\313L\220\032\227k\256\320-\213\360\007\014\027\022s\372\027#nz\341\000\004\352\353\364_\337N\360(U\310\203\240\047d\210x\353-\243\271\277K\271\022_\203\221Y\236H\3538\366ayk\3173\362\260!\233m\n\226,\245\262M,\344\243*\306\311:|\232\3120E\327b\026~T\325\311\036\037R%44\331u\020\322\343|{Uh\302f\376\210\036\221\325>\234\021i>6\227e\367\371\222\3706\222\200\234\361LM\320\274~.\303B\256\222\237v\005\033\346\031\030&\313\235\211T\265\216\217s\247B\264{\261\351\016\357J\r$ 4\231\234\300\355t\357\223PP\3601{\330{\021\003\002\035$L\371\275\204\323\013\036\346]Ger\363\361D\274w\362\260\2706\3064\3307\330T\213-J\222\367\325Y\355\265\3135\267\027\363\323#\006ffm\034&\200sw\241\254`.\352M\201\307\0330|\r\033\254\2661\324\224V\005\014\023\007|\365r\217x\007\247\343\307V\232r\351\335\211""\353\220\220\351\022\354\273W~\270SG@\231\t\356\222{b\204#fw\363\364\311\327\340\354\256*\330.8\224y\220\301\306\244CX\202(\026$\277\233\302H\032\032\215\207\344\354\302\336\336\271\375\0347\232\350\247\362%\247,\201\224\237o\361\016*\253\203lm\"\333!#SDi]\203\257\003\351\223r/\314[\341c\326\313\360\271\201V\005\344J\230\236\351~\336\031\344(BnS\314\264\275\030\266*!iP\034f\334\210\332)Zl\010\347\0136\205Kx\273\265\020\352\004W\224\304\330)\307jA\315\021X\024\027e9Pd\220X\3101DFj#\312\211fee\373\363h0\264AD\273 \004L*\200\346W\265,{m\006\262Z\203\206\245\220\215\305\246\024\023\307\273\325j;\360a\014\177\237\204\005\nL\363\372x\373Xuk\305\341\317\317l\207\311\360A*\335\021\203M\215\206=\3430\354\256\026\333&\274\242\265\217\022\350\331\216Y]p[Y\231\235\026E\212\2066\204R\324\212\266\313\022\210\355\355\274\255\253\354\302 &\006L`\305F\024u\340\346\224*\0470\241KI\266\223I\204\217\224P\220{\231\023\013 \373\003\325\342\335\342\247DF\005\345A\347:\240\337*\372\322[\316\\\312a=\0212P\252<\023Z1\321L\047T06H|\313E\023*KP\261P8\034\304\215\024\225\361V\235\265\024\025\r%\335SfKC\330\255\317\010\333\224qL\316\310P4\330\333i\026\205\340\321)\241\272\370\000l%\302\210\0302\307\230\"\006^:\247W\321\004\004\241\240\206\\\017\264\331\236\346\364\216\027\354,\036A\373\366\205O\017\270\320\3201K\006\334\273\274*\361\2075\370\266\311\007r\370Z\356D\242b\237\241\031\2246\260 \333\260\001\354V\201\232\311O\033a+\3452\002\231p\021sI\215\327\326o\273\325\205[\035\013\004\222\237\013\351\362``\353Q\214\345\221(\225\260\215f\236\216:d\375\241\242|]:\3153\350\201nX\037\005\254\316$\270\233hMY\345\274\305\230\303*\226\314\246\253y\365I4\337\200\313R\330\361q\356\325@\271w\220\350\036\227\177\036\334\351c\266QTD\211\032\372\375;\273\303\001\257\277\314{B,\356\303\262M\336\350\257\025\031\251W\273\006]\2571\256\260\364\245\005\202$\327\014\203\256\270\007\206\013\240\275\327\212\234\005\020X\034d\026\302]\n<\342\242\202 \230\302e\350\311\036#}\312\027\036\212\354(\205\213K\214\n\\\225\210""\260\326f\017\312H\320\325\2727\267\324\237u\315\303\200\333\262\303\230\033\250\031\271\241\272\254\335v\034-M3\330{\237F^\240\334\014D\312\217L\nB\014\273\204l\210\265\000\261\004\261#\t\234\023\210\214\304\335a\344\271\231\301\203~\021\213@gEHH\254\304\2647A\213\201\020U\321\251\007G\343A[\217\017\216\353\036\212\365M\251\347\312\201\233\306#\252J5\330Cm\266%\t\342wg\346F\310~\264{lgw\243\202\025\314\335\303<\256\375B\2265\335\036<\257u\261DN\2775\354\263\271d\226P\014\234\025L\301\255\nJ\010\256ta\314\332\242BL\254\003\205\304\273\200\"\247C`\330A\017d\002\227\272\363\003/zU\314\314\212\\*2r\312\200\261\363\203AK-mJ\005\014S\000\312\261\224\026Lm*\363n\270\002\243o\270\344r\016\376\357/\222\374\315\253\206Y\351\306d\177C\352o\266\020\247\016*<\3768\007\230\324\"M=\357j\241:\334\340\336\026&\306\373\303\307\273\345\273cR\332\311Y\010\304\202\236\200\202\314*\330>\267\206\223{\013\234\230u3\211\001\007\217\201qmpld\235F\365\327C\010\226\274 I\3227\210\225\032!E\241\014\034\331I\237\331\200\331y6\333\210\244\010#Hw,\2259\3438Rk`Hu\310\327a\263\272\204\325s\267N\2401;\204\320\251p\201\270\252/P\rDa\216U\224\0478\025\352\010v\022\017G\203R\033\031kOM\026/\2008n\"\016\031\001\253L,\337v\255\371\331\342\322|d\2415u\374N\n\006\316`U$#b*\263q\264d\340\253\206W\205\033\327h^\340\362\207\224<\247\224\256\355\206\006O\032\326H(\233\206\022\300u\245}\315\047iw(b\303\203\272V1\242x\026\001J\300s\307\316\231\270\253p\211\047P\240\324L3\025Q\366u\326C\232\310,\034\256\266\2559\373\257\367\206\022\261Q\246\330eA\002[c\033\032\206\332\235\300s)\310\261\222\000\300\330s\233y\2519\023\224\002-I\032!]\256\312\326:$$+?NA\300>\tc\312m\227\031\256\2412t\221\214\177\r\263\331\204\345\312\241\r\274\021\255T\300+\234\301#\346\357\313U\305^\047\2008\304BpR\033*AFH\232K\001or5\300\354\240\270T\347d\260\361\032\014\324\347RP\005r5\\\006=+\re+y\021\021JL\207v\250\330\213Wm\047Ji4\265^1\214+Kz\221Q\337emE\220\305}\213\327\224\371\036.\3620\0220F\030#\003\037\001\223d\036\374\327\341\014\177Nc""\322$yOB\326O@\223\047;\036\r\301\270\231L\211\026\230o\006X\320a] \266\320\356\242\304\365j\336\217\\\035\210\335\246\316\306\037\006\303\237=\266\235YA\177\047\337f\310)_\322\326M+\276\017N\353a\211h\347\251\014msa\316\034\317\221\3109\034\216\\\275\325\263\023\315\257\256\201\323]?C\330Tm\205\242!\261\225\\M\356we\346\343\315\301Lu:\321\026\232Q\335z\274W\205\352\365\361\346\327\224\014\315\357g\3402O\220Z!\326m\352\027\353\330\374\305A\316&\205\206\272o\340qXX\0140\275\\\2045\324\217\350\213\"\325\021L4\210\260,R\002\305Y\022`\313i\322\366s\317\310E2\335@\215\020\354\311\033\274]$\333\373\225F\3628\026\216B_9\201%\023\007\215\366r;\213\022\325\260j\033\274\034C~\370H7\024\375\253*\320\036\374\245\"\332Q\031\240@\215\265\231\263\372\277\253\325\352Iu\261\211u\211x\327\367hh\275\266\001\324\321S\020\310\300m\262>&\0070\304\036\307\231\337\352~\273\202^\360\037\225\376\366(>\260:\031\245\2502\000\31046\"\t\204\030\236x\001\004\317K@\2178;z\322<\346\242\317E.\337?\362\017\332\342\305\024h?o\354B\367]\007-\240i}\317\327\357\375\312%Hd\277\355\244\236\371C\336t\252\010\032,\213\026\361\177C\326\353?\001H\371\356\201\005\214\277\253\356td\262\004 i\"\004\321h\212\2159\377Z\"\346:\242\032\371>w\375C\027\243\370\025@\2270\007\365\366\235\301\204\021od\023\0016,&BY1oA\277\260=4\213~\237\362\241/\260\017\356\302/=Q\r\377eNJ\036\217\363\036W_\233\367\242\200\3545\026\357\013\262\366L~H\370\352\363m\351W\340\361/\244\343\312O\203\2128\240[\366\231\304F<\221\047\260`\324\024\300\241/\210\320L\002\035!\305\367\037\265\3521_\306u\372\211\005B\276C\300\026\370vj\221\344\215\320\325\322\035\246=zH\024`\007\301\006\271\222\031rs\270\242n\231\351\324|\300\002\203\253\321\032\005\301\373\001\242\241Q\342\013sS\334\246\033\215CW\366\020\233\256\201\276\264\r6\261\036\251OP\306\246\252\202\rj\235+\037?r\335q\013\\)[$\032\304\006\031\264\024\220\340\261\323^\307\334\017\236\322\027\3750\322\364 b\326\257\3036\330[l2\000\314\031ny\024\257#Q\201\254Z\320k\215\201\363\332\t\267_\350\177""\327\305\361aZJ0aG?\033\010)\001\366\377\305RX\352\376\023\3603\343_\363\022\250\375\364\307\333}\002\305\200\332\341\306p\273Y@?0\036\335\371\215\363\376\270\024E\303a\265\300\256\360r\3019\236\373\022.(\217.\272\211J\024\300\255\010\177_\366\377\001\365\374\236\274\317|x%w\332/\332y\300\344\344|\234\206\371\241\246\000\257H\370\254Y\034\354\375T_s\345\037TW1\270\214j\004yJ\017\016\\\034\265\323\311\366oR\307\312\360\373\036\005\341h\360\373\036?n<8\"\313\234\000B\210_m\341\227\213\251\300\260\323!\334\263\304u\215@v\257\227\217\324\302[\203\231E\264c\314|\265cp\362\362\326F\r\223P\344\034\212[\032\350\344\016\237#\316-\361\035\201N\265\225+\324|L\255\306\026\323#Q\222!\361|,\251a\3478\236c8\306\376\237r\302\035\216.\032\346\264e\236$c\246\263\342\343GC\363F\241\327\336\370\352o\203\034V\031X-\016\312\253\3612S\307\304\240\375H\017\207:\270\205Wy\214\253ab\303\030U\254\276q\367\315\014\325\307\"\276\365j\310i\247\276\020\330\241T\354VQVc\3474j\377\215\321\272\234\037\321\327Xe\263x\026\206\036}\2603\366\307\246\251o\271\277\277\274\372\253Q\251\350\201\003\241\311\033|\033\333\236\377\032\315H\034eZ\254 uP\253o\r\255\304\333\036\237&\203T\214k\213F\251\211\271\271\261\267\234~\310\376\326/i\316\201\267\272=\344U5O;_\247j6\301\251h\322k\017CO\355\250d\255a\261\325\263\256D\306\354\263\333\2545\306\256\267\3350uX\212>\224\n\026zuj+\247g\247iG\256\303\030z\372z\203N\236\222j0-\203YU\024\335*\377\350\3654t\255\334g>\242\324\327R\243\236\315j\232\272^\203\347\241\350a\022\352_hg\350\245\317TJf9\274\264\374\313\362\233\\\321\247K/78v\032\371\215\030{\361\305.\314\312Y\311\221\323\371\236vi\362.\227[\215\244\331G\2202\307\210\372\367\263\031\320Tr\374\007\230V\266nx\354d\2369\271\211\317\302\235V\365E\014m\372?\214(c\013w\250\341\364P\261\211\204\301\206\211\211\323\301\275\201\212x~\234\036\314\022)e\265\317\210\257d\277\257\213wb>Y\214\034\025_\377\357EA\334#>\233\3571\320P3\311\277\374\274\307\240:\330/\205\341\373\257~\031\373^\3154L\014\233\315\033\324\353\263\223b""\047gY\304\370%;\335\216\311\333\nJ\276\313\376\311S\371\337\310\363\031\003\247:\224\372:nx\315\320\307T\361\256\023\217-F\327\026\030+\273\275\232B\001\025\2675\233\020>8P\00533#>\010|\206\001\231[\211\327?\036;d3C\310\306\047\340\243\363\341\324\323\232;0\047\213\257,\350b\326[\203\302\307\312:D\262\221\300\006\20161\212qrm\212\000\361\0179$\354\032\3713\373\036\204R\262+:bV\031\346l\2374\371\323\2732\370\257}\267\177n\214\257\353\332&`F\360c\246\310\341\263\220n\r\352\322\007\227\364\026\235SG!\217\314,(r\014A0n\370\275>\307\0177\242h\237\252\356$/\215\301\252\021\035\010v\031rR1wOq\267\2176\"\271\227\211\217WJ\336\356V\255\201\2025\034@\343\320FbUk\231*\237^\352{\252XN\260\022z/8\020\360^*o\3074\277\366Lw\264\305\326\225\230\016)\353\336@\200C\352H\204f\321\2318\250\200\215C\324j\016\347B\250\333\t7\204\250\2350\222.\371\2275\205G\"c\251\246.PC\n\217\233\251\263\336\245\334;\032br\340\306\233\316\266m\350\240\342\371+t\275,\210\262F\200\344\334\313\030\245\"j\220\274\314\2218\215xl\007<g\250\322D\007\214\230[g\221\240\274k7\027\021\257\226gU\310X\262(flV\223T\rQV\261A\014J{wX\253Qh\"#\030X\002\001\232\262\322\323\276\255\344\261\265]\014VhU\307\006\021y\245Of\252^\263\367\324T;\272\305r6\364\207[\217{K@!FE>{\274\354\277\217j\263\346\034\232\200\3551$\261N\241\273\377\213\271\"\234(HM\n\243\376\000";
-    PyObject *data = __Pyx_DecompressString(cstring, 7451, 2);
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (7479 bytes) */
+static const char cstring[] = "BZh91AY&SYsT\024l\000\0010\177\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\300@@@@@@@@@@@@\000@\000`\035]\327\301R\333yO{\032\273\271\303\243\267\034o`\001\336\366\273[\333Os\33667[\2655]\335\306\216\215ws\272H*`2\230]\333\266:\356\332un\216\252\246\001\307\240Q\000\001\365\200>\032\020\232#D`\t\2056\023M\001\240M4\302i\352`\023\t\212m\240\310Sh\236\232\233(\362\215O 0\020F\200\320\200\002\023\004i&\320\323RoQM\221\221\247\244\2322\r2a\032\001\352z@b\000\000\001\240\006\200\006\247\220\022I4\024\375)\3457\242\236\210\017P\000\320\320\323&\236MO\004\332\002\2365G\214\243P\036\243\324<\246\201\3516\221\236\224\000$$!\004\3214\321\242M=\036\221\210\365OOT\r\036\210\320\365\001\240\006\200\3654\032\000\365\000\032z\200=OP=L\232\014\241\246F\214!\210\300\230L\214@0\320\230\230\002`\233S\010i\246\001\030\000\0020\000\000\t\022\t\241\000\t\241\242m\024\302a\047\265\032j\217\310\365)\372\232\236\322\233S\324\007\242z\200\000\000\000\000\000\000\323\001\353\210l\003\271\352$\272\273\337\341#\374\257\364\227\373\017\n?\347\254c\001\207\207k\047\376b\246H?\354\331l4a\335\310\207w\014\222\2070\023\260\2748w\304\t\017`\366\023\032I6\200i\266\201\2616\222m&\306\333\004\332m\003y\301Z\326V-|\264\205H)@6\201\367Q\252*\027\212\344\256\273:\300\216L\227\240>\356\006\0100\272\231\263\264\332\006\320\330\r\246\320\206\014\023`&\3206\003bl/\222J\311\026VV\311\215\214l%u\305\3329\2124\226\265\3766\365\377\313^\317\340\345\035\350\274fM\006\311KB[\031\221\033-Pm\246\304\3206\t\3545\353\3272\214\235\220\027\261!\261\003i\266\3206\222lc\021\2406\236\230XLi\r\212\331\013\370\314T\204\027$\254O\256\220\326\047$LCa5\316\3114\363d\327\251-F0\206\263\034p\030\r\211\260!#\316\0052\214\222\331O%\274\300c\000lFc\362r0\232y\310\342t\213 \273=\3121\024u\206\327\202}3\320%\254\026T\006TlZ\rD\347\025J\250\234\3410\205\006D\274;\302\014\303\215\252\200zR\314I\0100s)\223\243.\305M\3025k\331\266\244\023aW5\321[\262\256\276z\211\215\373\334bZ\261!BY\304c\2203\347\321v\254\350\006""\301\2644\333m7\235&\323\331\224\243L\314!\013\001\212\221\231\030*\225J\244U*\225\275~3\260\242Z\252\264U\026\210J]\004\260hG\265F\3478\n\326\267\3419\337@\004D\207g#\010B\301j\224,+\026\251Y\340\001\271\213\023rG\223\034\227dH\310\265j\363`\253u\237\"j\364\213\321i\026%|\361h\324\334{eR\031\214\250\353R\002\265\255k X\r\242\261\270\342\005\305\205\220`\026\023\302\373P\212\3550f\313K\014$R\r!$xQV\266\311y\300\316\020d\251\004;\004A\205\024D\017\206\264>\201\261\262.\366A\215\317\370>\343\025\000\371\017g\302\373\362\375C\277\267\323\370\333\026\337\327\311:\2735\365\257\177\340\376\371\323I\034=\356\266\270\2511\357\260\240w\373\334\037<\257\030\2353\236\000\205\360g\375\340jm\023\223\333\270\266\373\035g\375\3472\013\2404\266\273}\254\033\177\323\307\361\357\2262s\323\035K\316v4\010\034~\032<\307\047\262\261\213XB\226\210\253r/\304\227\252\005\214wg)\030\201\241\231c\013\245\263\013y\037~se\232\300\303\227>{`Yh\tE\372\220f`\224g\301\261Zf-\366\363\341\366\352/\027R\253\265X\004*\337F\310l34pR:JE\304\217\312\260\250\254\252q.\025C\3272!\266\255\027\224r\262\366,)\216\273\006\252\230#\203:\375r\200\211\213\204\24672Up\250;\326\022\206zIW<\241\001\201\307\245=\n+/X\353bHT/\315\324\222\177\\`\035hD\241z\006E\214\355\271\267\305X\036\257\231w\007\251#\360\276\237g\260K\333\362\007\3310^\331\230*\272\341\017E\325\2244N-t\235\\\334\324\301FE\031OQN\351\230\311\225R\200\222\014k\200}n\326\373\327@\340\"\037\002\364s\032\252S[\203\230\211\356{\326\007\221<\260\245\0059j\3774\031\215\3768\210\030z^\272\020\300\316d/\027\314L\245p\225\261\022\222\244%\233\337\257\276S\241f\322h\365\375\223\020\337}\320D\361\200>\363\020\005:qDG\243\314\214\374mO\005\344:\377\206d\314\017\007X\307\315\360\375\251\216\331\315i\330\031\024\351\327\346\250(P\023[6\020\306\n\016\272\320\335v\324\r\177\315}N\036vX\023\363\346\025\324\"|>\037\211\023~\225\217zL\331\316}d?(\276\345\245o\330\373\264t\354\n\277\333\026\251\213\027s\004\312\0354n\212|\030w\030ZL\030\306\0175\000\302j\274\317\010\3205""\021\320]\270\302\312\016\315\323+\"\224W\3660\251m\302\013\333\266F\211[\356\010\231\257\252t\202\333\"\210\360\367G\343g\213\317\255B\207\2475O\252Tq\321?\342\205g\235\203~\325\342$UB\r\027\245{\307\245<\026\301D;\017Q\013\203\026\354\274\261\363\301 G\035\3620\202\230\223\361\020\212\313W\375\256w\364\204s\032\222\305\315\3148N\201,K\031\276\0341{\353:\357 X1\035:\025\\]B\235\331c\274m\356\030\321\027\211\016\230Y\303\203\047.Q\020\224\000\031@\264\201\013\207\273> \212\260( \003 U\355\"\351\303\363\233i\305=\241/8\244\31758v6\313\234]j\003\262\241:\326R\250\3354\030\353~-R\341\314\271\226\315\271q?\213\370\317[\255\240\370\"\232\361\214q\226Y\214\365\253\364u\366k3;>\026|\267\377\016l\001\014\010\260\005\207{g\321\367\005\344\036\325s\351\265\007\205.\013Cu\001P\010rp\323\2145\363\364P\231M*@T\210\252\005=\253\30771j\3371A!!-\177JQ\265\342\375\321 \"\000\213\352\2528\314<8\226\352\323vN\036\017\2312\2232\226\206\201\214\343\361<y\331-G\277~\017p\334\030\244\031-\371r\304\273r\355\317\027St*_\302\017\223\357\264lTs\243 \007C\256\343\326\277\322\273\035\007V\356\021\341`J\021#\250\204\362\315\021\n$g\2644\256?F\260Z\272\220\354/\337\207n\373\223\244\020C\367\225\373\322y\214po\237\233\334\005\177x\\\006|~h\365C\r\214\350h\365\215q\037\303\320\216\"\016\tt\207\235w\273~\177\002\356\255\320\313\257\276\220Z9~\305\350\263\246\252sJ1i\032#X\261\206\362g\253{0\313.?+\240.\350 \364\211S$\332q\361\n\020\271\205L\265\276D@\340V\347@0\373\200\301\2020x\227%\033\005\270\370\274P\010@<\023\216Q\300\023\312@\235\047ON\315FL\"\204spqnU\322\222\250\t\361\321N\275\202\302\245\210t\325\000\366F\025\352\250\337\317)\345<\247\211e>\336\335\234\r3\234\016D`d\244\357\212\325\226]\357\260w\256\356\224\034\313\203\006\247\314\032\211\201p\220\256\047\316\036\371\343\200\324(P\024\010P*\004(\n[\314UQVal\307]\350\206\243\020\312\031\010\004P\341\276\005A\017\343O\2632\035\336\006Q\344\242\350\340\306\222b\362AH\005 \204\215\217\253\240|D\353\310\211\004V\244!\203\255K.K\020\362\343\020""\214Th\345D\267C\020\204r!x0\341wL\024\234P\232@b\014s\014w\0300c\036\264,X\026N\251\220\224U{\361\345e\270\017y=\307<\203\301\353\362\241\212\354\032X\342\204\352\253\005bA\334\020\350\252\234\017\307\214\n4Q\026\254ec\221S1\024Q\307*\001CK\277/\272\355P\201\005\356\024\222\360\344\316w\245\002\331/\270\325\020_\016xi\316d\351\325\047|\242c\t\322$\025|\232\264\004\370\203\271C\212\\z\230]\325\014\243\240nK\002\205y4J,\231)&\240N\353\222\216\235h\321.\305\310\276\311\306\247D\210O\021.sA_\3043\311\244sv\352-xZ\001Q\374\227\264\217E\004\271r\006.\3642\027}\304v\210,\001~\205\226Ay\006\000r\373\321\215\003vFRl\245\303\301\361Bi\036\277>\032\255\001r\342\201*6\322f4\032\000\005t Z\021q\362\307\260\277L\330K`c\030\211\241\004\204\303\016n\035\251\242\325\274\323\342\236\227\250\\\347\020\024\\7&\361\030\356\223l\226\315\005\nv\204v\035\350.c\021\251C\251\003\217\217\327\345\352\3477svB\271\\\232\375o\301g|j\365j\276\306&\260c\034\\\016v\002\n\327\223\006@6\340e\217\342\356\213\320n\344me\341\300\336\035\345\327\304\210\277\221\233|\032\367\237c\321\343\023d\001\310o2\030\016t\311\016u`\tr\334!B\245\364\331\244\004\322\272\027\323\246\342G\274\030\322\047\203\227|\005\025\211x\246;;{\232\362\310d2,w4\371\354\000\304\352{\3532\023)\317a\nlg\217\r{\354\306\245\272\374X\2100\310\n\265\246.@\271\220\004q\037\2373\034e\327@*\345\307)O\223\363\200\303\013\332\307\204\350\237\366\214\014\014\014\327f\261R\272\276\277\200\334\274\342\370\334\007Ot\035\244\306\2064\306\341rx\324\005m\010\217E\242\2066\252\365CmD^\034\257v\356\035\376\016\267I\375\031\024\262:\201\231\217F\321\003\023\216\202\217\177\321\267\233+^\014\207\366e\2713\007\\)\020\007\001\272a g\322J\0061\177\223\200a\213D\024\300\351\\9=\047\247\350\347\347\273\252\326\016\257*\047\250\307\035\342\"\2173,`\330\314\314\314\253\271\246\300\243\322^,\047\2347\251:\316s\204\243t\314\321\261<N\021\023\241\210DP\363\307]W\020\352-\206d\255F\344\016\340\334\277&\301\016(\336\254\317\027\330\220\024\265\rv\227\337\030\t\363""\020\036\007\017~\334\177`Bg\360\241\002\304\206\371\375@\270<%\014\220\223\277R\246\341\357\017\204\327z\303.\323#\333\273\233L\357\236FcM\275\234\330\277>s\257\231q\325\020\242\331\252\335\277\301X\246Mc\261V\253z&F\371\272\325\275\266j\334\311\277\302\321\307\310\337\357d+h\023\261\000\235\267Oa\214\032\036\rCQ\2716\277(t\036\001\246X\3504\006\377\271\322\336\277\311W\007\247\205\260\307\217\023\246\342\321\025\204\246\337ve\344\273\306\271q\246s)P[\047\313^}\312?{V\005.\271+\271L\033)\356\253\266\025\031\233\200\306\215\260\310@\306\216C\376\277|\226\343U5#1\250\351\273\336\340\276\327\005e\310\225\372\215\002URx\335\006p\277\037oJ\257!v\261\244.\235\247 \225\216\214\254Ft\372v-a\245\217\047\335\374\367Vt\2668\370F\222V\010y\035\217\033(l\324}\n#<V4m\333n`\013\000\301\214B\203\020X\202zn1\245\352\305L\034\322\"\235\344\206_0`\321\r\251\204j\000\267g\251\304\243C\026\2307\r6[\313\250h!\2301\013\323h\006/\006%\260!\026\022\321r\243\005\201\0313fg\245\236\003W\253\355\201\334\013\270\016\340&\037m\314\231\035\275r\365\275X\273vw\316R\240\300\027I\2317\242\320\231\224\260x\001\220&\246\003K\311\336\316>sk\334H\243\345(v\366*2QH\343H`_\336)\343=\235k\226r\002\300\227a\376g\250\302\346{,\267\212,O\3016\206h3\316\375\206\302\313\004\206k#\236\266\017=\3465\332\244\215*\0027\352yg\004\rn^\013\013\263\250\345ev\035r\340\320H\306\227\266I\303\201\261\265\013p\357\236\216y_\222\232o\225\331\n\231r\305\262\3401\2352\255\257en\301\2579\2261\\6\212\334\010\325\214\255\215\233.\322n\236\375&\333i\313\315\226F^\234\303\014\220\301\347|N\276\316\377?\177\207\331\374]k\254\\\232`\3235\355p\323\223\210&1\211\203^-<\223$N\306\332\315:\301j\311\2561\003\352#n(\214\031\307\254Y\203\362\237\310\303\355\300L\350~3\212s\336q\212\212o\334\256+\016a\205\270\346B\3016\354\302\033\031*\035O\211\331\2168c\311\233\031\316\374\333\271\"B\321\267\256\306\221\321\275*@)\361)\241D%\245\262 R\"\010\306\344\030\301\332\275A\255\010\306\231Xgr(\352\357\207\273\340\357\370sn\3642H\301b\2150\034\332z""\247u\344_;\250V\310\234\233`\364%\360\024\007\315\317\010Si\252\305\272[\006\3024a\212c8\026\304\303\306\2461\253U\261\242Q\253\350\251\036e\345r?i\211\264\277\255\242=\353\323f\007\227\004\334\204<\356\201\265@\205.\207\234A\3306\256\244\336f\014\3417\000\002\215\206\305y\213(3\203\027[J\262\317q\047)\307w\243&J\362\221\030\254\024w?\256\177\027\013\275\355\"4\3338P\372L.O1;\360\266\3176\223\033\025W\"\272w\240/\321\371\225\271\322\217\305q\223\272) \337\201}\\\276;\355\\:R\014\004b\355\230\333\274\026f;\231\024\362JZq\214-\251\326\301\276\265\356\225\215\273u\322\230k]{$\301\260\271\271\214{&\270\364\235[ \272aB\205\034\303KQ3^\372\022\033\202\224\350\271\277\251\242\342\3071~,VJ\376d\317<A\224k\n\300c\226A\317J\031pGK\002\376\371\004\366\0335\3533\324\334L\253\221\207~\263[\232l\270\272\245\325\226!\241\234\262\214\362!Y\231\037V\201\241$\310\002e\260X\371\345=\201\242}F1O\262\263\256g\205\230\363\230+\3245\367\317\207r(\262bb\272m\2563w\235-\250#\347\347\200\223F\324T\323\346\363/2\356\370\273\307\237\321\217\315?\027/\261\236\211*\302\344\242\333]h\261\020\244\356a\352\277\307Y\322|\370\360\346\304[\021\261\033\003\3416\355\3121\227!\303m\357\227Q\222=\303/zae-\027\0227K=FW\363\226u\332h\301\317\271\306\372\271;N]~N\261i\262{\367\006\3352G\2440\325\225\024g\250\365\200\321\257%\252\3606.\020~\307a\303\202\347\366p\236}\006D\372\305\312\0041ai\222\003R\356v\255\002\330\277~\0340\\\211\317\356\256f\334\366B\000\006K\315\367\312\340\315\220P\232\200\347@N\271\016\317\351-\371\341r%t^\013rxs\230\342\2160\363\270\371\2616v\031\326\032Q\234\030\213\003\3037]\302\231f6Q\322\3627\204\214\262\323\231\254>\272k$\216\247i\024\232\032l\316\310ix\232M.\321\245V|p{\363\236G\330\274U\221\371\r.\213\026\361\010\371\364\222@K&\t\211\271\226\037{\240\316P\326\242=\360\0133\314\030H\021\230q\264(\226\326\215}\335\226\006-\356\307\274\035\32584\221\0076V\362\245\345\370:QX3=\214\327j>\021\005\010y\262*{z\tN\372\236\376<\345\335\025\307\313\314\211<u\361\250\2666\320\3307\320:""\254\327e\237L\264>9\356\233\235v\277\265\\\214\031\231\231\264s\032\001\331\352\206\301\200\325\337N@\343\225\270>\006\215\330\\\214uf\222X\0250J\036\003\327\304y`z\037\027\035zi\307O&G\262bc\274\047\326u8U\tk3Z\224\022\354\221.\270\231\010\321\222\334\234\2628m\350\244`\253z\346\300\233\310C\007\031Q\014\300\0210\251\"\375\335$\2223\231\r\007\305\242\372\366\346\227\321~\2634\324\275Ri\311\2203\032O\267\3409\225U\r\204\r\240\215\020\221\231\2424S\001\323a\372\004\256E\262\013\\,82\327\334\300\243\002\304IJ%\331\047\333~LI\027\345\272Vg3\326\351:K\022q\200v:\2242\346\216\004V\246~$\261\347]\270#\322%\251e2\320\347\337rA\315\022X\025-YRgQ\222\240\261\220b\210\0035\021\345T\2672\266\376Z4\0318\2034j\334#\026K0\362\255u\215\026\256\221\315NE\306\371\220\215Ee\n\002\264\337\324\325\233\340`\220z0BXZ\225\237sO\"\033k\023\206y\266@\371\317\002\001A\272\322\006F`\314\010\360\006!\326d\033r\205d\214bn-v\306Rs\200mD\304\326\013Y\202\341\253\021\026\305\245\333f\nD\344\344\314\276\006r\300\300T\031SF\2136\302\316\374\367Uf\027\023\250\242\246\206\330\r\r\024?\036X\240|\351T\265\256\350\366\3659\335Kq\311\241\231p{+l8ig{S{)\325&\025\307*\213\027G\025^\314vU\023\272\030\033\364\036\373\022\311\227)\221jPpu(h\265/\241{r\\P\270n\247\225\315\375kq\345_<\346\204\340\327:i\230\302\024\032lm\261\030\213\213p\252\307;8\000\330S\212A\2030v$\031\230\356\235\337\034 P\300\214\310\037!\243&\246\363\306\313h*\036\340\375\225\205>\237}\241\240b\223\006\335\275\376+x\303\311\277\047\013 \355[\343+\314\213H\311OXkQ\301\244Co\020\007\241V\006o\024\236\254iK\262\310\026\327\317\021\223C\033\277\236p\345\332\322\355\216\306\002\212Oe\247\343\201\203\245\0063\216$\222\220h#1\237\336\346\317\213\024\361\356\336m\246\3102i\203\304\326\247\"\334[hMc\367\257Q\216`\322\255\315\244\335\227\325\272\311\246\376ST\013C\237O&m\005\306\342\006\320y\036\276\235\270\020\026Q\352&\250(*;\373\274:\206\032\217g\203\211\363\204]\022\374|`N\333\344\335\222\214\324\254(\374[\205\271\211\215\227\010\245\221 \266""\214\303\047p\020\014\027^\276\027\210\270\n\240\264\234d\026\302]J]\221\022\202 \240\302\205\333\232<J\375J\032\217%\013\024B\305\245\306\005nH\254\324f\017\304H\300\326\261\"\353;\254\267\254\371\002\335Dp\027\276%\320\227\302\227\251\037\"\252\255k\353\234\376)\305*\356\231i\322\221:\020\305\331\2022C\312ppA8$PX`M;\333\265H:cd\234,\033\361F\267\201\234w\"E\352SCv\032\\$\205\335\232\240s} R\356\216k\252yi\315*\317\307\214\314\217\010\216i\023k\201\r\266\330\224\047\021\317>\271\013P\372\210w\014\030\347\274\210\232b\353\345\026\372\241m\024\272<\370\352u\262DN\217\033\235}\3773\177e\226\205\366\351[\335\001\332-\224J\354K\275\257\024\242L\274\007\027H\313`\"\207#`\330A\017D$I\352\261y\217\311%s5\242\347\027\232<6\250b\376\360\032\013\206emZ\n\264\023\001\227\347*U4\332)\273U\300\024\033}gQ\324\036\347_\177\262\331\r+f93\363JC\372\277K]m\005dH\254\374[\000\036>$<\031j\331\325\"5\230\331\251\260\32769\014\354\376\207\031\246\364y\215n\006q\305\022\264\010\233%\246\373g\261U_\004\362\344\243\302\235p\"\307\305\25082\006X\340.\255Sz\205\017z\007\233\201\234\303\333\2126\200&\363^\240\263\361 \252\230n-H\344\030\315V\252jL\0340\201w\215\244|[0,\3720\333\\\354\272\333u\007\023\324g\205\233Q{\271`\276\200\336\231K\245\2432\271\334-pC\320\240y\335\355H\026\230kU\261e\023\300\003C4D\030H\212\226A\246{\351|\332qi>SP\242\272{\256$:{\242\302/\307DK;\271\324\335q-F\355d\235\247\244\237\267\302\036\020\360\207\204\360\225\327\244\300\310\361\245$A4\334n\200\233\001\326\225\363\351\226\262\356r\327\022\036J\273\3213\212\000\245@1\341\347L\323\3150D\223\250H\304\206Di\210\037OE$\034\225\002\241\327ur\335\237\177\313\337\303\357\206\023Y\024h\325\014\240@\332\274g_XpT| s\t\210\241\222\000\261\256\3074\3210r#)\031Z\305,_\266\353\026C\27311a\372\023\016\001\360K^Tl\370\032\342(N\2321\217\350\271[\240\251o\274m\350-\345s@\276\312\205\017\241\327\327\267\"\357Q\304\036$\221=*;\352\205Y2i,\005\275\310\327\003\266\245\2505\271(8F\271\231\251\316\254\240\t\304&\340\004t(P-\217\010\210""\213Z\224\007\n%\204\032\313\226\253,a\251ma\305\"\221\"\265\302\347yG#%\230Jk\231}\3102\343\247I\027I\021\016\222\035=$:E\233\205\272\220\364R\365\364\306\177\307\231\370e\347k\332\271JTI\224:~^\203\2433\242\241y\3039\331pd\306c\003m@\335@oYHuW\002\036\004\034\242\370F\356S/J\301\256\226\265U\232\007\340|\032fA:?\301\316D\351\232\017=\265]\030\025\215\324!\215\2557\356\r\257\211\3048\234N<\375\362\266#\261]\313\003c,\364\370\222\314\314\006\242!\2300\302\320^j\325.\306\235\255\316Vg\202$\323J]\033\326\361\033\303z\336\037\034\371u\010\326\336\235\235\343E4-\261\321]r/\331\310\374\304C\234M\013\ru\037\271\305h\300a\205\352\340CdQ\375\3512MQ\022\301\221\022`b\254\006+\002D\303VS\265\363\372\251\342$\231\227\220\003luZ+\316\276\000u\327\347\303\035i\336\271\256\205?#\014\222T>kh\357\335\327\265o\340o<\036\276\263\247]\366\017\024\313\323\326i\304\036\276y\346m\254\221i\010V\335G\017?\271\372;\235\361/\003M%\340\022\372\253\3730\321\221\034i\266\001\337h\324\3042\240\333\257\242\322\345\030\203\363{\3177\276\373\256\013\302\007\342}\346(\374\000y\355tZ\214\200\310\320\332DL\010\320\370\242#M3\345t\004v\303\233\246\2250\355\265f|\221sy\337\214=WLR\315\007\326\356\305\346\277J\344\263h\032_\327\322\362=;\n\321\224\377M\250\355\226_\001\332\360\203\303Q\246\276\347}\366\273U\345\271\037-A\215;\327\315\360\366n\324\031\007\210\210&\214Iq\251_\306#&;\"0\345\354\276\360\305\315\352+\201N\277\355\007\203\275j\035\341\032\373\355\330\213L\310\241u\023^\331\037\275\377p\217E#\217o\314\235.\3503h\264zA\361\377aFJ\037w\335\033\314\274^DP\036\2361$\016\250\252-D\301\375o\352\047\314\343\325\237\017}v\030-\344{\334\250\3458\246\345\341\203\275\370\236\017\246\\\313\225\200P\206\267\320C\202\031!\367\3773r\375|\024\372\271i\005\0024\224\260\034STD\343\007loSW`|\314hj Q\221@\006\203d\311F\\\335\016(\233\252y\274\375 \000\302\337\230;<\314\037(\034\306\347\347\001\347\235\343h3H\267\372\013\025\354!DI\227W\316\345sH\346\363\330!\320\347~\227\036\367\215\305\312\307D3t\260*\020\"6\203.""\016\372,\277Gx\017\311\357m6:\204=\341\010vm\350\332\214mA\300\004\203\216\237U\233\253J\005C\272\035\001\321\036^\220[]\276\247\233\255\326\314;\014d\200\345\273\004\004\035a\037w\371a\230\203\007\246<\304u\361\360&\016G\213\224=\376\272\0166\305m\211\216\315\366\230\rD\014\365<\243\256w\273\r\214vv\353\266\007o\"v\3619\333\301\"\236H\336\326\227\204\235C\211\320\206\355\377\037 \340\373\370X\3161i\211\306Ko\261Ltr\362\300NS\200\320\323\000qX;|v\207\241\236\305\027\362|\303\344\230n\207\232`\331f\031\033\226s\212\226\203\355V\245\177\203s\273\334[\230}\316\367\352\376\217\273dQc`\021M\020\275\237+\316\033\332\220\302\316\007\023\271\335;e\200\363>\357{\301\030y\036\313c\246G|\356\366\266\007owwm@\332,7\006\343<U\215\301gs2\372`\3761\313\333\3563x\017u\234\\\241m5\030D2D>O\312\332\226\036s\221\3463\224o\352\312\264\207k\223\207\214\326\214\267\310\214t\326|\234\250\350\202h\324>;\217/\347\255\276\014rZg\020Z\035\265q\3622\003\307\360\345X}h\017\213\357\266\"qYc8\225\310c\221\214+\\\260\034\201\360C5}v\354\332\264\206\232\334\001\r\212\034G\311iEi\224\\\324\340\350\372\201\360\177\047n\310e\323x\026\206\036\201\2664wG\253\204\254\271f\316\374\016\026\243S\355}\376\247$\356\360o\357z\354,\324\201\306p\360\260\201\360\241q\357\215\301\274\233\243\325\345\323j\221\215qh\32517\267\266\367s\317\266G\340\305\3569\3247~\241\353\"\327\361\236~\327^\344}\243R\321\244\326\036\226\257\317X\311[\003k\356\333\331\"cv\331\370\354\r\221\343\330\377\023\007\306\304Q\365\240P\344\353\361\353\253\257o\257\310\243\331a\212\373:\272\303WGQ5\230\026\301\260\255u7R\327\304\365\264\365\0478\317N\262\324\327S]\317\307c_\307\251\322~\234.\226\021/^\373KCM(\365\305\3211\317\347\321\364/\234\332\346\236\215\214\337\006x\376\215~cF\036\374\201c\333\235c=;\335]\247\237\340>e\330\355q\266\0330\373\3034e\237o\2279\236\242\310\315\356\236q\\[\243\313k(\362M\314N\216\024\353\235\3000\261\267\362?\3148\203\017{\250\342}\270V\2610\330+\246\047\252\317\227\003\024\353\364\340\373pH\246\227\223\243""\021_\204\337\241\345\357mJ\3151\203\202\253\377\375\351\327\022\210\317\325}\347\302P3\312\277\361y\317Hv0_\013\303\365\326\3754<\221;uT\230\031W\232u\223\262\336U\250\336\336\303\215\372&\215m\257mM\245\047\007m\377\266e\367D\031>s\003\302\2325U[#U\317\t\272\030\352\2365\334\270\362\324mqa\203\215\337/\200\203\344W^kv\237\375k\2764L\314\214\354\304\3460\014\312p\251G\365\345\272C4<\250x\304\371\t\035\025\365\365n\375\230\027\243\236\244Aqq\243R\005\315\252q\246d^\210EE\374\352\360x\375\220\006\255jR;\323\255{\3473\214\357\000#\322x\005DT\003<\306\"C\206\255D\003\264\2721\312Ob\220\005\272\307\243\007p \036\277I\266 \017\253\047$s\373D>\253\261\314aD\234\302\270\221\340\312\315\233~~4z\361a\300\274\225\300Z\033N\365\213!\226%\"\367r\326\376\335\361\035\347f\256\2465i\\^\204\326\370Y\324m\306\274\204a\341N\264AK[b\252d\255\031\354CYSa\331\313<F|2$\257\375\222\375-.\247I\313\206FT\362\030Cj\224B3H\314\033\227p\214\273K\352\014\307B\244\326\004\021V\224\234\254\032\266d]\263,k*M\210\177\251\245\324 \205\251?7V3\322\272n\201\337=\306X\035\364j\357\272zi(0\256*\342\026\225\234=\0224\007&\2420^T\010\231B\263\020D[\353^,1\330i} 8g\311u\300;\032\n\275cON\372\333&5T\005tD\214\230\241:<\3103%R\271\010\\&\246esI\351\004C\335\253\001\301\211\243\210\304|UM\007\006\224\362ns\"i\376]\242\321*Z\214\3144\347\363\247\227\014\314\256x|\r\035\227\tN\261\037\020\030\246,5P\371\035\020W\341\261\260\310\346\324\007q\211\245\252uM\337\374]\311\024\341BA\315PQ\260";
+    PyObject *data = __Pyx_DecompressString(cstring, 7479, 2);
     #define __Pyx_DecompressString_LZSS_UNUSED
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) == 1 /* compression: zlib (7611 bytes) */
-static const char cstring[] = "x\332\235YKC\023\331\266n\216\264\215\210-QT|v\241\242\240\222\030\004Tl\273O\204\360\2207\t\250Mc\335\"UI\312<*TU\200\364\351\323\267\207\031fX\303\032\3260\303\0143\314\260\206\031\362\023\356O\270\337\332\273*\t\212}\373\\\205\252\275w\355\347z|\353[\233\336^\374\333I\224\244\374n\357\272\224Q\314i\241w\313P\364\274\224SP\334))\331\254v\270\273\363hWx\247\351\031E\027d5\255\344M5#\345\203;!\357s\357\236f\026tCK\250RV\370I\240\177o\025Y\022rR\306Ps\305\234 +\030!\354\370\315j\376D\353\210\260h\230\252.\245%S\230z\312\233\203\301\240\260\242\344KJJ\322\261\226`(\206Jm;\202\2240U-\377Z\330S\2624\207\272W\224LlEVs\273\250e\225C\311T\205\221tq\257\230O\321H\345HI\024ME4%##\2465-3\032\304lY\305\220\320\355\361}\341\340\376\360\302\364\360\312\364pl\370\303\330pnlX\026\374\206\007f\251\240\274\216\214d4C\313\247FG{G{g\225\0035\241\010\213\263\323\302\211\212/\251\321\340\223\047\302X0\330\2738+l*\373E\305\200H\203\023\311 D$\312\222)\205B\354\311\036\t-\0274\025=W<\n\311yc\014\275\365\322\317$\372\327\241\264\"e\315tHW\014-{\240x\215P\014-h\204L]J&\325DH\323eEoWu\245\240\351f\253jB\241O\237\206\247\336?\035\227\303\341 \373?\376\354\2510+\225\214\tT\236>g\305\351i\341\347\237M\345\310|\375\317\310\372\242\020\325uM\027\026\342\361u\201\252q-\243\344\205\365\315`lmf1\262|JSK\023\206b\006\205\267RV\312\223\334\013\212\256\346M)-<\324\225\254\226z\030\214dL\365@2T!$,k)5\017E\347S\350\270\214#\345\rEXRJ\275o\224,}\367$\207O\006>\251BF\021\"2\314F\030y\007#1\"\205\302(u\305\252\022\354\211IAX\314\033\246\224\322\245\234\000\221\032\212\254J\314\202`\005\251\2420\376\324\200\365\274io\364\215\242g\245LQXP\361]\232\321\362&\254zl\031;2\323~-\016\355\317\300`T\245}X\324\263\262v\230\027&\306_\316F\267\307f\245\244)\351\336\026\270\235t,\033\236\244e[f\322a/\263j\302\3341L\375\211\020\311\227v\333\265=\314\277\033\315\030J\246\210s\217\375$\254\261\231\3571\255L\013s\232\236\223\314N\221\t0\244\242\320\232Y0UY\312\010\007RV\225\203\363R\n\016\031\302b\334-x\335\263)av56\246\035(""\372\030\351:&\024\363f1#\314\027%]\236\346\352_\220\262\032\227\373\023\301\220J\222\000YA\007\222\257\307\254\247\235\305|\222\266\205R$S\314\013\017|\265\2655\342C\ns\377\021\346\340\243\254\214\003\372\3578\333x\004\025v\344%\350\n\202\225%]\025\n\272F\323,i\371d\026\210\301V\031\231x\372r\324o!t\3009ar0(S\225h\223\350S4\245\034\326c\207\241\356\301\016\271u\212PVM\r\326\020\364\315-zT@\321\3349\251\244]\326\006\233\346\005\264\357\256\300\\\t\265\322h\320\364R\020v\216\035\223e\357\025S\242\232\242\206\025%\267\007\203T\323\344\024\330PA\315R\001n\257\346\245,\276b\327{\222^T;\334-$|nw\235\375\212\2364\333\335Z\222F\267b\026\300v\350\2015\3670\310\317T\000\305\002\tgL\225\263\n\254\362\263\256\232\251\301\262T\203\324h\026S\222\3219i\236m\233\341\260)\231E\203\211\227\214\002\276\360\204\235\330\263\205\025Z\320,\352\002\241-\263\224\2440\222\324\010\032CP\224B\220\227\203o\215\302J>A\361\324?-\0250cBJ\244\025\201\307\020QJ$4\330\243\250\312-WR\0160\214\266\255\375\246f\263Rh2\370T\030YV\363\305\243W\320\216\254k\252,\204\237\275\022b+c\221\311\211\251\350\250\000\224\310*\357\224\275%\325\014M>{\036|6%\214,-\304W\226\237\010\264\025a^Id\264Qa&\255k9%\024\036\237\n>\245\377\302\212\266\007\177\021bR\022\266\347\215\\\325\362\312*\204(\230\244\356\231\222\231\326\362\202j@\300Y\025\332\225L%[\202lt\030\014d\211N\300\307\350\372\330\304\213\t\310\\\206\313}R\022\246!\030\305\275DV2`\256\202\226\024\366\212j\326\204CQ\2241\202\302bR(iE!\257(\262`jB\001\375:\007\230\210\2730t\223\n\302C)\237\327\240\nDB\021\303\341\230\017a\305:\026Q\341\331\030=\047e\r%\270\2669\033\335\024\027\326\326\226\004U~\275V\240\376R\366s\273n\265\223I{x\303_>\332r\024h#\276\307\005f\226\027\031i\360\035~])\222H\204u\251\230\315nF7\3066!\030|\314\251&\374u\374\345(\253gY\275=\031$\226\220\n\024\215\271\243\242_pS1\nZ\036\347G\304#\201\266A\315\353\265\251\036\002\221L!\006\317\337,\000h\203O\237\302 \302\223K\243\250\216{\325qTcd\244B\204\233b\024D\203\220\312k]W\3622d\027\203\373*\271V""\264Y\207B\211;\2301\316h\"\334\032\t]g\310Jc@|\223 +\222\203\245p\270j\265\315(\031l\212\305\351\030)\310 \216\303\345\025\047\237`\033\211+\344K\321<\031\013\307\335\014P\002\307\243H\007\377(\302\320\343\314\tc\234\251l\3453y\212:\n\205\001B\323\261H\n\376\360nms\t\n\216nn\256m\n;;\241=\004\047\201\2619A\370]\020\026\347\333\304\344\304\307\221\235\020+\354\204R\272\242\264\337lT\034D\254\200\2019\211\226\220\360\261]\322\025y\267E\373Xo`%\372\372\323t~\331\304\311T\242\221\376\327\247\273\302N\030\277\343\370\235\032\177\361\276\365ow\247\2757V\334]\221\214b&s\222\034\010#\353\233\2611\352\017~\025\034\305\274\354H\237\217h\241cF\312\025?\353\264\256\002\257\231\200a*\241\361\320\323\321S;\024\230QS\217\216\357lw\247\321\237\021P_I\304\226\236\234\320(\017\271l\002~0>A\013\034QKy\021UV?\371\254i\244\024\312\217N\237\030\3629\306\013#Z\301`\016\373w\026\374<\220\374g\243\375\300\335^\375\263\016\224\031 \222\300I\325$\222\202\016V@,L\315\025p&\330\364\034\260iO2(\356\370\303\211\260\373\226\261\266\264+\264\350!\3604\215wvH\360IZ\232\2214\241\263\367\314\351\341\2425\230\362\024\212+\301\226\211w\014^\202\031\323\036\341\333m\271\310\252\037`O\035\263\356E6\234\247\255\211\277?\206\251\034\314\223I\244\335\231\374\211Ch\047o\363\374\214}\364Y4\377.#pAuP\002\3531\264+\374\025!\307r\177A\310ICYe\017\366.K\351b\266\330\271,\315\314\331b\216\"4K\246T\037\215=\rwl\302G\316\216C\370_\0316A\344\010\240\304@R4\251\377m>2\037Y\336\025\360\177\032D^\026\021\322\024\tQ[M\260\310\306\222\242O\240\324\235mTo\241\005+0Q\262\022&e\357\303\264j*\254\304\361\250#=\ru\224\203\205\322Q\002\014\022<\215f\355$m2\343\3230\250\240yd\302R\331jP\237\264\227U\260\253`J\323RY,K\365T\242\203\376\245M\263`L\207BRA\r\026\364\240\267(j\241\203\260\377\255c\013cY\216o\301C5\237W\364\002\002h\220\0232#\210=\204\022\272\202\220\351\245C\377\217\361\314/}\256\353\217?\224\202 <\2442v\034\177\n\222\201\316W2\374\000\254\350Z\020\017\254\224\327\014aL\340\331\352\230VP\362cE=\353U\017a\301cY-\221""\351\254\027\363\324R4\223c/\376\365\373\217Y)\267\047K?EfW\026W\305w\021quk\345Mt3\262\276.\256FV\242\364\336\216n\306\026\327V#[\361\205\265M\336\232H(\005\323\213\2763\214\352\047L\226\010E\362\306\241\202g\351M$\026\025g\0277\337\254\305E\1772Vf\263\274\321\33005\325*\004\375\215\314\254\255\254DVgc3k\253s\213\363\342\334\342r\024=\362\n\273\\@\t)\2222\033\211Gh\362\331\350\233\255yqym~6:\027\331Z\216\213\2406[\321X\\\334\332\\\366\233\260\373\305\271\017\274e{q&*.\316\262IQ[\335Z^&\3065\013 0\324\271\305\315(\333u\307$\255\266\366,s\252\222\225\347\243q\226\217-,\306\342k\233\037h\013D~\332\033e\231[GUB\376\263\240\031\346\"(\376\333\t\212\204,r\363\\jI1\031\261\221\362K\232\254,\261\\u\031[]\305\302\264U\277\274\036\231Y\212\314Gc\313\022\350\250\351\331\316LV\305D\047*AQ\304E\216)\212\237\265\026\260\001\361P5\323\242\254\245\305\244\224\315\356I\211\314\311N\334\256E\2266\213\236\321\235\354\341[.\265\037(+\n\270uf\025\251\223JT\334g\254\353k\261\370\372ftn\361=\250\001\303>X\301\242H\262D\003\363\020N\275\370\244\247\265\265Nq\372GD\231D\006;\344\336pj\237\224b\362\203\030\377\307g\030\237\226\000/\377\tmy\345\250\240\177\265\277\177\321sj\007~5t\352\047~\001\304\227;\265\003]\t\371\233\225\362Jv]\302L^\\XG\036T0A\250\211\036l\256m\255\316Fg\211\2603\376\316\334\316\303\241\350\021\371%:\305\026W\326\227\243\374).D#\333\037\274\3211\226%\306\243\233+[\357}\307\216\023\330\304}R\020\307}\323V,\272\271\335\"\016\333\364\t\233\225g\260\215,\331*\3379\315et\024\te;\253:\247\231\342\354\332\202\270\270.\316Df\026\242\320f\351\010\277\344v\342*\226\332T\222\242\350\345L\212(\266\312\330\253AU\272\216c\211\226\230$\307\343mZ\202^\n\221$V8\"3\021\305d1\317>p\263\021\305\234\244\346\331[\361\347\240\212&\027\263l\245\234\256\321\034\272\252\260\017\304\246\350]\200\256$\235\025\367\213\200W\257\331\204|i{\005 \254,\342\250\237Y\240\230\310*\222.\032\t\nz\230\327(b\016\332\275\210\364OT\r1\241\351\360Z5\257P\205\3431\326\244\264\220\317d\024s~=E\330\202{\321\224\337""\300}ND.\246#\026\037\212\310\007\2717Sh\020\017T\211y\364\351\376-\002Zd-\047\026%\321\273`b\237\325\302\301\204H\361@\244h \361\313[\211\245\251\"\257\030^m\217xJB!\036\220\320\300_\362T\322\265C\211\047\367\022:\026T\321$\252\003\351\320^\031\215e\202\222\014\031\232\246<9\007#\223\214R>\241j\301\226(\014\351@\002t\340\023qP\021\201k/[\004A\220Kt\335\266\307Q\3100K\370\336\016\255{\332\021%\3502\244k\244\3674\210\352\263\352\027\356\314\2560d\344\262\252\t\006\364\233\222H\246\230\310\271\006\261\225B\321L\244586Sb\202\271$\236\244+\244\361\272\224PH\222\211\254f\240\207\221\310\311\370\341Z\243\202\212k6\377\375\345\332\370\240+j\212\277a7\274\200\373\002*\370/JR\023\000\177\357\026&\341y\232\354\027t\320\241|\202\307\023\334\225\033\350\301\"a\202nD\217P\243\\\302\303\356D+\354x\r\262\222D\336o\212~\347S >\201\377G\211\242\256\047\016e\306\250\340<Gx\250y2\341\226\023\266\n\n\025\025ro\031\027\325\264oY\361\227I\302n@\272p\003#\225ZtMVSX\206\014\217sUC.\346\n\270\355\227\360\2209\337\361X\017\373{\000(\020M\311\236\3101`I\000W\002G\317\261<j\244\344\017T\035a\2070\320`\027Q\344ZG\370I|\361\327\005\240\004\334\203\275\361\035H\047\343\211\354\307\020%3\231\204\031*2\203\230dVCC>\231g\210\300\257\310\222\032\010\260\356i\024q\200BA\353h\3558\322\031!\250Lq^d\201\0365\354\025\317<N\205\027.\376\nx\371\340\301\2302\363\372\264\347\362\310\225\322\270\301\342\247\346O\356\010^\231N\351\211\204\207\235\264r\204\037.f2\0201-\353\364\246C\244\321\t\024\223~\203\334\270\031\343TU\200\030\263\034\024\374\354\\M\3455\335{\212\tx%L\200\376\256\004\333V\363\005\362Z/\307BhR\013*\341rVQ\341\346)\325\204`s\006A\322\247\"nW\222\245LF)\301\273A\365\031c\201\322D\276\274\247>\3461~\231\372\"\211\"\257\243_#\013)@\025\004:D\020Y\021x\001\003\361FP\213\001\207\202~\220/\321\035_!\007G\307X\002~\330\257\310L\220.\025r\210~\320C\216\310J\302\300\326\275O8L.\003|\316\031\251<\035\036\372\205\206HGt\251\003H#>\315t\313\275E\225\375\267\3015\256\031\005\212\326\010\030R\316\240\260""\001\013\304\313P\330C\306\223\352f\232~\241\316\202T\242]\027\370\355\226\217\254\205L\n?\"\031|!\013\333\303\235}A+\020a D/`\313J\201\230\000{\210t\036\214dY\005#\006\374\t\000\326\262\031\365\263Z\320\003\020\200\001\231\234\017\241b\013\261[-\334\020\240`nU(x\320\300\376\370\265_$\007\220\220\232\210\330\236\310/\233)\260`G<\276\320U\253\310n\020\321\216\365t\351\020?\"f\317\320\233\354\025\270#\323\257W\201\022M\221;\255\256$\341\n\210`d\345\004j2\231 \203K]\311u\222\047l\n\322\367\266\346\275\332\r\024A\374L\t\0232\230%\037\323\025$\373\310\241\016\341a\020g\232~\203\036\204\26227P^T\017x\033\323,+\231\004L\274D;W\221L\352\314\336@q<\226c\220iz\246\312\212\236\2212\2135\020*\320EI\0008\263I`\230\314AP\364\035\324\003\r\262\253v\311G\022\203S7\034\005?\036\310\032ii|r\312H\203\013\370(\000\327\314\032\010nFF-\320\305\013\230\240\350\343\047k\243\305\014\300l\341\213\313\031R\022\375b\005\344\363\246\027\346Y\231\271\242ad\311\351\025\026\246\330\003^(\361\222A\204\203\354AM\300\275\322\232Le\203\033\010\1772\303\006\366Cy\024\001\212\030G\322K2\261\221\024\031\256\341B\035\026J\3075J\364\003(ab\357 \306X\256\023a\t\331I\037&\376NpH\223\321/\246\247\327o\010\n\200#\014\317\032\314\006\231\261\233E\362\005\\\352\363\233\371\242T,P\030+\202\252\350\260\034\374\300G\3713\310\034\030e\376\306\232m0\367\241\262XTe\372\2358\300\305\n\273[\301\243\250\260\207\301)\233G\3340\317\241\304\236\312\336\036v\213\tp\025\222H\263\373\220CU6\323\374n\000.S\020\271&\016u\372D\017\346.%~aRR\214?\273\232\335\347\313/+o*)k\303R\355CG\372\363\373\262\324\354\356\257\\\2606\232\335\201\312m\013\265\313\225\237\354\200\375\304A\261\267\374\270\262q\334}\245\262Q\311\330\201c\336\321\372\344\364U#\315\356\357\3139+l\275\265\245\343\356o\233=\347\232}\227*\017\255kv\227;4Q\235\253\335\255\315\325\207\232\3757\254\241f\337\205\343\236\363\345\211\262QA\231\346R\254p\363B\240r\271\022i\366\rT\"\225-+\350t\265Z\250\207t\342\373F\347\267\257\364\273\\\t\343\345\327nc\233\031\047\320\252_h""\227\216\321u\312\n\2707^\326\002\265\241?/\226\217\334k\017\355\375f\367w\177\232\345i\314\217\243t\367\272\275\202\335\347D\250\365\240\274\315\346\246#^\255\310\326\020N=g?tnT\247k\357\352o\033\237\334\367\037\335\217b\363b\377\237\221\346\235\t\210\206\235\366\337\326\214\265OB\t\332]v\340d\233{\351\201-a\315\223\035\237X\222\373\303\323jWu\240*\326#\365x\343Jc\317]\337\260\316\3317\234\251\352`\355j\355_\215!g\310\t;\021\367\233@\345\016FA\237S\225\000\344\332\335S\356\251tUnX/\354p\263\347b\371\260\222\260\356\330&\372.U\261\316\367\345Te\033\373\216\332\003\366N\365\333\352F\365S\375l}\257q\266!\361M\230\225I\353;\332\306\305\362\037\220]\332f\222\035\200j\036\330]\235\255\335}\345y.\277\361\352P\365\231;5WO6\"\035\315\317\252\341\352\214\373|\276~\320\330 \361\025\313\013$\274\363\356\371\233\330\300\214e\330C\330\342)\037~w\2369\222\2033],\357W\272ZGs\277\271D\347;_~Q\231\250\350\326u\032Nm\020+u=\254$\255\210{;R\277Zg:dB\375\331\032\201\202\002\016\306](\277\253\314YC\356\315_\335_\367\334\275D\253\317k\253\353\224\245\334K\217\335\307s\365t\203\2354\212\326\007\356\340Du\266v\2466]\337u7c\315\356s\345\233\260\311\017V\322\216\370\225_\254\003{\203*\203\0300\n\353\366\213\356\315\047N\304\257\215\221\302x1d\337r\342\325@5T\017xM\356\245\373\366\214\275\017\327\232\255u\325\356\324\367[\355\243\316\017\2653\356\253\270\033\337j\265=\260\265j\314}\261J\333\364\232F\2343\316kl3\334j\031sb\356\323\231\372\263\272\337\t2\353\266\243N\300}\364\336}\277\343\356\374\332\352z\327\276kG\354\230s\261\272\317\247hI\004~E\306\365]\371\010\302\377\301\271H\232\365\014\367\250\262O\3769k\365B\047/\235\205\352RM\257_\252\207\233\334\303\254ak\237\257\347<\254^\256.\303\340R\215]\367\227\035\317\003\255\207\200\031\266\002\360\006jq\277\273eE\276T\211\367\271e_\3605\331\225\025_\217\356\371!\372\37455\273\347\357\020\246}1\251{\371\211\373\344\347\232\347\366\317\200\202p\232\003\206(=\347\216\273/\270\027\206hw\264\356R\205\351b\240\274AX\t\300,\357\023\342\301=H\217\001{""\330\376\243\372\336}\275\356\256\307\334\030\244\232rSiB\234\376+0\022\251\331?P\231\207}\257\301\025\243\325;\265\375\343\376@s\340\007\030\314nu\25090lo\330{N\2673\343\024\2533\325?\352\333\215g\215\204\273\261\331\034\000B4\007\2577\007o\301i\003\315A\362\221Y \311-\047V\355\242\326\210\025\307\342\2170r\277]\035s\214\352\335j\344\177\316~se\260b\302\020\007o[\037h\242\333\354\363\020\365\234\267\303\366\032\2344\312\254\014\rs\314#\007\257\037\017\334\245\022\014\341cu\242Z\254E\232\003\327\311\337\232\003\203\204\r\366Eg\037\320\361\261\036>\036\270mm\333\257\230\267\016\\\363\327i-\320\236\317/\343\274E{\326\351\002\"c\350\026\332&q\346\210\363\013V\231\201Hh\035\367\356s\030_\327)\213\335\260\236\020Z\"D\014\\w\257?\"\004\344S\2178\3038\357=wr\256\236h\334r\267`\325\037\370\236\037a\362\215/\246\242\206\263\226d\361\005O=\3305({\360\216\225\203\266\336VS\265\r:\330G\207\316\347\336\016W\003\3769G\235\260\373$R\017\324\0374\272\216\321\266\203\315\265?9\221\343\376k\356\265Q:.v\314\337|\301\353\326\000\200t\217\205\204\257n\257I\243C$\334\353\326M;\362\037\017\256\374\233\017\362\306\016\260h\317\344\367\003\206\234w~\256\r\325\302\177!\235\317M\266y\276\257\345\036\307=\200\343\n\020\030\201\231\234\347\367\312s\204\370\036\346&V\257{\227\342__\240r\315\352\262n\333\252\303\"\n\200\002`Kv\177\303\272\013\037\207\224\177c\216Stf\311\230\261\253\346\265AN#\274\211\341\270\267\020\023t\373\272s\317\035\213\326c\215\1774F\334\315mw\373\235\373Nr\245=\367\033\342\002\335\336.\314\362\253J\332bN\\\"\\\377\226B\236\\y\200]\334\264\337\302PK\260,\366\361\014\2135:\342`\314\371\026\276t\266\232\250]\256\275\251%\352\327\033C\336A1\005M\377\221\342\024[\340b\371_\010\373\023\204\362v\022\246\265]}^\273_S\353\373\3567W+\232\375\036\266\306\021\341JE\252\024\255E\373W\230J\337\005F\034fp\370\036\373,\234\360|\237\373\r\331W\367\331?S\000\223\214u\311\232\262/\323\366\274v\3570\177T\336\203\216\365P\204\377\r\3409Z}Q\233\2523\006\301\2405|\014PB\340\354\257|\207Ax\365""\340\304x}K\334\005}\312\263\274\245\267<R\271\217\375\034A\272\255\n\344\016p\370\266\347\317\337@\207f\241oD1\233q\036\314<m\355\"d\366\007*7\241\244~\246$B\261\215f\377 &\274@\241\000\332\334\247\266w\000\234\rP\036\232\354|\371^y\213\214\202\004\245\363p2dO\020\247\"X\236g\022?\204\013\227\252\275\036/\354\246\315\03715\220D\33782\310\304\024\010\331\335\332l\275\213b9\364\215n\227*\217\031\223\273^e\024\000f\007\317xDq\235\311\252\277r\236\301\"\244k\0378\357\020:\317\325\003\3567\360\271qw|\321]\374\340~\370\2056\261M{\353-\217U\030\025\222\312\305\312[K!\242\304+\013\004S\047\276\320\261\3166{<\342K\037\257Bx\2065f\033X\274\007\254\326\232\264{\340Q^\261\353\030\323\017\201[\3173\222E@lV\237\201d]h\200?\177_V`\010\263\260\275\227\366\274\303\242\353+\246\213\253\366\276_)\341\020\252sT\335\347T\047\354\016\004\235\004\030\302p\365\277)~{m\303\260\332.\347\212\033\374\251\366E\243\323n!.@\276\033\370jKe\325\276o+\204b\277\270\277\354\272\273\037\375\3665\373\031\204\371;\002\300~\355\373\272\304\317\365\034\314\236\307\363s\316U74S\177\r^J\332\271O\\\336\212\022\345\217\272/W\210\361}.\207\003w2\3521\047\246@\312\010`\300s0\230\027\260\377\353\016\302\361M\367\346d\365=\320\266\273\317\355c\001\233hw\034\356\304\350vgl&\242\374\200\001\327\267\366\206\373`\252*\221M\032\314\270a\231\227\271@\266(H4\373o1+\355\047\347\362Y\3774\260\357YM\256\017\325_5\030^\200\376\023G\363\277\203\335\000\322\t@\310\360=\267\352\353\257\234\263\002\315\000%\031KX\372{\270l\010\360\337\014\020e\tx\213\022\014\004\004\320\322\300\000UQ\271N\203\260\242Wb#X\t\321\374\270\217x-f>Cn\205\326\343\366)\t?\317R60S\237j\004({z^\271G\373\270\010\003e\371\320\000\341\nO\271\256Z\373\256\260\345n\201z@\221\t7!S?\023\263\366\007\030\017\271\n\212LA\037L\214\216\371\302\275\211$\203\244r`m\270w~\254E x@\376\034\023u\177\340\370\024ynt\310\022\243\232\003\263HPb\215\356F\244\361\021<\362\270=\274-k+\004\360\272\307h\356\343\032\223\341Y6\247\277\367\201J\024\235\036\270B\030\tO\014\370\334""\307\200\307zooCw^\345\027\370\365\206_\371@\340\313\047J\271\267\307\000\303a\302\"\240%`\214\310so\365\036R\033\311\337\300\320q\337\265\312!A\234;\274\300r\035J\275\356\302\362)\371\362\205\304N\304\211Z[\004\255q+\215m7\206\260\303\240\0049\3476\223^\365\006\214H\252\225\032]L\302\323,\240\366\337\341\361\327\223\024Tj\335\343y(\304\260\001\367\274\363\303q\337\025\367\3120\031.\211}\033\332\275\332\330\047_\352\240\314g\354\237\335q\246x67\301r\014<z\316y\200u\021C\357X2\313\201\356?\257\226\300\251\245c\264(D\333\232\227\007|j\r\237bd\232\"\343\217<\002\020p\223Y\323\251\251\313\023\373\023\346\273^\363\203\336>\rYu\037\315\325\225\306K7N1\226\276\260\237c\206\241S<\371\"\224?@\312c\330C\234Q_\005\003|n?pz\252g\252\257\353]~\243A\216N~\314\334\250\033\327\016\310\324\216\273\317\271\347\0103\247y\324\244\r2\034N\273W\221\205\273#\300\220\006P\207\362\013r\206\264\225B\204`\014\376\300\275\362\320\326\235\001\340\374\002\270)\217\361\t70B0|\271\362\254\222\305\356\246\335\261\32706v\312\347\314\002\037\3412b\244\316(\n\31379S\241\210\374\251z\326\235Zj\204\251\355\255\037(y\361\017\212\211\254\310/\007\374\362\250s\031\341?\306\024q\262\353\022\3438l\335\037i\236\313\310V\213\326\033\266}\3259\204Q\366\260\313\003\352\013\354\243\236\377\206\206H\366\347\310\027`z\010\247\307D\200@5\311AY\322r\336\275\371\230\001\367@u\303\235z\333\030jL\272\353\224\n\272[\333\036\240\336\341\2276/\231\217G\250\370\312\027\032Iq\337\355\007&\201g\340\322@\000h~p\2625\246\230\022C\036\276\017k\343\330S4\201\3229\340\327\003\026R\267)(\273\323\224g\236\273\306D\341\234u\222\220\350\220\373j\255\261O\321\341\236{\341>-\333S\376\036\n^&e021Q9t\357\004A\275\376\250m\325G\032\243,7\372\225\274\027\354\004\367D<\334\375V\277\321\010\363\356\277\303\264\372xH\031\267\336\201\226|pRU\0377\270\267\276\260\236\221\243R\3121\305\3022c\252\023\226\211\223\203F\021\2614\254\373\360\302#\304\351\273 \227gX\034c\334<\306\205\000\263#\330\030\244\304+\013V\301\310\347\305~r5.\316!\0043w\202""\222\\\\\210\261p9\211\213\225\201J\014\3670\2670\226YxO\371<B\3012\016\221\047a\370\r\253\360\202.\377.\346\272\325\272\226\031\004\346\377\335\326\216\3425\353+\223\035\363L\266\331s\001\316E\261\303zL\230\362OP\047\200\006\330W\263\217|\354Gv\001\264Z;\021f\210\332\364\371y0\245&\270\336\213\323\275\235\335\342\006Q\3532\231\204\333}\315\207\016\203E\353\t\306\307\207(\177 3^\345\031<\212n\037\345>w\034\235\334\202\202\344\212\035p\273\007}\207\240\221\373\366?\210\024\272\017_\325^\324\303\336\030\317Q\047\301\267\273).\"\267@\230\203\233\014\003]\356R\306HG\334fx5\312\371\232\177\217\025\240\241 \233\030\260\335\342\2008\256\333}\313\275\025\256^\2552\247\235\2570\357^\206\277\177\3072 \346\251G\260\217}\016\010\013\360\232q\344\273\3235\034\227<\311\273\r\233\340\321\365\021\203\362\366!\232}D\022)l\300eW\300^\343\024S\301E\217\351@\267\332\275\047\255\1770C\374\235vt\327\275;^\035!\241ar\367\"\261c$\3174n\021\206\276\344\354\037\223\313\334\264^1*\234\244\014\212\244\201\026\254\203\200\001_<\006\035\331\261\273\335\373\0247\342\365\333\r\325}\047\272\342\177\265\234\215\30702doV7\264\t\322\345\306\342\264\352\217\014\215[\013\232\314-\316\327\237\003O\302\034\374\273\357\331S\356\350\333\306\003\212FL\271L\307kV\230#\026$\361U\341\341\262\300\375q\271\021q\273\211y\215\270\343\013\215\226\346\047\351\372\3604\241\321}\347\047D\354\241\257\310\257\213f\373X\r\377\215\211\350b\355\253\223<\200\213FNW!\242+\331\355\000\321\233\037`q\303d@\307\177\245N\344cn\367c\347\047\367\345b\343\272\273yB\003G\270\343\210\340\374\303H6\373\352\213\rF[\006\300Np+@\0060D\030F\367\262<\355\233\301b\223\325\357\252z\355&\270\324\006G\265\237\020\336\220V\201D\201\r\272\027\207X\226\\\252v\343\262f\020\231M\367\230\263\343\276Xh\3640%\005\020d\367\255n$/\344*\377\000\340\315a\021\332\016\273u\047\367\243\263x\344\022\315\375n?\202%\226\370X{Y_\300\255-\005\234\213\345\375\377\0055\017\223\010";
-    PyObject *data = __Pyx_DecompressString(cstring, 7611, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) == 1 /* compression: zlib (7672 bytes) */
+static const char cstring[] = "x\332\235YKc\323\326\266nZ\227\206\020 .\001\302\263\n\020H\nqpH\002\204\322^\2238\017\362\266\235\000\315\t\272\212%\333\302\0179z$qOO/C\017=\324PC\017=\364\320C\0175\3640?\341\376\204\373\255\275%\333@\350=\367\266\261\264\367\326~\256\307\267\276\265\351\353\303\177\273\311\222T\330\353\333\224\262\2129+\364m\033\212^\220\362\n\212\273%%\227\323\216\366v\177\336\023\336hzV\321\005Y\315(\005S\315J\205\320\356\204\367\271o_3\213\272\241%U)\047\374*\320\177\257\025Y\022\362R\326P\363V^\220\025\214\020v\375f\265\360I\353\250\260l\230\252.e$S\230y\314\233C\241\220\260\246\024JJZ\322\261\226`(\206Jm\273\202\2244U\255\360R\330Wr4\207\272oI&\266\"\253\371=\324r\312\221d\252\302h\306\332\267\ni\032\251\034+I\313TDS2\262bF\323\262c!\314\226S\014\t\335\036\336\023\016\357\215,\315\216\254\315\216\304G\336\215\217\344\307Gd\301o\270o\226\212\312\313\310hV3\264Bzl\254o\254o^9T\223\212\260<?+|R\361%5\026z\364H\030\017\205\372\226\347\205\230r`)\006D\032\232J\205 \"Q\226Lib\202=\331#\251\345C\246\242\347\255\343\t\271`\214\243\267^\372\215D\377r\"\243H933\241+\206\226;T\274F(\206\0264&L]J\245\324\344\204\246\313\212\336\251\352JQ\323\315v\325\204B\037?\016\317\274}<)\207\303!\366\377\344\223\307\302\274T2\246Py\374\224\025gg\205\027/\177\373\315T\216\315\227\221\315e!\252\353\232.,%\022\233\002U\023ZV)\010\233\261P|cn9\262zJS[\025\206b\206\204\327RN*\220\340\213\212\256\026L)#<\320\225\234\226~\020\212dM\365P2TaBX\325\322j\001\232.\244\321q\025g*\030\212\260\242\224\372^)9\372\356\211\016\237\014|R\205\254\"Dd\330\2150\372\006VbD\212\3051\352\212U%\030\024\023\203\260\\0L)\255Ky\00125\024Y\225\230\t\301\014\322\2260\371\330\200\371\274\352l\364\225\242\347\244\254%,\251\370.\315i\005\023f=\276\212\035\231\031\277\226\200\372\347`1\252\3229,\3529Y;*\010S\223\317\347\243;\343\363R\312\224to\013\334P\272\226\rO\323\262m;\3512\230y5i\356\032\246\376H\210\024J{\235\332>\346\337\213f\r%k\341\334\343\277\n\033l\346\273L+\263\302\202\246\347%\263[d\002,\311\022\3323\013\246*KY\341P""\312\251rhQJ\303#\047\260\030\367\013^\367\214J\230_\217\217k\207\212>N\272\216\013V\301\264\262\302\242%\351\362,W\377\222\224\323\270\334\037\t\206T\222\004\310\n:\220|=\346<\355\340<\313\205\024\355\014\225H\326*\010\367}\315u\224\342\303\n\203\200Q\346\344c\254\2143\372\357\004\333{\004\025v\352\025\250\013\262\225%]\025\212\272F\323\254h\205T\016\250\301V\031\235z\374|\314o!\204\300Qau\260)S\225h\237\350c\231R\036\353\261\363P\367P\227\350\272\245(\253\246\006\203\010\371\026\027=.\242h\356~\252\247=\326\006\263\346\005\264\357qSf\013\357K\272\245\n\236\305tN>\232\264\262VQH\262\366\261\257\365o[\330\032\\\200\2400\203\0254\275\024\202\357@\004\344-\373VZT\323\324\260\246\344\367a\344j\206\034\r\047,\2529*\000K\324\202\224\303W+\007x;\362 \233\273\031$h*\000d\201\3043\256\3129\005\246\371YW\315\324`^\252A\2124\255\264dt\216\001\233f\353046%\3232\230\200\3112\340\020\217\330\026=\203X\243\005MK\027\010s\231\271\244\204\321\224F\0009\001U)\004|y8\330\030\354\344\003TO\3753R\0213&\245dF\021x$\021\245dR\203Q\212\252\334\366\047\345\020\303h\333\332\037j.\047ML\207\036\013\243\253j\301:~\001\375\310\272\246\312B\370\311\013!\2766\036\231\236\232\211\216\t\200\212\234\362F\331_Q\315\211\351\047OCOf\204\321\225\245\304\332\352#\201\266\",*\311\2546&\314et-\257L\204\047gB\217\351\177aM\333\207\323\010q)\005\353\363F\256k\005e\035B\024L\322\317\\\311\314h\005A5 \340\234\nuH\246\222+A6:L\006\262D\047\200dts|\352\331\024d.\303\357>(I\323\020\014k?\231\223\014\030\254\240\245\204}K\315\231\260\010\2125FHXN\t%\315\022\n\212\"\013\246&\024\321\257{\200\211\350\013S7\251 <\220\n\005\r\252@<\0241\034\336\371\000v\254c\021\025\356\215\321\013R\316PB\033\261\371hL\\\332\330X\021T\371\345F\221\372K\271\317-\273\335NF\355\201\016\177\371\220\313\241\240\003\373\036#\230[]f\324\301w\371M\305\"\221\010\233\222\225\313\305\242[\3431\010\006\037\363\252\t\217\235|>\306\3529V\357L\006\211%\245\"\305d\356\252\350\027\212)FQ+\340\374\210{$\320\016\262y\275b\352\021`\311\024\342\360\375X""\021h\033z\374\030\006\021\236^\031Cu\322\253N\242\032\047#\025\"\334\024\243\240\033\204U^\353\246R\220!\2738\374M\311\267C\316&\024J\014\302\214s^\023\341\326H\020;GV\032\007\354\233\004Z\221<,\205\003V\273mN\311bS,Z\307IA\0061\035.\257\004\371\004\333HB!_\212\026\310X8\370f\341\3268\036\205;\370\207\005CO0\047\214s\276\262]\310\026(\364(\024\013\010O\307#i\370\303\233\215\330\n\024\034\215\3056b\302\356\356\304>\"\224\3008\235 \374)\010\313\213\035z\362\311\307\321\335\tV\330\235H\353\212\322y\263Q\t\320\261\"\006\346%ZB\302\307NIW\344\2756\371c\275\201\226\350\353O\323\375%\206\223\251D&\375\257\217\367\204\3350~\223\370\315L>{\333\376oo\267\2637V\334[\223\014+\233\375\224!\010\243\233\261\3708\365\007\313\n\215a^v\244\317GX^\264\021\262R\336\372\254\323\246\n\200e\002\206\251LLN<\036;\265C\221\0315\365\350\372\316v\027ic\033ji/*\312\352\007\237\371\214\226&\nc\263\276t\3313\241\344\213J\356\213\330@\023\177\265W\3079FY\2147\031\355\002\321\226D\377\350]c\211\243\003\315\341(j\n\364\274+<\023\035R\363El\014v\265\000|\330\227\014\302~\1778Qg_;\033+{\247\261\276\316\034\241\266\265t\217\360\031\001P0\203wnX\360\371U\206\361+\241\273\367\334\351 \337\036L9\006E\203S\227\372\"\272vN7jJ\205\242\324V\375\330\337\215\377wO\266\351\2052\026f\241pp\307\317:\2233p\374\353f^\236\223\260\217>\017\346\337eD\035\300,\264\307z\014\237.o\237Rc\271\277\241\324\264\371\234\262\017c\225\245\214\225\263\272\227\245\2319\337\313Sxe\371\220\352C\251g\032]\233\360a\257\353\020\376W\006,{\002\210\026\243\017i\232\324\377\266\030Y\214\254\356u\360\0053\315\253\3730W\342\t\217\274\331\210\243\253\205\242evR\306=ao\026\355\262\210\000\246H\210\321j\222\3051\226\010}\000\213\356n\243z\033\033X\201\311\236\225\260\013\366>\312\250\246\302J|\205\256\224t\242\253\034*\226\216\223`\214\240Q4k7\247\222\031\205\206!\206\314c\023>\301V\203\276\245\375\234\202]\205\322\232\226F\311\020\311\300\320\355%\324\210O\351d\027Q\313\230f\321\230\235\230\220\212j\250\250\207\274\365Q\2338\014\373\337\272v3""\236\343\300\026:R\013\005E/\"r\2068\0233B\330\316DRW\020+\275d\350\3771\236\201\201Os\375\361GR\010L\207\324\315N\346OA\342\320\371J\206\037y\025]\013\341\201\225\n\232!\214\013<Y\035\327\212Ja\334\322s^\365\010\326?\236\323\222\331\356\272U\240\026\313L\215?\373\347\237\277\344\244\374\276,\375\032\231_[^\027\337D\304\365\355\265W\321XdsS\\\217\254E\351\275\023\215\305\2277\326#\333\211\245\215\030oM&\225\242\351\205\3359\306\362\223&K\203\"\005\343H\301\263\364*\022\217\212\363\313\261W\033\t\321\237\214\225\331,\25746LM\267\013!\177#s\033kk\221\365\371\370\334\306\372\302\362\242\270\260\274\032E\217\202\302\356\026PB\202\244\314G\022\021\232|>\372j{Q\\\335X\234\217.D\266W\023\"8\315v4\236\020\267c\253~\023v\277\274\360\216\267\354,\317E\305\345y6)j\353\333\253\253D\265\346\001\"\206\272\260\034\213\262]wM\322n\353\314\262\240*9y1\232`\331\330\322r<\261\021{G[ \326\323\331(\313\333\272\252\022R\237%\3150\227\301\355_O\221\231\262\220\315\323\250\025\305d\214F*\254h\262\262\3022\325Ulu\035\013\323V\375\362fdn%\262\030\215\257J\340\241\246g;s9\025\023}R\t\211\"\356qLQ\374\254\265\210\r\210G\252\231\021e-#\246\244\\n_Jf?\355\304\355ZdI\263\350\031\335\247=|\313\245\366CeM\001\251\316\256#\311Q\211\203\373Tus#\236\330\214E\027\226\337\202\0230\334\204\025,\213$K40\017\341\234\213OzZ[\373\024\247\177D\240Jf\261C\356\r\247\366I+&?\210\361\277|\206\361iI\020\362_\321VP\216\213\372W\373\373\367<\247v\3407C\247~\342\367?|\271S;\320\215\220\277Y\251\240\3446%\314\344\305\224M$@E\023L\332\200lc\033\333\353\363\321yb\352\214\2703\267\363p(zL~\211N\361\345\265\315\325(\177\212K\321\310\316;ot\234\245\207\211hlm\373\255\357\330\t\002\233\204\037k\023\270l\332\216Gc;m\266\262C\237\260Yy\016\333\310\221\255\362\235\323\\FW\221P\266\273\252s~)\316o,\211\313\233\342\\dn)\nm\226\216\361#\267\023\327\261TLI\211\242\227,)\242\330.c\257\006U\3516\216eXb\212\034\217\267iIz)D\317Y\341\230\314D\024SV\201}\340f#\212yI-\260\267\342\317A\025M\266rl\245\274\256\321\034\272\252\260\017DL""\350]\204\256$\235\025\017,\300\253\327lB\276\264\275\"\020V\026q\324\317,PL\346\024I\027\215$\305?\314kX\230\203v/\"\357\023UCLj:\274V-(T\341x\2145)\037\3443\031V\336\257\247\t[p-\232\366\033\270\317\211H\302t\204\345#\021\211 \367f\n\r\342\241*1\217>\335\277E@\213\254\345EK\022\275\353%\366Y-\036N\211\024\017D\212\006\022\277\273\225X~*\362\212\341\325\366\211\343$\025\242\004I\r\334\247@%];\222xV/\241cQ\025\031\005\206th\257di\\P\222!C\323\224 \347ad\222Q*$U-\324\026\205!\035J\200\016|\"\342+\"p\355\347,p\005\271D\227m\373\034\205\014\263\204\357\235\320\272\257\035Sf.C\272Ff_\203\250>\253~\341\316\354\356BF\022\253\202\375\250\177(\311T\232\211\234k\020[\001\001Jf486Sb\222\271$\236\244+\344\357\272\224TH\222\311\234f\240\207\221\314\313\370\343Z\243\202\212\0336\377\375\345\332\370\240+j\232\277a7\274\200\213\002*\370/\312N\223\000\177\357\372%\351y\232\354\027t0\243B\222\307\023\\\225\033\350\301\"a\222\356C\217M~\201\345aw\262\035v\274\006YI!\3417E\277\363)\020\237\304\377\307IK\327\223G2#Wp\236c<\324\002\231p\333\t\333\005\205\212\n\271\267\214{j\332\267\254\370\313\244`7 ]\270z\221Jm\346&\253i,C\206\307y\256![\371\".\373%<d\316w<\326\303\3769\000\024\210\246dO\244)\260$\200+\201\243\347X\0365R\n\207\252\216\260C\030h\260\033(r\255c\374%\277\370\307\005\240\004\334\203\275\361\035H\047\343\211\224\313\020%3\225\202\031*2\203\230TNCC!U`\210\300\357\306R\032\270\260\356i\024q\200BA\373h\2358\322\035!\250\314\350(\013\364\250a\257x\026p*\274p\343W\304\313\007\017F\232\231\327g<\227G\272\225\301\325\025?5\177rG\360\312tJO$<\354d\224c\374q1\223\201\210\031Y\2477\035\"\203N\240\230\364\013q\343f\214SU\001b\314rP\360s35]\320t\357)&\341\2250\001\372g%\3306K\024T?\275ChR\213*\341rNQ\341\346i\325\204`\363\006A\322\007\013\327*\251R6\253\224\340\335`\375\214\261@i\"_\336S\037\363\030\277L}\221\200\221\327\321\317\310A\nP\005\201\016\021DV\004^\300@\274\021\324b\300\241\240\037\344Zt\271W\314\303\3211\226\200\037\366+2\023\244\333\204<\242\037\364\220\047\262\2224\260u""\357\023\016\223\317\002\237\363F\272@\207\207~\241!\322\021\335\346\000\322\210O3\335roQe\377mp\215kF\221\2425\002\206\2247(l\300\002\3612\024\366\220\3614\351\20763C?\250\264(\225h\347E~\265\345\243k1\233\306\237HF_\314\301\376pe_\324\212D\032\010\325\213\330\266R$6\300\036\"\235\t#Yf\301\310\001\177\002\204\265\\V\375\254\026\362@\004\200@f\307n)|,\025\333\320\335n\341\026\001Ms\363B\301\303\010\366\217`\007\026y\202\204\034E\304\036E~\335L\021\006\333\342\201\206.[Ev\207\210v,\252KG\370\0231{\226\336d\270\000 \231~^\005\3324E\356\275\272\222\202O \224\221\271\023\272\311d\213\0147u%\337\315\242\260)\250\301\333\232\367\3524P(\361S&L\310\360\226\234MWpc\200d\352\010\256\006\231f\350\027\362\260\224\225\271\245\362\242z\310\333\230\212Y\311$\204\342%\332\271\212\254Rg\206\007\256\343\321\035\203l\324\263YV\364\254\225\231\256\201\230\201.J\022\010\232K\001\314d\216\206\242\357\251\036z\220\201uJ>\244\030\234\303\341(\370\363\320\326\310H\223\3233F\006\244\300\207\003\370h\316@\2243\262j\221.q@\tE\037HY\033-f\000o\213_\\\364\220\222\350\207\025\220\343\363\207\027\364Y\2319\246a\344\010\002\024\026\264\330\003>)\361\222A\364\203\214BM\302\3312\232Le\203[\t\1772\023G$\200\006)\036X\030G\"L1\331\221(\031\312\341^\035\266Jg6J\364\007`a\262\357\242\311X\256\033o\t\347I)&\376\271\340\210&\243\037\246\247\327\037\010\021\000\047\014\317\031\314\020M\213\034\002\327\372\374n\336\222,U\266\212\024\322,\320\026\035\306\203?\370*\177\206\2303\243\314\337X\261\003\354>lZ4\003~S\207\270\240aw4xX\n{\030\234\276y$\016\363\034I\354\251\354\357c\257\230\0007$\311\014\273&9Re3\303\357\t\3405E\221+\343H\247O\364`\036S\342\367(%\305\370\330\323\n\234+?\257\274\252\244\355-[u\216\252\322\307\013e\251\025\030\250\234\267\267Z\201`\345\226\215\332\245\312\257N\320yTE\261\257\374\260\262u\022\270\\\331\252d\235\340\t\357h\177\250\366\327\"\255\300\205r\336\016\333\257\035\351$\360}\253\367l\253\377\307\312\003\373\252\323\343\016O\325\026\352w\352\013\215\341\326\300u{\270\325\177\376""\244\367\\y\252lTP\246\271\024;\334:\037\254\\\252DZ\375\203\225He\333\016U{\332-\324C\372\344\373V\367\267\257\364\273T\t\343\345\327na\233\331j\260]?\337)\235\240\353\214\035t\257?\257\007\353\303\037/\226\217\335\253\017\234\203V\340\207\217fy\026\363\343(\201>\267Op\372\253\021j=,\357\260\271\351\210W*\262=\214S/8\017\252\327k\263\3657\215\327\315\017\356\333\367\356{\261uq\340c\244u{\n\242a\247\375\227=g\037\220PBN\217\023\374\264\315\375\361\276#a\315O;>\262%\367\247\307\265\236\332`MlD\032\211\346\345\346\276\273\271e\237u\256WgjC\365+\365\1776\207\253\303\325p5\342~\023\254\334\306(\350s\246\022\204\\\003\275\345\336JO\345\272\375\314\t\267z/\226\217*I\373\266c\242\357J\r\353\\(\247+;\330w\324\031tvk\337\327\266j\037\032g\032\373\3153M\211o\302\254L\333?\3206.\226\377\202\3542\016\223\354 Ts\337\351\351n\r\364\227\027\271\374&k\303\265\047\356\314B#\325\214t5?\251\205ks\356\323\305\306as\213\304g\225\227Hx\347\334s7\260\2019\333p\206\261\305S>\374Y}R\225\2528\323\305\362A\245\247}4\367\233\037\351|\347\312\317*S\025\335\276F\303\251\rbm\005\316\227\337T\026\354a\367\306|c\2419\314u\310\316\177\310\214\203T\371\303\307\177U\"\047L>g*);\002K\307w\2236\313\217\376O\322(\311\377\036\373\274\355\334q\"N\3149\254n\321\271\017Z\003\227*\2779#\316\001L\024v\364\345\356\334\037\037\272\017\027\032\231&\023N\024\255\367\335\241\251\332|\375\273\372lc\317\215\305[\201\263\345\0330\343wv\312\211\370\225\337\355Cg\213*C\0300\206\r\370E\367\306\243j\304\257\215\223\216yq\302\271YM\324\202\265\211F\320kr\177\274\347\314a_\375X\253\247~\273q\320n\037\253\376T\377\316}\221p\023\333\355\266\373\216V\213\273\317\326i\233^\323h\365\273\352Kl3\334n\031\257\306\335\307s\215\047\r\277\023\304\034p\242\325\240\373\363[\367\355\256\273\373\217v\327;LN\361\352\305\332\001\237\242-\021\270\"\331\343\017\345c\350\353\247\352E2\006\317\326\217+\007\344\322\363v\037\324\370\274\272T[\251\353\215\037\033\341\026wJ{\304>\340\353U\037\324.\325Va\243\351\346\236\373\373\256\347\264\366\003 ""\023[\001\020\005\325\272?\334\264#_\252\304\373\334W~P\271R9p\207\336\270o\366\334\275\367_1\017\203@\216j\260\304a\362T\357\363\t5\334\006\"\266\373\363\2050\277{\351\221\373\350\267\272\007\032O\312R\367\234\047\201\363\356\371a\332(\331\303J\205\251e\260\274EH\013\270-\037\020^\302\271H\245A\030\326_\265\267\356\313Mw3\356\306!\340\264\233\316\220\235\r\\\206\275H\255\201\301\312\"\274c\003\216\034\255\335\256\037\234\014\004[\203?\301v\366j\303\255\301\021g\313\331\257\006\252sU\2536W\373\253\261\323|\322L\272[\261\326 \360\2455t\2555t\023.\037l\r\221\207\315\003\207nV\343\265\036j\215\330\t,\3763F\036t\252\343U\243v\247\026\371\3573\337\\\036\252\230\260\311\241[\366;\232\350\026\373<L=\027\235\260\263\001\027\2172\203C\303\002\363\347\241k\047\203w\250\004\233x_\233\252Y\365Hk\360\032ykkp\210\220\305\271X=\000\360\274o\204O\006o\331;\316\013\346\353\203W\375u\332\013t\346\363\3138\257\345\314W{\200\347\030\272\215\266i\2349R\375\035\253\314A$\264\216{\347)\354\260\347\224\305\256\333\217\010k\341\275\203\327\334k?\023~\362\251G\253#8\357]wz\241\221l\336t\267a\340\357\370\236\177\306\344[_LE\rgl\311\346\013\236z\260\253P\366\320m;\017m\275\256\245\353[t\260\367U:\237{+\\\013\372\347\034\253\206\335G\221F\260q\277\331s\202\266]l\256\363\251\0329\031\270\352^\035\243\343b\307\374\315\027\274f\017\002\206\367Y@\371\352\366Z4z\202\204{\315\276\341D\376\317\203+\377\342\203\274\261\203\214+0\371\375\204!\347\252\277\325\207\353\341\277\221\316\347&\333:\327\337\345S\000\363\n\360\033a\235\234\347\317\312S\020\204^\346&v\237{\207\242g\177\260r\325\356\261o9j\225\305#`\206\335\323\"\273\277n\337\201\273C\312\1770\307\261\252\363d\314\330U\353\352\020\047!\336\304p\334\233\210(\272s\255z\327\035\2176\342\315o\233\243nl\307\335\001\024H\256\264\357~CL\"\340\355\302,\277\250d\270\243\227\260\024\315t\241,W\356c\0277\234\3270\324\022,\213}\374\216E*\035Q4^\375\036\276t\246\226\254_\252\277\252\047\033\327\020~\370A1\005M\377\236\242\034[\340\"\0131S\004\370N\n\246\265S{Z""\277WW\033\007\3567W*\232\363\026\266\306\021\341rE\252X\366\262\363\017\230J\377yF;\346p\370^\347\014\234\360\\\277\373\r\331W\340\314\3074\300$k\377h\3178\227h{^\273w\230\277*o)\304\021?\370\0038:V{V\237i\260P\307P6|\002PB\330\035\250\374\200Ax\365\342\304x}O\314\007}\312\363\274\245\257<\212\200(U\216!\335v\005r\0078|\337\373\361\017\220\251y\350\033\001\315a\214\t3\317\332{U0\276`\345\006\2244\300\224D(\266\325\032\030\302\204\347)*\360xz\271\362\206\205\341\213\0034\331\271\362\335\3626\031\005\tJ\347\221e\330\231\"FF\321}\221I\374\010.\\\252\365y\2542@\233?fj \211\276\252\312\240\"3\240sw\352\363\215\236\306\225\306\001\364\215n?V\0362\036x\255\306\010\004\314\016\236\001\004\360d5P9\307`\021\322E\264\177\203(z\266\021t\277\201\317M\272\223\313\356\362;\367\335\357\264\211\035\332[_y\274\302\210\224T\266*\257m\205h\026\257,\021L}\362\205\216u\246\325\353\321f\372x\005\3023\354q\307\300\342\275\340\304\366\264\323\013\217\362\212=\047\230~\030\314|\221Q4\002b\263\366\004\024\355|\023\354\373BY\201!\314\303\366\236;\213U\026h_0]\\q\016\374J\t\207P\253\307\265\003N\224\302\356`\250\232\004Y\030\251\375\027\205r\257m\004V\333S\275\354\206~\255\177\321X\355\264\020- \337\r~\265\245\262\356\334s\024B\261\337\335\337yh\345\355\033\316\023\010\363O\004\200\203\372\205\206\304\317\365\024y\001\017\355g\253W\334\211\271\306K\260Z\322\316=\312\004\354(%\014Q\367\371\032\361\305\317\345p\350NG=\022\305\024H\371\004\014x\001\006\363\014\366\177\255\212p\177\303\2751]{\013\264\r\364\273\375\024\260\031iO\300\235\030Y\377$\336\203\346\335g\300\365\275\263\345\336\237\251Id\223\0063n\306\364\230@\266)H\264\006n2+\035 \347\362s\206Y`\337\223\272\334\030n\274h2\274@\362@t\315\377\016\242\003H\047\000!\303\367\334\252\177\240r\026d3H)\312\n\226\276\000\227\235\000\374\267\202\304^\202\336\242\004\003A\001\24468HUT\256\321 \254\350\225\330\010VB4?\351\047V\214\231\277#\267B\353I\347\224\204\237g(\227\230k\3144\203\224{=\255\334\25506k\361lj\220p\205\047lW\354\003W\330v\267A=\240""\310\244\233\224\251\237\211Y\007\202\214\207\\\001+\246\240\017RF\307|\346\336@\212BR9\264\267\334\333\277\324#\020< \177\201\211z xr\212<\267\272d\211Q\255\301y\2447\361f\240\031i\276\007\245<\351\014\357\310\332\236\000x\335e\214\367a\235\311\360\014\233\323\337\373`%\212N\367]!\214t)\016|\356g\300c\277uv\240;\257\362;g\361\274\362\216\300\227O\224vo\215\003\206\303\204E@K\300\030\361\350\276\332]$F\222\277\201\341\223\376\253\225#\2028wd\211eJ\224\270\335\201\345S\352\346\013\211\235\210\023\265\216\010\332\343\326\232;n\034a\207A\t2\326\035&\275\332u\030\221T/5YF10\313\002\352\300m\036\177=IA\245\366]\236\305B\014[p\317\333?\235\364_v/\217\220\341\222\330w\240\335+\315\003\362\245.\366\374\235\363\233;\311\024\317\346&X\216\203R/T\357c]\304\320\333\266\3142\250{Ok%\320k\351\004-\n\321\266\326\245A\237e\303\247\030\257\246\310\370\013\217\000\004\334d\326^\346\004N\365\001\363]\253\373A\357\200\206\254\273?/4\224\346s7A1\226\276\260\277\023\206\2413<u#\224?D\366c8\303\234\261_\001\003|\352\334\257\366\326\276\253\275l\364\370\215\206=\314\375\230\271Q\000\227\026H\316N\002g\335\263\204\231\263<jz|\376B9\343^A\016\357\216\002C\232@\035J5\310\0312v\032\021\202\021\367C\367\362\003G\257\016\002\347\227\300My\214O\272\301Q\202\341K\225\047\225\034v7\353\216\277\254{\371\341Sf\201?\343*c\264\301(\n\313V9S\241\210\374\241v\306\235Yi\206\251\355\265\037(y\361/\212\211\254\310\257\026\374\362X\365\022\302\177\234)\342\323\256+\214\343\260u\177\241y.!\327\265\354Wl\373j\365\010F\331\313\256\036\250/\260\217z\376\013\032\"\331\237%_\200\351!\234\236\020\001\002\325$\007e\271\3129\367\306C\006\334\203\265-w\346us\2709\355nRV\350n\357x\200z\233_\371<g>\036\241\342\013_h$\305\003w\000\230\004\236\201+\007\001\240\371\256\232\2533\305\224\030\362\360}\330[\047\236\242\t\224\316\002\277\356\263\220\272CA\331\235\245\224\363\354U&\212\352\231j\n\022\035v_l4\017(:\334u\317\337\243e{\313\027\240\340UR\006#\023S\225#\367v\010\324\353\257\372vc\2649\306r\243\177\220\367\202\235""\340\226\211\207\273?\032\327\233a\336\375O\307\313\341\025{\322~\003Z\362\256\232\256\371\270\301\275\365\231\375\204\034\225R\216\031\026\226\031S\235\262M\234\0344\212\210\245a\337\203\027\036#N\337\001\271\374\216\3051\306\315\343\\\0100;\202\215!J\274r`\025\214|^\034`\027\003L\234\303\010f\356\024\345\273\270Nc\341r\032\3272\203\2258nqnb,\263\360\336\3629\204\202U\034\242@\302\360\033\326\341\005=\376M\3165\273}\2513\004\314\377w[\273\212W\355\257Lv\3023\345V\357y8\027\305\016\373!a\312\177\200:\0014\300\276Z\375\344c\277\260\353\243\365\372\047a\206\250M\277\237gSj\202\313\301\004\335\3729mn\020\265/\221I\270\201\253>t\030,ZO1>>L\371\003\231\361:O\346Qt\373)\367\271]\325\311-(H\2569A70\344;\004\215<p\276%R\350>xQ\177\326\010{c<G\235\006\337\016P\\Dn\2010\0077\031\001\272\334\241\214\221\216\270\303\360j\214\3635\377\026\214e\371 \233\030\260\323\346\2008\256\033\270\351\336\014\327\256\324\230\323.V\230w\257\302\337\177`\031\020\363\324c\330\307\001\007\204%x\315$\362\335\331:\216\313\256\n\370]\332\024\217\256?wn\233\330!Z\375D\022)l\300e\327\300^\023\024S\301EO\350@7;\275\247\355o\231!\376I;\272\343\336\231\254\215\222\3200\271{\221\3301\222g\032\267\014C_\251\036\234\220\313\334\260_0*\234\242\014\212\244\201\026\254\203\200\001_<\001\035\331u\002\356=\212\033\211\306\255\246\352\276\021]\361?\333\316\306c\030\031\2627\253;\021\003\351r\343\tZ\365\027\206\306\355\005M\346\026\347\032O\201\047a\016\376\201\273\316\214;\366\272y\237\242\021S.\323\361\206\035\346\210\005I|Ux\270,p\177YmF\334\0001\257Qwr\251\331\326\3744]>\236&4\272-\375\200\210=\374\025\371\365\320l\357k\341\177c\"\272c\373\352$\367\341\242\221\323U\210\350Jv;H\364\346\047X\334\010\031\320\311\337\251\023\371\230\033xX\375\325}\276\334\274\346\306>\321\3001\3568\"8\377\010\222\315\376\306r\223\321\226A\260\023\334\n\220\001\014\023\206\321\255.O\373\346\260\330t\355\207\232^\277\001.\265\305Q\355W\2047\244U Q`\203\356\305a\226%\227j\001\\\326\014!\263\t\214Ww\335gK\315^\246\244 \335\215\331""\001$/\344*\337\002\360\026\260\010m\207\335\331\223\373\321Y<r\211\346\001w\000\301\022K\274\257?o,\341\316\227\002\316\305\362\301\377\000\312@\257R";
+    PyObject *data = __Pyx_DecompressString(cstring, 7672, 1);
     #define __Pyx_DecompressString_LZSS_UNUSED
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) > 0 && (CYTHON_COMPRESS_STRINGS) <= 90 /* compression: lzss (10456 bytes) */
-static const char cstring[] = "\377\n\n\n\n\n[cy\377an]\nPake\377t: \nUser\357name\010\000[ye\377llow][*]\377 Worker \377dihentik\337an.[/\030\004\nb\377otprsoci\377al >    \377 Jeda ma\377ksimum dme/\000 [\017\005in\t\n\377( Istira\277hat 60\047\003.\377.. Menye\367gari\000 ses\375i\020\001[ acti\177on= belV\001\337ibuat\210\000di\373m]\232\000lewat\377i (hubun\375g6\001execut\377e_task_h\337ook).K\000le\373sa$\000+$ v$\377%H:%M:%S\377%Y-%m-%d\375 \t\005&type=\377A(kosong\377))\n)\nDev\377ice ID: \374\000\n\242%).,, -\377..\nID Re\357ques\320 .4f\375.\240 _data/\371/\001\002\006\002com.t\377ermux/dn\273s-+\000ry?\367!=\377/health/\177resolve\016\004\374\226@z\001s/traf\377fic/orde\375r\005\007report\372\025\006t\316@0016X\37702d11.1.\376\001\000230 Day\333s4\014\00007\006\002::\377 \077\077text=\377@API Err\377or HTTP \376\013\001Token P\377R.SOCIAL\374\000\020\201Fset. J\357alan\256Aper\377intah \047r\377elog\047.Ak\377tivasi /\277 Login\223`n\337gan L\316 ns\377e Key\nBeql\034\001\263$\030\000sen/\000\277ke Adm0\000(}W\242`sApp)\047\001\362\327`a\344`\201\" Ins\177tagram \320 \237sedia\275b\203`g_u 20s\317`B\254d\376\246\000Berlaku\377 HinggaC\377ontent-L_ength\006\005T\373@\315C\256`ie\366\007\r\000ld\377own 429D\377EV-Daftacr }\003\242cl\01015s\001\374\253f\262hDict[s\377tr, Any]\376\004\007bool]Ek\357seku\247 -> \355O\337A #\221B: F_ormat\247) \321`\373u \216\204\006 tida\377k valid.\337Gagal\354 Di\370\221\205\003\n\003\315d DNS-\337over-\350AS \377untuk Gu\357ard:\371CHal\375o\362#, sayai \251 \264@a\300Eli\230C\347Inf\223\001\327@Aku\207n &\257E\210G\313\207\005\221\207\002(\242\211\207\002)\235\207\002\336\000\000\005T\264\002A\273da\355\003Kel\210\000 \377dari pro\376\325AKonflik} a\002(409)\n\0050\232\207\001\324`\360`\316`ti\322`\331@\377n utama \311(\307\204\002+\001.\340h\353h d\307ito\213`\034\000\351cEx\277pList[\227K]\316\017\002int\003\003\272@]M\327eli\262\210\001h+\000or\237y.log\257\000\326\204\001b\337ug_ig\r\001Me\177mbersih\303\210\001\276\216\000pilan\240\204\001m\357ina""l\033\000per\337barui\344\205\010/ \024\350m\034\tu\232\212\004 \036\006\363\204\006j\000\277ulai w\246\212\004e\374\335\205\002\275 teksi \377anti-idl\357e...\034\014oto\366\327`is\235\206\001tuga}s\307\205\007Menam\264\000~\203\212\002tatus \333!\236\221aldo,\355\002\205dM\236m\001tur \352\211\001#\000t\277if (fo\301\213\001/\376\270@e/comme\367nt)\243`jeda\356,\001hapO\000cac\367he \276\213\003_acc\377ount_idM\373en\274\206\003event\376\263\001ozilla/\3775.0 (Lin\377ux; Andr\377oid 13; \377SM-A546E\377) AppleW\377ebKit/53\3777.36 (KH\337TML, \207\001 G\377ecko) Ch\377rome/126\357.0.0S\000Mob\177ile Saf\371`\3763\004NoneNot\367e t\241\214\001Cyth\377on is de\373li\333@ately\377 stricte\376\372\000han PEP\357-484\361 d r\377ejects s\377ubclasse\377s of bui\367lti\211`ypes\377. If you\377 need to\363 p%\000%\tthen\357 set\200\000e \047\357anno\210@ion\377_typing\047o dirb\000iv\242\000\377o False.\377ORDER_HO\377OK id=Op\006\266\215\001al\310\204\r\017\006\317\204\001\351\207\004\361\207\003p\346\211\005\370\211\003\374\212\006\204\217\005CLI\260\217\002\366\240\212\005Pe\230`de P\377aullREQ-\375R\226  Limit\277 (429)\013\002l\374\013\002C\007tercap\370\212\216\001\243\206\003%\000.Resp;on\256 erv\315!\313\210\007\376\310\206\004Riwayat\377 SesiRp \3651\214`0\216`15K)\352\014\0002\010\0042\014\000Sal\367do \371\213\001f (E\377stimasi)\376\020\003Pending\277Sistem\345\213\006P\267era\270\217\001tS\314\220\003A\276\210\204\003 ID C\242\204\001S\377tart -> \343Am\247`\234\212\003\013\006Cekr\222\000r\242\217\001%\000tis\366\220\001\336\266\221\003Task\203\003Te\346\320\220\001En\251a\362\211\003kem\377bali ke \377menu...T\366\200\206\002Se\245\220\002Unkn\362\362\213\001e\231\216\001\235\222\001-Age\277ntWORK\336@E\377RROR [[/\337bold \311\222\002  \177|  IG: \272\222\006\356\021\t([/\357\222\002[/g\237reen]\000\0051\002Toahap6\000ma_\001ya\032\000\000\007red]\356\222\006\206_\002Ex(\001?\005\251\223\004y\002R\313un\352 e\200\000^\0040]\327 [1\001\0002\005\00062\3178XX""X\000\000\002\001][\374\257\007\006\002]Masuk\375k\217\217\013 (PRS->2\001-...)\330\000\353\002y]#\014\225\211\006kamu\026\014\337Pilih\334\" (\2771/2/0)\014\022p\340\206\225\001\035\002[\010\240\225\002\353\220\021(pr\377sa_..., @\306I\204\224\003\242\002\346#;\003\224\211\006y\341`\356\313\215\004dij\256\221\005(y/\207n):\227E\224\226\002\374\217\004\326\220\007(\377opsional\004M!\261\220\r \021*\204\227\005\324\221\007\363!\305\010\376\226\227\001Memveri\307fik\332\222\001\216\217\005\202\222\001im\367pan\320\204\001FireGbas\364\213\001\363e\255\226\001[\370d\357OK] \226\223\006ber\177hasil! \235\222\005Uh\240\222\002 \"\tC\231\213\023 5\005\344\244\230\001\324\213\001.\332\204\006`\010Kre\355d\324\223\001al\317\224\007 di4\201\216\005\037\022P\323\214\004an\337\223\010\n\047\016\213\215\002dis\215\"\213\007\314\205\001\275\211\003\206\254\222\t[/\343\205\002\030\002\276\225\005\322\222\003d\377ikenal: \035[\205\206\002!] \365\225\031l\000\366\225\030\376\244\225\001lebih d\277ahulu.l\010[\274W\000\270\223\003meng\307\231\003i# s\210\212\003\361\222\004z\010L\203\223\004\362\223\010|\233\005\227\210\002] Kon\375\217\002\371g\217\224\001\267\005GAGAL\377] ] ]: a\377dd_notea?pplica\340\232\001\220\231\002\017json\010\t\014\001\336\210\006\353\210\002\334\276\210\002\365\210\002red\375\210\002whGite\207\211\002\272\234\003\224\234\010/\240\234\010\377.pyxconf\267ig.b\001de\253\222\007d\376\342\232\002_id.txt\347dim\320\211\002\274@abl\377edns.goo\337gleen\014\001gc\376\364\222\010https:/\377/api.pr.\234\216\235\003\n\001/v1\024\005\243\235\010-\375l\367\230\003.winne\277rpeus.\266\222\003s\375.\201\000/creat\221e\302\233\004\r0\223\206\002y\333\231\004\224\005w\037a.me/\271\226\001\312\002{\005\352\346!r\255\234\003s\371\215\005ero\377.serialn\357os -\262\224\002ux-\377open-url\376\267\234\003-wake-l\267ock\004\tun\016\001u\377tf-8{|<l\377ambda>AD\377MIN_WA_N\377UMBERAPP\337_NAME\004\001VE\377RSIONAUT\367HOR\020\003ccep\265t\367\215\004C\370\226\002ct\232\234\002A""\377nswerAny\377BASE_DIR\217BOT_E\005\007\002A\002B[ot3\001ig\000\006.\201\005\377COMMANDS\377CONFIG_F\237ILECo\200@\330\237\002C\377onsoleDA\373TAY\001DEBUG\377_LOGDEFA\377ULT_REQU\177EST_URL\013\005\356\273\000IFY\014\003VIC\357E_IDP\002DEV\357NULL\353\232\001Dur\177asiFIRE\261\002\370:\010\013\006<\007Field\367GET\213\232\002HIST\007ORY\177\001\224\236\001\237\007\265\232\002\004\010\377argaHost?IdleJ4\244\227\001\277\216\002\356\306\231\003Ket\324\220\002anK\257odeK\317\240\002L\250\000N\370\300 \374\001\004\005PACKA\377GESLayou}t\227\236\004Clien\000\n\377t.__init\273__\026\n._p~\000_\377with_doh\377_fallbac)k\027\013\322\204\003_\273\240\002_\356d9\013\372\262\204\005s\177\000veMet\377rikNilai\374\207\226\001\302\224\005POSTPR?EFIXPR\232\240\003\203`\033I_\222aPR\270\222\003\261\244\003\271\003\370\000\021\275\006\007\023checkt\237\000\212\224\002e,\022get\303\003\371s\000\034\372`ocals\377>.genexp\001r6\026\341\242\005\234\022\225\243\003\267\022\373\242\003\321#\370\330\022\217\243\001\245\005anelP\357athP\242\242\004Pro\277mptSes\331\217\001R?OUNDED\275\226\001\273\226\002\354\221\243\002\312\244\004Ex\224\206\001ion\277SIMPLE\000\003_\237HEAVY7\004\366\224\001u\377sTERMUX_\312\322\206\004T\270\211\001T\206\235\001\221\217\001Te\177xtUSERV\260\217\006\376\007\000siWordC\"\204\000l\250\204\001\354\247\003\302\225\001s\000\010\341\235\001\372\003\tr\341\223\003_DOH_\377IP_CACHE\237__Pyx\001\000\342\241\001_\377NextRef_\335_\255\231\004e__\003\006iocns\013\001\226\246\001\225\232\002_f\365\205\001\226\016\003oc&\001e\242\226\001\004\002x>\351\204\001__fun\024\002\367\204\003\277__mainO\001m\347eta>\003^\000mod\373ule\002mro_e\037ntriee\002\326\251\001}\001\277prepar\207\002q\367ual\017\005test\376\233\001ppend_l\367og_\364k_cle\237ar_sc\264\226\001U\000s\371uA\000\324\247\001_dir_\377is_corou\317tine\t\001\327\247\003_n\337ativeD\003su\365m\010\005g\350\242\001_tag\334\031\005\250\213\003_paH\000no\237w_str\310\206\003\201\216\001_\347via\315\206\002\312\206""\023_ra\377ndom_ua_|\256\250\004\372\206\002ipv4_\234\213\001\016\311\000cka\267\252\003\277\252\001\215\000\304\252\003\265s\007\004b\265\247\001ce\204\217\001c\337olumn\216\217\001ro\373wa\327\236\003ansap\367i_t\213\250\001app_\371v\320\241\001\226\217\002endasodict\325\235\001mb\235 \177syncio.\202&?savail\270\216\001\200\224\001\377_urlblue\257body\353\245\001b\200\210\003s\357tyle\276\254\010box\366\235\236\001d_[\000hboa\343rd\000\014\276\206\016\276\240\002dca\377pitalize\347cfg\272\207\002\276\207\003out\377putchoic\305e\300Bc\316\211\002\003\000\250An_\337trace\246\211\001cl{os\037\000scmd\000\000<\372C\005\001info\000\005j\017\177md_reig.\001\234\353\251\002\003\003set@\001\000\004s^\265\234\001code\377\241\004c\343\205\004\375d\001\005rconnc~\202\215\003_hostc\204\215\003\365c\234\251\001x\013\000okie\362\265\212\004c\246\215\006\306\212\004defa\217ult_%\005\266\220\002\325\212\013c\377tctxcurr\367cwd\361\257\001d_ma5x\002\000i\300@ta\374\205\006\205\206\006\277esdate\302\233\001d\267ays\264\001de_\005f\377actoryde\367lay\246\222\006dige\363st\364\213\001\246\224\003sdum\223ps \000\002\000d\251\222\003\257\222\003d\266\213\257\002se\353\000de\001\002i\277ngendh\376`e\361r\362\253\001\325\205\001\227\222\004envi\327ron\370\235\002s\204\244\002s_\356\255\255\001exc\315\257\016exi\337st_ok\005\000te\377xpandexp\377ires_atf\277failed\336\207\002f{lo\016\000nfn_\350\261\001~\235\245\003footer\226\213\004\007get\326\213\001\201\224\006\335\213\007\355\213\001\203\257\005t\371\213\001\214\247\001_\250\236\002get\251\000\377getnodeg\377etpropgeKtr\310\241\003e\350\236\002\361\206\002h\215\207\004\177hashlib\360\003\202\366\003_\204\205\002\005\004\223\257\001\214$\214\260\003h\343ex\000\000\341#\235a_hd9r\245a\255\263\001hrs\373\224\001\377\224\001\371.\327\204\003\211\225\002iig_cx\302\255\002\006\000\264\250\005igno\254\204\001>\002\001_case\200`\324\263\001?nfoinp\275\210\001\307\256\004\377intipis_\277fileis\335@i\277titems\224\227\001j\377ustifykk\377eylabe""ll\236\255\220\002lic_\326\205\003\326\225\004_\370\266\205\001\004\005(\001ikeli\375n\000\001eslive\346\210@d_\204\227\003\006\002sav\347ed_\224\226\004\031\001slo\177glowerl\340\246\001\377pmachine\236\365\212\001max_\376b\262\242\001m\177essagem\251\220\001\337csmin\024\004in\377smkdirms;gn\326\265\001nex\237@\240A\216\321\242\001tok\314\225\001\307\262\002\213\221\003iud\000\005s\334\262\003osp\252\216\001\337param\010\000re\353nt\003\001s\277\213\001sed\367par\014\001thpa]t\313Apay\317\001p\330\244\003]_\323\211\004pkg\000\000_\374\206\001\357plat\260\256\001pop|\256\263\001\256\222\001price\002\000\013nt\000\002_\202\244\0017\000\221\230\002\224\217\002\375p\232\217\002_toolk\353it\000\013.\303\207\004ion\304\357a\204\267\005_\251\212\006\t\006\203cpu\235t\343\205\003put\354\227\004\370\264\002q\375u\375\204\001aise_f\317or_s\350\253\002\325\213\001in}t\332\213\003rate_\275\247\002}s\010\000ioraw\000\000\237_sock\004\001\303\264\001r\347ead\000\001\236\206\002rec\357ent_\257\206\003ref\377resh_per\277_secon%\000i\335g\232\264\002rem\261\221\tre\017q_id\207\231\004\216\231\004\007\007\276\213\001~\242\231\005resres\336\205\003\377returnre\377wardrichB\000\001.\274\211\004\007\002\233\204\003\005\003i\260\241\001\047ch.\325B%\002t\332\233\001\004\003\377extright\035r\353brun\337\220\004\335`\305\216\001p\260\234\002\242\204\001\235\204\005\255\204\002sch\371`\377secsself/send\253\236\003_\231\206\005\271\267\004W_id\000\007s\315\267\005s\363\222\003\277setset\305\212\004s\377ha256sho\373w_\376\206\005utils\177izeskip\244\256\001sep\333 \302\211\001ing\017\002>\263\213\001sleep\273\256\016\241A\234\245A_\000pli\245\213\001\343\216\001s\274\010\001\213\206\001sssl\277\266\001e|\242\214\002\247\214\002ed_at\t\003\374\315\227\001\214aicmeth\213od\230as\233c\241c\324\204\002s:\267\000r\262 dou5\000\272!\361f\200\250\001\261\206\002\334\216\002subp\357rocej\000yssqy\364\252\001\362\"\216\225\010tar\326\211\t|\264\273\001\232\271\001throw\315\250\001\356\321\250\001out""\330\250\001zon\377etitletl\371s\377b\232\220\002tuple\274\267\273\001\224\256\003uaup\303\214\001u\377pperurlu\237rllib\000\003\373@r\177seurlpa\004\001\235s\036\000ser\307\212\003\337\262\005u\367uid\000\0014vva}l\324\266\002value\000\002\371s\333\236\003\262\222\004urlwa\376\333\220\001webbrow\377serwhich\276\213\241\002width\222\263\003w\367rap\256\205\002etwr\247ite\000\002\315\214\002y\353\276\003y\377es\200\001\330\004\013\210\3779\220B\220g\230Q\230\377i\240w\250a\200\016\210\377a\330\004\020\220\r\230Q\277\330\004\021\220\035\230\013\000\023\177\220>\240\021\240,\250\026\000\377\n\210+\220Q\340\004\025\177\220Q\220k\240\021\340#\003\377\230j\250\014\260A\330\004\377\016\210m\2301\230J\240\377a\340\004\005\330\010\t\330\377\014\022\220\047\230\027\240\001\377\320!4\260F\270\"\270\377F\300!\330\020\032\230!\377\330\014\r\340\010\013\2104\347\210s\220\t\000H\001e\2301\377\330\r\021\220\023\220A\330\377\014\024\220A\220U\230.S\250\001\t\006j\001a\023\nQ\020\tN\021\024\023\2201L\000N\005\035\336\000\327k\250\021]\006\r\000\007\340\014\377\023\2206\230\021\320\0329\377\270\021\270!\200\017\210x\377\320\027\047\240q\330\004\007\277\200t\210:\220Q\307\001\004\177\n\320\n \240\014\250\343\000\237\007\200v\210VW\002\337\001\026\357\220d\230!\363\000F\240\047\377\250\032\260:\270W\300J\377\310j\320X^\320^_\377\330\017\020\200A\330\0364|\230 \351\002}\230C\230q\221!\277.\240\001\240\021\330\007\n\320\317\022&\240aq\000\033\013,\230\377a\320\0370\260\001\260\024\377\260_\300A\300T\310\025\377\310b\320PQ\230\t\240\377\032\2506\260\030\270\026\270\377{\310!\250!\2501\250?A\320\000\021\220\036\\\000\315@\3676\220\021\325 \004\010\210\010\377\220\001\220\032\2308\2401\377\330\010\017\210w\220c\230\367\036\240t)\000K\260q\330\277\010\016\210g\220V\253@E\377\240\024\240[\260\005\260Q\377\260j\300\006\300b\310\006\373\310a\224\003t\2205\230\007n\254\001\017\210~\232`h\240\375\"}\024\230@&\240\001\330\014\014\007\357\004\014\210G\272#2\260!\377\2603\3206F\300f\310\374\213`\016""\0063\2601\260C\320\3377G\300v\310\321`\007\200\367u\210H\345@\010\013\320\013}\033\254`C\230s\240!\240\000\375\004\007\017|\2503\250a\250\236\206@\017\210q\220\246\204\002\326\002\320\373\000\022\334\001\013\2108\2204\217\220r\230\031;\001\020\001\324 \330\375\004\345\001f\230A\320\035A\347\300\026\300\277B\352\000\013\210?\373\230(\236@\021\250!\330\004\377\r\210W\220F\230!\320\377\033\\\320\\b\320bc\234\344A\037\002=\230\001<\001\\\014\320\177\022+\320+F\300h\225 \372\347\000E\331 &\320\0304\260\377D\270\003\270:\300]\320\377RS\330\004\t\210\033\220\177A\220Y\230f\240A\005\005_Z\230v\240Q\026\001\030\212@w)\2301\002\006\320\033,\301a\313\t\210\025\001-\255A\005\003/\240\377\034\250T\260\021\260/\300\375\0210\004\320\022$\240C\240wq\250\014i\000\001\270\036\311\001\3761\002\320\022)\250\037\270\003\277\320;T\320TU#\006&\177\240o\260S\3208N\243\001> \004(\250\003\250=\244\000u\005\377\320\022-\250S\3200C\357\3003\300a\223\005.\240\004\377\240E\250\021\320*X\320\337X[\320[\\s\006\"\240\377\"\240A\240S\250\017\260mq=\003\013\210\366$\023\220\313\000\337\010\210\007\210x\372 \037\250\251\017\326A\337\"4\017\000q\274\206\001D\373\230\n\320@9\250H\260K\177\270r\300\022\3001\330\334\205\003\357\230%\230qj\003\250\047\260\367\023\260L\356`g\310]\320\373Z[\373\205\004\230\047\240\021\240\367!\320\000\353\207\002\330\004\007\320\217\007\034\230A\201O\030\004\356f^\277\320^d\320de\300E\320\357\013!\240\021\315W\320\013\036\374\320\210\001\303m\023\320\023,\320,\273?\270\360\206\0043\210a\261\205\001v\377\220Q\220a\330\010\t\340\257\004\r\320\rT\000\240\275`\014\357\210K\220q\361A\024\210Q\276\250\211\001\016\210a\210q\356\210\001\r\377\021\220\021\220/\240\021\240\377%\240~\260X\320=P\337\320PS\320S\323 g\320\377gh\330\014\r\330\020\025\376\242`a\330\020\024\220G\230\3771\230O\2501\250E\260\377\036\270q\340\020\021\330\024\375\037\256`]\260!\330\024%\377\240Q\240b\250\004\250C\377\250u\260C\260~\300V\377\3103\310c\320QR\330\377\024&\240a\330\030\031\330\377\030\034\230E\240""\021\330\030\356\271\205\001D\240\001\265`S\260\001\376\022\001A\230T\240\021\240*\3727\000q\005\007-\250s\260\"\377\260A\360\006\000\025\030\220\377t\2301\330\030\035\230Y\352E\001\035)\002!K\001G\2401?\240O\2601\260E\341b]\000}F\215\206\002\030\031\340\024\"\230\206\001\376\206`^\2604\260u\270Aw\330\024\031\354\205\001\330\024\030\230\207\001\377\240\017\250q\260\005\260^\377\3001\340\024\035\230V\240\r;\251\206\002\024\027`\005\213\001\\\002F\007\363\034\230V\003\355\000u\240D\250\373\001\250\370\000\035\230U\240!\273\2405\361\000A\250Zc\000C\\\220 d\001\320\"7\372`\001Z\020\327\032\230,\252\211\001\250\031\000\031\320\333\031*\376\210\001\340\024W\001(\250\375%\355\000#\3205F\300c\377\310\034\320UX\320XY>\256\003*\250A\250Q\247\016\305\001\277\006\230a\230q\340\300\026\027\376\352@\030\036\230m\2501\250\337J\260g\270Q\275!^\250\236\304!\320\0351\260\205@\303#)\377\2501\320,A\300\021\300o&\310\001\340\341 [\250\221@\376\022\006\250A\340\020\027\320\027\341)\353\001\257\000\002\003\304#\031\230\024\217\230Q\230b\216\213\002\307-\226\006\330n:\001/\250q\374!\033\240\375\047\306\025%\220}/\0035\004n\001i\240\375q\274!\037\230q\240\013\250\237?\270!\2701\2038\243\204\r\330\373\013\014\226\205\006\340\010\022\220!\277\2201\320\000\024\220\231\215\002|\277\2207\230!\330\010\242\205\002\230\367\n\320\"\374\214\001\014\021\220\027\377\230\001\230\035\240i\250q~\270\213\001x\220q\230\001\330\364\204\001\357\032\230\"\230\324`\027\220z\316\264\205\002u\250D\311\204\001\223\000\330\027\371\030\301\217\003R\004\013\320\013\034\230\377C\230r\240\031\250#\320\377-E\300S\310\002\310(\377\320RV\320VW\320W\377a\320ab\320\000\025\220\367Q\330\004\177\004t\210;\220\253h\230\300\206\002y\324\212\001\005\357\214\001d\373\220&\203\000\033\240J\250a\357\250y\270\001\223\215\001y\230\003\376\200\214\002r\240\024\240S\250\005\377\250S\260\006\260c\270\023\377\270B\270c\300\031\310!\310\342\004@\000[\001^\244\214\001\342\002\017\210\337{\230!\2304\342\212\001\240f\376\330`V\2607\270$\270i""\377\300q\320\000\026\220o\240\355X\351`\004\005\317\220\001\025\220a\277\220u\230I\240\\\250`\014\365\r\264\217\002C\372\000\010\240\006\240\355a\303 \320\000\334a\004\006\200\377g\210Q\210k\230\022\230\3076\240\023\233\001\021\004\314$~\220\337X\230Q\330\010\336\216\001z\250\377\021\250)\2608\2706\300\374\275\217\002\326\211\0021\340\004\014\210A\177\330\010\020\220\007\220q\003\001\273\010\230\331\000\020\220\005\270\220\001\013\337\2101\210D\220\r\002\n\210\367(\220$\215\000x\230q\330\371\010\005\005\365 \360\006\000\005\010\377\200z\220\023\220D\230\006\372\302\214\001\240\357\220\002\014\023\220:\230\367]\250!\245@\220\033\230A\363\330\020\240B\302\210\001Q\330\020\030\357\230\001\330\r\207\213\001\014\017\210\375q\326\210\001W\230A\230Q\330\373\017\020I\001\013\210#\210U|\221a\214\216\001r\220\021\320\022\304\207\001\3614\320\221\001\372\215\001\372\210\001C\230w\240_a\240y\260\n\221\223\004\004\271\001\335x\334@\024\240Q\317 B\250\377d\260!\2606\270\021\270\237\"\270D\300\001\310\216\001\355@!\337\330\004\022\220+\305\222\002\031\260y!\270\224\001\364`\027\320\027*\324\216\001\376\372b\020\220\013\2301\230D\376\332!\240v\250W\260D\270\377\t\300\021\320\000\031\320\031\3772\3202I\320IY\320\353YZ\377\216\001V\301\214\001\n\210-|\254!\275\212\001u\220J\230e\245\221\0012\007\003H\243\210\001\241\221\001a\210\023\004\240!\367\006\330\010\362\224\004\240!\330\010\375\026\327@s\230-\240s\250\377!\330\010\032\230!\2305\357\240\010\250\001\003\005\001\340\004\337\n\210!\2109\346\212\002E\240\377\021\240-\250t\2603\260\377j\300\r\310Q\340\004\016\357\210e\2201\353 \003\2309\257\240G\2501\202\226\001;\246`z[\240\026\364\223\001\013\210\t\001y\240`\337i\250x\260q\240\226\0018\220\3771\320\024.\250c\260\021\217\260%\260\177\274\216\001\373\220\001\021\000%\377\240S\250\001\250\025\320.\047>\270a \006\016\004\250\010\007\210\217\001\362\353\213\001\021D\006\002\r\220N\240$\373\240e\302\210\001Z\320Z]\320\373]^p\004\220O\2403\240\377a\240|\2604\260q\270\367\016\300a\322""\0037\220\047\230\375\021\313\216\002\t\250\026\320/C\337\300=\320PQ\232A$\220ye\322\223\001\357\226\001E\3209M\356\222\001\336\370\rv\3205E\263\221\004\013\210\3671\320\000\216\227\001\004\014\210F\377\220!\2208\2306\240\031\377\250!\320\000\033\320\0335\377\260X\270Q\330\004\014\3209\014\254\216\002\363\225\001T\220\025\351\225\003\220\216\t\372\343\227\001&\212\214\002\005\240Q\320&\3276\260a\232\224\001s\345\204\002q\330\273\020\023\266!%\240U\243\225\001\330\313\020\034\241\204\002\020\321\212\001\356\226\005:\270\377!\2703\270d\300!\300\341;\370\224\001\372\226\002\240\222\001\216\227\005G\300q\323\310\001\315\230\002\334\207\001\010\321\205\003\014\020\277\220\t\230\021\330\021\341\227\001K\377\230q\240\016\250a\320/\223A\300\017\000\257\220\001\021n\004\203\207\001\021\177 \240\001\330\021\024\320\325\216\001\007\330\021\0311\001o\000\003\004-\002\017\002\237\033\2301\340\014\324\224\001W\000\003\357\2201\330\014\047\000\340\010\017\351\210\373\217\004\274\211\001\006\212\227\001C\3006\373\310\021\272\231\0017\220#\220Q\376\204\226\001u\220A\220Q\330\r\357\024\220C\220\331\227\002\047\230\026\377\230q\320 U\320U[{\320[\306@c\320cd\254\226\001\347t\2201\356\211\001\204\220\001\026\220f\335\230\361\216\001E\250\021\227\222\0018\320\357\0330\260\001\334\206\001v\230Q\177\320\036<\270A\270Q\242\220\001\375F\326\230\001\330\020\021\340\014\017\345\210\300-Q\301(3\000\330\024D\377\300A\300S\310\004\310A\377\310^\320[\\\340\020\024\371\2208\004\342\047\230/\250\021\250\355#\342\224\002+\270\271\000\020\220\006\357\220a\220q\263\006\024\220E\376\322`&\320 1\260\024\260\277S\270\001\330\014\021\365\207\001\230\337X\240V\2501\005\005Z\240Wv\250Q\022\005Y\371\211\001\330\212@\377\006\220g\320\035-\250V\265\260\341\000\025\252\211\001\230f\270\225\002\n\317\260#\260Q\216a\336\232\002\230!\337\340\014\027\220w\245\226\001\320%\255H\347\230\002\014\022\231\210\001$\370\231\002\014\333\017\210\240\"\027\220\205 \230a\374\365\013/\006M\310V\320SV{\320V\306\207\002\014\025""\220V\271\"\373\260\032\302`a\270y\310\001\210\345\222\002\321a\354 \036\330\217\001\355f\372@\230\371#\202\234\003\204 Q\250a\330\036\177\037\340\014\025\320\025%\265\204\001:\363!V\333@\026\310q\310\205\001\250\225\010\037\003\240?\3202\364B\301\223\002\223\212\001\377S\240\004\240F\250&\260\377\001\260\021\330\024\036\230d\376\377\230\002$7\260y\300\006\300\373a\340\017\000e\2401\240Aw\330\023\024\323\225\005!\320\000\310\225\002\206\320\234\001<\220\375\212\002\265\212\001\245\236\001\362\0016\377\230\021\230,\240j\260\001\327\260\031\270\355\214\005q/\001N\320\377*F\300e\3109\320T\374\340\215\001\364\216\001\013\014\330\013\014\340\345\004\310\214\0016\367\231\003\362\231\001v\220Z\374\305\232\001\314\237\0016\220\026\220t\230\3777\240&\250\010\260\003\260\373=\300\263\232\004\026\220s\230!\356\321\235\001v\210Q\250\214\001\004\220B\377\220f\230A\340\004\t\320\245\t\273\211\001:\260\215\003\361\235\0011\234\234\001h\377\320\026\047\240q\320(M?\310Q\310a\340\004\254\237\001\213\226\001\177h\230g\240Q\240ao\002\377\320\025\047\240r\250\024\250\277W\260H\270A\330\361\237\001\016\337\210c\320\021(\203\212\001\023\220\3773\220l\240!\240:\320\357-=\270Q\376\234\001t\2207~\375b*\260F\270(\300\236\220\002\370\204\234\002\244\220\003\216\216\001j\260\006\3206\327K\3101\272\220\001J\241\215\005\014\210\242\007\001~\220\215\001\006\002\227\237\003\010\005\004)\277\250\023\250A\250S\204B\010\252\036\nK\337\220\002\010\320a<\355\215\001\023\277\2204\220u\230B\272\002i\257\250w\260a\277\213\001d\245\221\003F\273\220!\240\236\001}\230A\325\221\002\t\376\202\241\001F\230!\330\017\020\340\177\010\t\320\000\035\320\035\235\206\001\275\004\204\235\001\013\320\033+\265\227\002\024\377\260Q\3206J\310!\310w5\320P\207\233\001\320UV\213\215\004\356\334\230\002\023\2209\337\206\002A\330\004\347\023\220;\255%\362\241\001q\320\020\377 \240\001\240\023\240A\320\377\000 \240\005\240Y\250l\355\270\224By\220\366\207\001\010\017\210\316\205\000\230Q\340\342D\351\235\001\t\024\275\320\373\227""\001\240v\250V\221\216\001\320\355:\344\233\001\t\027\243\241\002\250\006\250\377f\260F\270!\320;O{\310q\362\214\001#\320\r$\206\235\001\177\010\210\016\220f\230L\220\215\001\375\t\376\232\0014\220w\320\036.\377\250a\250~\270U\300(\353\310)\227\231\002\\\272\206\001\010\230\001{\230\027\350\214\004z\300\032\310\254\233\002\2374\220|\2401\300\243\001\317\213\0012o\230W\240A\247\000g\260\260\207\005N\315\210\0038\2303\245\206\001\357\227\0016\271\233\001\276\327\231\0034\230t\2401\342\222\001\330\373\024\027\363`$\230a\230x\377\240s\250\"\250D\260\003\264\303\214\002\227\226\002S\377\003\240X\262\207\002\030\276\365\231\001l\260!\330\030\371\223\001\017\365\020\255\232\001\004\233\214\002!\320!4\267\3204G\312\237\001\021\220\274\215\0025\377\220\001\220\024\220S\230\t\357\240\034\250V\334\204\003\010\210\013\377\2201\220L\240\006\240n\366\211!\330\004\013\003N\240&\250\313\001\330\205\242\004\031\374\204\001\221\242\003\030\230\261\021\000\023\031\020,\010\027\2306\024\340\276\362\242\003\330\010\r\210Q\267\213\002\230\375+\211\215\001@\300\001\300\021\330\277\014\"\240!\330\014\237\220\001<\236\374\242\002N\270!\330\334\213\010\373\222\001\014\274\326\236\005\237\230\001\004\025\220T\264\246\001\240\336\246\217\005\220E\230\023\333\222\001\320\004U\027\263\207\005s\251\216\0024\213\226\002!\274\227\001\372\356\226\001N\274\236\003\330\010\014\320\014\376\334\233\001\036\250r\260\021\330\010>\206\246\001M\240\021\320\004\261\223\001\214\205\002\3778\2304\230q\240\002\240\377!\2404\320\047;\2708\363\3001-\004\242\206\0045\230\001\320\355\004\250\215\001\010\022\343\214\001\220d\230\237%\230s\240\"\256\233\001\337\001V\246\254\246\001\230)\252\222\003\300\244\005\021\342\244\001r\317\220\021\220#\324\244\002\376\222\003t\250\3771\320\004\034\320\0341\260\361\026\362\244\001\247\244\001\331\206\002L\230\010\240\251\007\375\230\002\244\230\002x\235`q\260\230\001H\377\220H\230G\2402\240^?\260:\270Q\320\004\247\237\001\245\250\002\227t\2204\330\215\003*\342\224\002\273\007""\330\371\014\374\236\001\330\215\001\014\024\220M\240\367\024\240T\320\215\001\024\220A\340z\201!\034$\0075\230\002\230\205\204\001\375|\216\001\"\320\"2\260(\333\270!\200\247\002\320\017\342\235\001;\250\375a\370\250\001I\230W\240K\250\273q\340\273\251\001\033\230;\206\225\002f\373\260A\213\217\002\330\014\033\2301\375\330\255\213\001&\240a\340\010\025\277\220[\240\004\320$\253\216\001T\377\300\035\310i\320W_\320\303_`\364\251\002\350\207\001\276\214\003\305\204\001\024\220\376Q\002\320/R\320RS\320\253ST\367\247\001<\211\212\002\014\024\004\250}t\332\222\002\013\3007\310!\373\210\001\377\017\210q\320\004#\2406\337\320)J\310&\326\222\001\010\014\333\210N\320\232\003O\230\232\211\002F\220\372\207 \330\24554\260u\320<\337L\310A\320\004\366\221\001(\320\3672H\310\351\231\002t\2208\230\3715\273\247\001\2411\022\220,\230j\217\250\n\260!\377\252\002\256/\220`%\220\226@\311\250\002*\034\325\245\001\014\3602\325`&\303\240n\217\252\001\351\216\001\203\204\002\270H\r\330\375\020\224\241\001\024\240Q\330\020\037o\230s\240%\255\251\001\340\014\264X\377z\250\021\320\004+\250>\177\3209I\310\031\320R\365*\377x\230u\240A\240U\250\377%\250y\270\014\300I\310N\262\220\002\024\220X\244\242\001\375A!\303\251\001\374\224\252\001\361\232\003C\240t\2505\260\377\007\260r\270\033\300A\300\375Q\354\231\001t\230>\250\024\250\337Q\330\017\027\220\220`\017\320\375\017\200\244\001%\240y\260\004\260\377E\270\030\300\021\320\004-\177\250[\3208H\310\010\240B\377\021\220\026\220q\230\004\230\375F\246\205\002\002\250\"\250F\260\301!\205\256\002\361\255\002\260\232\001\333\255\001\326\223\004\t\330\377\014\020\320\020(\250\001\250\377\024\250^\2709\300H\310\035A\354\213\002\017\210q";
-    PyObject *data = __Pyx_DecompressString_LZSS(cstring, 10456, 14387);
+    #elif (CYTHON_COMPRESS_STRINGS) > 0 && (CYTHON_COMPRESS_STRINGS) <= 90 /* compression: lzss (10512 bytes) */
+static const char cstring[] = "\377\n\n\n\n\n[cy\377an]\nPake\377t: \nUser\357name\010\000[ye\377llow][*]\377 Worker \377dihentik\337an.[/\030\004\nb\377otprsoci\377al >    \377 Jeda ma\377ksimum dme/\000 [\017\005in\t\n\377( Istira\277hat 60\047\003.\377.. Menye\367gari\000 ses\375i\020\001[ acti\177on= belV\001\337ibuat\210\000di\373m]\232\000lewat\377i (hubun\375g6\001execut\377e_task_h\337ook).K\000le\373sa$\000+$ v$\377%H:%M:%S\377%Y-%m-%d\375 \t\005&type=\377A(kosong\377))\n)\nDev\377ice ID: \374\000\n\242%).,, -\377..\nID Re\357ques\320 .4f\375.\240 _data/\371/\001\002\006\002com.t\377ermux/dn\273s-+\000ry?\367!=\377/health/\177resolve\016\004\374\226@z\001s/traf\377fic/orde\375r\005\007report\372\025\006t\316@0016X\37702d11.1.\376\001\000230 Day\333s4\014\00007\006\002::\377 ;=\077\077tex\377t=API Er\377ror HTTP\375 \013\001Token \377PR.SOCIA\371L\000\020\202Fset. \337Jalan\257Ape\377rintah \047\377relog\047.A\377ktivasi \177/ Login\224`\277ngan L\317 n\377se Key\nB\343el\034\001\264$\030\000sen~/\000ke Adm0\000\373(W\243`sApp)\344\047\001\330`a\345`\202\" In\377stagram >\321 sedia\276b\204`\277gu 20s\320`B\374\255d\246\000Berlak\377u Hingga\377Content-\277Length\006\005T\232\374@C\257`ie\366\007\r\000l\377down 429\377DEV-Daft\307ar }\003\243cl\01015\370s\001\254f\263hDict[\377str, Any\375]\004\007bool]E\337kseku\247 ->\333 O\340A #\221B: \277Format\247) \366\322`u \217\204\006 tid\377ak valid\277.Gagal\354 D\361i\222\205\003\n\003\316d DNS\277-over-\350AS\377 untuk G\337uard:\371CHa\373lo\362#, say\323a \251 \264@a\300Eli~\230CID:Inf\226\001~\332@Akun &\262E(\213G\317\207\005\225\207\002(\215\207\002)\241\207\002\341\000\272\000\005T\267\002Ada\360\003K\373el\213\000 dari\357 pro\330AKon\337flik a\002(4\00709)\n\005\236\207\001\327`\363`\321`\363ti\325`\334@n ut\237ama (\312\204\002+\001.|\343h\356h dito\216`\374\034\000\354cExpLis\353t[\232K]\017\002int\364\003\003\275@]\305\204\003/ pe\177rbarui \253d\376\205\204\007(cukup \345c\305b)\030\025\331\205\006Mel\365i\207\211\001h|\000ory.""\347log\200 \252\205\001bug\367_ig\r\001Memb\237ersih\230\211\001\337\000p\357ilan\364\204\001min\373al\033\000ulai \345w\254\212\004e\342\205\002\277 tek\377si anti-\177idle...\034\014\267oto\334`is\242\206\001t\357ugas\314\205\007Men\363ame\000\211\212\002tatu\363s \335!\226aldo,\364\236\002\212dMm\001tur \374\360\211\001#\000tif (f\365o\307\213\001/\272@e/co\277mment)\245`jweda,\001hapO\000\277cache \304\213\003_\377account_\337idMen\301\206\003ev\367ent\263\001ozil\377la/5.0 (\377Linux; A\377ndroid 1\3773; SM-A5\37746E) App\377leWebKit\377/537.36 \377(KHTML, \376\207\001 Gecko)\377 Chrome/\177126.0.0S\000\377Mobile S\363af\373`3\004None\277Note t\247\214\001C\377ython is\337 deli\214@at\377ely stri\367cte\372\000han \177PEP-484\361 \377d reject\377s subcla\377sses of \277builti\272@y\377pes. If \377you need\237 to p%\000%\tt\177hen set\200\000\177e \047anno\210@\377ion_typi\177ng\047 dirb\000\373iv\242\000o Fal\377se.ORDER\377_HOOK id7=Op\274\215\001al\312\204\r\017\006\200\321\204\001\356\207\004\366\207\003\353\211\005\375\211\003\201\213\006\212\217\005C\263LI\266\217\002\245\212\005Pe\230`d\377e PaullR\357EQ-R\226  Li\377mit (429\345)\013\002l\013\002C\007ter\307cap\220\216\001\245\206\003%\000.R\337espon\256 er\361v\315!\320\210\007\312\206\004Riwa\377yat Sesi\257Rp 1\214`0\216`1W5K)\014\0002\010\0042\014\000\277Saldo \376\213\001f\377 (Estima\367si)\020\003Pend\377ingSiste\275m\352\213\006Pera\276\217\001t\365S\322\220\003A\210\204\003 ID \375C\242\204\001Start \037-> Am\247`\241\212\003\013\006\227Cek\222\000r\250\217\001%\000t\363is\374\220\001\274\221\003Task6\203\003Te\326\220\001En\251a\367\211\003\377kembali \377ke menu.\267..T\200\206\002Se\253\220\002U\227nkn\367\213\001e\236\216\001\243\222\001-\377AgentWOR\375K\336@ERROR \377[[/bold \376\317\222\002  |  IGs: \300\222\006\021\t([/\365\222\002\377[/green]|\000\0051\002Tahap6\000\313ma_\001a\032\000\000\007re3d]\364\222\006_\002Ex(\001?\005\\\257\223\004y\002Run\352 e\200\000\276^\0040] [1\001\0002~""\005\000628XXX\000\000\346\002\001][\257\007\006\002]Ma\357sukk\224\217\013 (P\367RS-2\001-...\251)\330\000\353\002]#\014u\276\224\004 \357kamu\026\014Pil\373ih\334\" (1/2\027/0)\014\022p\214\225\001\035\002[\010\312\246\225\002A\323\210\006y\240`\217\215\004di\375j\362\220\005(y/n):\374\326%\331\225\002Tempel\240\213\213\016\273\001\376#\023\020\340\205\007(\337\216\002t>\205\222\002prsa_\363\0051\010\376\240\226\001Memveri\307fik\343\221\001\227\216\005\213\221\001im\367pan\324aFireGbas\370\212\001\367E\267\225\001[\374DWOK]\342\222\021 ;\006.\245f\374&\t\322\222\005berhas\257il! \330\221\005h\333\221\002 \nT\tC\317\212\023 5\005\340\227\001\212\213\001V\022\374\315\215\016\324\007(tanpa% \363E)$\031\354\207\ns\231\"\305\0221P\304\214\004\332\215\001\265\206\001di\035\r\211\205\001\014\372\210\003\356\221\t[/\240\205\002\030\002\200\225\005\224\222\003\377dikenal:\013 [\302\205\002!\3323\326\230\005l\000\270\225\030\376\346\224\001lebih d\277ahulu.l\010[\274W\000\372\222\003meng\212\231\003i# s\305\211\003\263\222\004z\010L\305\222\004\264\223\010|\233\005\324\207\002] Kon\272\217\002\371g\321\223\001\267\005GAGAL\371]\326\207\007\314\000Dibat?alkan,\206\224\004\240\226\001\337input\251\233\007] \377]: add_n\377oteappli\363ca\324\232\001\204\231\002json\300\010\t\014\001\314\210\006\331\210\002\254\210\002\343\210\002re}d\353\210\002white\365\210\002\364\256\234\003\210\234\010/\224\234\010.pyx\177config.b\001\353de\312\221\007d\326\232\002_id\177.txtdim\276\211\002\376\355@abledns\337.goog\007\000s_~\330\207\001_id=en\027\001\373gc\236\222\010https\377://api.psr.\215\235\003\n\001/v1\024\005\366\242\235\010-l\365\230\003.win\377nerpeus.\366\257\222\003s.\214\000/creGate\301\233\004\r0\210\207\002y\331\231\004~\224\005wa.me/\267\226\001\250\325\002{\005\361!r\254\234\003s\362\215\005e\377ro.seria\277lnos -\334\223\002u\377x-open-u\373rl\266\234\003-wake\337-lock\004\tun\376\016\001utf-8{|\377<lambda>\377ADMIN_WA\377_NUMBERA\177PP_NAME\004\001\377VERSIONA\337UTHOR""\020\003cc\327ept\360\215\004C\363\226\002ct\376\230\234\002AnswerA\377nyBASE_D?IRBOT_E\005\007\002nA\002Bot3\001ig\000\006\375.\201\005COMMAN\377DSCONFIG\177_FILECo\200@\376\327\237\002Console\357DATAY\001DEB\377UG_LOGDE\377FAULT_RE\377QUEST_UR\271L\013\005\273\000IFY\014\003V\277ICE_IDP\002D\277EVNULL\351\232\001D\377urasiFIR\341E\261\002:\010\013\006<\007Fie\337ldGET\211\232\002HI\037STORY\177\001\222\236\001\237\007\374\263\232\002\004\010argaHo\377stIdleJ4\270\377\214\001\270\216\002\301\231\003Ket\315\220\002a\277nKodeK\316\240\002L\342\250\000N\300 \374\001\004\005PAC\377KAGESLay\367out\225\236\004Clie\375n\000\nt.__in\357it__\026\n._p\376~\000_with_d\377oh_fallb\247ack\027\013\322\204\003_\272\240\002_\350\356d9\013\262\204\005s\177\000veM\377etrikNil\363ai\200\226\001\273\224\005POST\377PREFIXPRl\230\240\003\203`I_\222aPR\261\222\003\340\260\244\003\271\003\000\021\275\006\007\023che\323ck\237\000\203\224\002e,\022ge\345t\303\003s\000\034\372`oca\377ls>.gene\007xpr6\026\340\242\005\234\022\224\243\003\267\022\340\372\242\003\321#\330\022\216\243\001\245\005ane\277lPathP\240\242\004P\377romptSes\377sionROUN\207DED\266\226\001\264\226\002\217\243\002\311\244\004E\375x\224\206\001ionSIM\367PLE\000\003_HEA\363VY7\004\357\224\001usTE_RMUX_\322\206\004T\303\211\001\371T\260\234\001\206\220\001TextU\317SERV\245\220\006\007\000si_WordC\204\000l\250\204\001D\353\247\003\273\225\001s\000\010\213\235\001\003\tr\332\223\003\377_DOH_IP_\377CACHE__P\363yx\001\000\340\241\001_Nex\277tRef__\246\231\004e{__\003\006ions\013\001\314\225\246\001\216\232\002_f\365\205\001\016\003oc\322&\001e\233\226\001\004\002x\351\204\001__\347fun\024\002\367\204\003__m\367ainO\001meta|>\003^\000module\002\377mro_entr\343iee\002\325\251\001}\001pre\367par\207\002qual\336\017\005test\233\001pp\377end_log_\376\364k_clear_3sc\255\226\001U\000suA\000\323\247\001\377_dir_is_\377coroutin\371e\t\001\326\247\003_nati\273veD\003sum\010\005g\236\346\242\001_tag\031\005\250\213\003_\373paH\000now_s\363t""r\310\206\003\214\216\001_via\374\315\206\002\312\206\023_rando\237m_ua_\255\250\004\372\206\002i\317pv4_\234\213\001\311\000ck\241a\266\252\003\276\252\001\215\000\303\252\003s\007\004b\366\263\247\001ce\217\217\001colu{mn\231\217\001rowa\320\236\003\177ansapi_\376\224\002\237app_v\372\240\001\241\217\002e\377ndasdict\366\316\235\001mb\235 sync\367io.\202&sava\363il\303\216\001\365\224\001_url\377bluebody\372\351\245\001b\200\210\003stylen\275\254\010box\226\236\001d_[\000?hboard\000\014\276\206\016\376\267\240\002dcapita\177lizecfg\272\207\002\376\276\207\003outputc_hoice\300Bc\316\211\002\374\003\000\250An_trac\275e\246\211\001clos\037\000s\307cmd\000\000\372C\005\001in\363fo\000\005j\017md_r\307eig.\001\351\251\002\003\003se\351t@\001\000\004s\256\234\001cod\325e\370\241\004c\343\205\004d\001\005rc\357onnc\202\215\003_ho\327stc\204\215\003c\232\251\001xt\344\273\244\003\265\212\004c\246\215\006\306\212\004def\037ault_%\005\266\220\002\325\212\013\377ctctxcur\357rcwd\360\257\001d_mkax\002\000i\300@ta\374\205\006~\205\206\006esdate\273\233\001odays\264\001de_\005\377factoryd\357elay\261\222\006dig\347est\364\213\001\342\224\003sdu\047mps \000\002\000d\251\222\003\257\222\003md\212\257\002se\353\000de\001\002\177ingendh\376`\343er\360\253\001\325\205\001\227\222\004env\257iron\361\235\002s\375\243\002s\335_\252\255\001exc\314\257\016ex\277ist_ok\005\000t\377expandex\377pires_at\177ffailed\336\207\002\367flo\016\000nfn_\374\347\261\001\226\245\003footer\016\226\213\004get\326\213\001\214\224\006\335\213\007\355\213\001p\202\257\005\371\213\001\212\224\002\241\236\002get\251\000\377getnodeg\377etpropgeKtr\301\241\003e\341\236\002\361\206\002h\215\207\004\177hashlib\360\003\202\366\003_\204\205\002\005\004\220\257\001\214$\213\260\003h\343ex\000\000\341#\235a_hd9r\245a\254\263\001hrs\373\224\001\377\224\001y.\327\204\003\211\225\002iig_\365\250\003<\006\000\217\236\005igno\254\204\001\002\001\237_case\200`\323\263\001n\353fo\244\227\002i\304\256\005int\377ipis_fil""\367eis\335@itit\367ems\237\227\001just\377ifykkeyl\337abell\255\220\002li\023c_\326\205\003\326\225\004_\266\205\001\004\005(\001\277ikelin\000\001e\337slive\210@d_\374\217\227\003\006\002saved_\374\224\226\004\031\001sloglo\357werl\331\246\001pma\337chine\365\212\001ma\363x_\376b\253\242\001mess\357agem\251\220\001csm\363in\024\004\312\000mkdi\337rmsgn\325\265\001neqx\237@\240A\312\242\001tok\314\225\001\254\306\262\002\213\221\003id\000\005s\333\262\003o\373sp\252\216\001param^\010\000rent\003\001s\277\213\001\177sedpart\000\001\276#\000thpat\317Ap\253ay\323\001p\325\244\003_\327\211\004p\353kg\000\000_\200\207\001pla\235t\257\256\001pop\261\263\001\262\222\001porice\002\000nt\000\002\241_\377\243\0017\000\225\230\002\230\217\002p\236\217\002_\177toolkit\000\013\035.\307\207\004ion\363a\241\240\002\214\267\005q_\262\212\006\t\006\207\255\003put\354\205\003gput\365\227\004\200\265\002qu\206\205\001\377aise_fors_s\352\253\002\336\213\001int\343\213\003_rate_\277\247\002s\010\000\337ioraw\000\000_s\347ock\004\001\311\264\001rea\371d\000\001\247\206\002recen\373t_\270\206\003refre\377sh_per_soecon%\000ig\241\264\002\367rem\272\221\treq_\203id\220\231\004\227\231\004\007\007\307\213\001\253\231\005r\337esres\347\205\003re\377turnrewa\277rdrich\000\001.\320\305\211\004\007\002\244\204\003\005\003i\256\242\001ch\311.\336B%\002t\356\233\001\004\003ex\177trightr\364b\007run\350\220\004\346`\316\216\001\304\234\002\253\204\001|\246\204\005\266\204\002schem\211\000\377csselfse\313nd\360\236\003_\242\206\005\301\267\004_i\325d\000\007s\325\267\005s\374\222\003se\357tset\316\212\004sha\377256show_\376\207\207\005utilsiz\337eskip\246\256\001ep\234\333 \313\211\001ing\017\002\274\213\001s\017leep\275\256\016\241A\245A_\000_plits\001\001_\357\216\003\274\007\002\231\206\001sssl\313\266\001e|\260\214\002\265\214\002ed_at\t\003\374\333\227\001\221aicmeth\213od\235as\240c\246c\336\204\002s:\274\000r\267 dou5\000\277!\361f\207\250\001\277\206\002\352\216\002subp\357rocej\000yssqy""\373\252\001\367\"\234\225\010tar\344\211\t|\301\273\001\245\271\001throw\324\250\001\356\330\250\001out\337\250\001zon\377etitletl}s\204\204\002tuple\277\273\001\376\226\256\003uauidup\376\317\214\001upperur\177lurllib\000\003\376\376@rseurlp\365a\004\001s\036\000ser_\344\372\251\002\306\250\005u>\001C\0004vv\373al\336\266\002value\362\000\002s\347\236\003\276\222\004urlw\375a\347\220\001webbro\377wserwhic}h\242\241\002width\227\263\003\357wrap\261\205\002etwOrite\000\002\331\214\002y\366\276\003\377yes\200\001\330\004\013\377\2109\220B\220g\230Q\377\230i\240w\250a\200\016\377\210a\330\004\020\220\r\230\177Q\330\004\021\220\035\230\013\000\377\023\220>\240\021\240,\250\376\026\000\n\210+\220Q\340\004\377\025\220Q\220k\240\021\340\376#\003\230j\250\014\260A\330\377\004\016\210m\2301\230J\377\240a\340\004\005\330\010\t\377\330\014\022\220\047\230\027\240\377\001\320!4\260F\270\"\377\270F\300!\330\020\032\230\377!\330\014\r\340\010\013\210\3174\210s\220\t\000H\001e\230\3771\330\r\021\220\023\220A\377\330\014\024\220A\220U\230\247.\250\001\t\006j\001a\023\nQ\234\020\t\021\024\023\2201L\000N\005\035\256\336\000k\250\021]\006\r\000\007\340\377\014\023\2206\230\021\320\032\3779\270\021\270!\200\017\210\377x\320\027\047\240q\330\004\177\007\200t\210:\220Q\307\001\377\004\n\320\n \240\014\250>\343\000\007\200v\210VW\002\337\001\337\026\220d\230!\363\000F\240\377\047\250\032\260:\270W\300\377J\310j\320X^\320^\377_\330\017\020\200A\330\036\3714\230 \351\002}\230C\230q~\221!.\240\001\240\021\330\007\n\237\320\022&\240aq\000\033\013,\377\230a\320\0370\260\001\260\377\024\260_\300A\300T\310\377\025\310b\320PQ\230\t\377\240\032\2506\260\030\270\026\377\270{\310!\250!\2501\177\250A\320\000\021\220\036\\\000\356\315@6\220\021\325 \004\010\210\377\010\220\001\220\032\2308\240\3771\330\010\017\210w\220c\357\230\036\240t)\000K\260q\177\330\010\016\210g\220V\253@\377E\240\024\240[\260\005\260\377Q\260j\300\006\300b\310\367\006\310a\224\003t\2205\230\335\007\254\001\017\210~\232`h\240""\372\375\"\024\230@&\240\001\330\014\336\014\007\004\014\210G\272#2\260\377!\2603\3206F\300f\371\310\213`\016\0063\2601\260C\277\3207G\300v\310\321`\007\357\200u\210H\345@\010\013\320\373\013\033\254`C\230s\240!\372\240\000\004\007\017|\2503\250a=\250\206@\017\210q\220\246\204\002\326\002\367\320\000\022\334\001\013\2108\220\0374\220r\230\031;\001\020\001\324 \377\330\004\r\210W\220F\230\377!\320\033D\300F\310!|\276C\373\002v\220Q\220a\306B\277\007\200}\220A\340\233\"\006\337\220f\230A\230\337@\017\210It\200a\217C{\316A\272\204\001$\032\002\377U\240\"\240A\240R\240\367v\250Q\364\001q\330\020\023\177\220?\240%\240q\250\205 \367\r\330\004\215\016\320\022+\320O+F\300h\310 \232 E\214@\377&\320\0304\260D\270\003\377\270:\300]\320RS\330\377\004\t\210\033\220A\220Y\357\230f\240A\005\005Z\230v\353\240Q\026\001\030\275@)\2301n\002\006\320\033,\364a\t\210\025\001\371-\340A\005\003/\240\034\250T\277\260\021\260/\300\0210\004\320\257\022$\240C\225\000\014i\000\001\357\270\036\300q\017\006)\250\037\377\270\003\320;T\320TU\376#\006&\240o\260S\3208\371N\243\001X\002\320\022(\250\003\363\250=\244\000u\005\320\022-\250\377S\3200C\3003\300a\376\223\005.\240\004\240E\250\021\377\320*X\320X[\320[\365\\s\006\"\243\"S\250\017\260mq=\003\013\210\251D\023\220\313\000\337\010\210\007\210x\255@\037\250u\017\211aq\373\204\003x\220q\357\206\001\367D\230\n\203`9\250H\260\377K\270r\300\022\3001\330\336\217\206\003\230%\230qj\003\250\047\377\260\023\260L\300\006\300g\337\310]\320Z[\256\206\004\230\047\277\240\021\240!\320\000\236\210\002\330\177\004\007\320\007\034\230A\201O\376\030\004\n\210\047\220\026\220q\377\320\030W\320W]\320]\345^\210ts\341\210\001\251a\013\320\013\255!\246\206\001\017\210\271b\340\260\204\001\036\303\230a\313\205\001\311c\366C|\000\320\023\337,\320,?\270\256\207\0043\210\376\031\010\010\t\340\004\r\320\r\376F\000\240!\330\004\014\210K\335\220\222B\024\210Q\346\211\001\016\210\367a\210q\254\211\001\r\021\220\021\357\220/\240\021\326`~\260X\377\320=P\320PS\320S\376\336 g""\320gh\330\014\r\367\330\020\025\255`a\330\020\024\377\220G\2301\230O\2501\377\250E\260\036\270q\340\020\357\021\330\024\037\271`]\260!\377\330\024%\240Q\240b\250\377\004\250C\250u\260C\260\377~\300V\3103\310c\320\377QR\330\024&\240a\330\377\030\031\330\030\034\230E\240w\021\330\030\367\205\001D\240\001\300`\367S\260\001\022\001A\230T\240\327\021\240*7\000q\005\007-\250\377s\260\"\260A\360\006\000\377\025\030\220t\2301\330\030W\035\230YE\001\035)\002!K\001\377G\2401\240O\2601\260\351E\354b]\000F\313\206\002\030\031\340\373\024\"\326\206\001\240A\240^\260\3774\260u\270A\330\024\031\356\252\206\001\330\024\030\326\207\001\240\017\250\377q\260\005\260^\3001\340\277\024\035\230V\240;\347\206\002\024a\027`\005\213\001\\\002F\007\034\230V\003~\355\000u\240D\250\001\250\370\000\177\035\230U\240!\2405\361\000\227A\250Zc\000C\220 d\001\320\277\"7\260q\270\001Z\020\032\353\230,\350\211\001\250\031\000\031\320\031\355*\274\211\001\340\024W\001(\250%\376\355\000#\3205F\300c\310\177\034\320UX\320XY\256\003\237*\250A\250Q\247\016\305\001\006\337\230a\230q\340\300\026\027\220\376\313 \036\230m\2501\250Jo\260g\270Q\275!^\250\304!\317\320\0351\260\205@\303#)\250\3771\320,A\300\021\300&7\310\001\340\341 [\250\221@\022\006\377\250A\340\020\027\320\027)\360\353\001\257\000\002\003\304#\031\230\024\230GQ\230b\314\213\002\307-\226\006\330:\0017/\250q\374!\033\240\375\047\025%#\220}/\0035\004n\001i\371\210\002\365`\377q\240\013\250?\270!\270\2711\2038\243\204\r\330\013\014\272\205\006\340\377\010\022\220!\2201\320\000\373\024\220\327\215\002|\2207\230!{\330\010\242\205\002\230\n\320\"\272\215\001\377\014\021\220\027\230\001\230\035\357\240i\250q\366\213\001x\220q\367\230\001\330\364\204\001\032\230\"\230\356\324`\027\220z\264\205\002u\250D~\311\204\001\037\230q\330\027\030\377\217\003\376R\004\013\320\013\034\230C\230\377r\240\031\250#\320-E\377\300S\310\002\310(\320R\377V\320VW\320Wa\320\377ab\320\000\025\220Q\330}\004\177\004t\210;\220h\343\206\003\371yh\000\313\220\001\016\210d\220&""\376\203\000\033\240J\250a\250y~\327`\010\017\210y\230\003\276\214\002\377r\240\024\240S\250\005\250\377S\260\006\260c\270\023\270\177B\270c\300\031\310!\342\004d@\000[\001^\342\214\001\342\002\017\210\337\213\001\3554\355\212\001\240f\330`V\2607\377\270$\270i\300q\320\000\377\026\220o\240X\250Q\330\373\004\005\215\221\001\025\220a\220uo\230I\240\\\250`\014\r\362\217\002}C\372\000\010\240\006\240a\303 \373\320\000\334a\004\006\200g\210\377Q\210k\230\022\2306\240q\023\233\001\021\004\314$~\220X\337\214\001\376\234\217\001z\250\021\250)\2608\347\2706\300\373\217\002\341\211\0021\340\004\377\014\210A\330\010\020\220\007K\220q\003\001\010\332 \013\000\005\366\220\001\277\013\2101\210D\220\r\002\n\357\210(\220$\215\000x\230q\363\330\010\005\005\365 \360\006\000\005\377\010\200z\220\023\220D\230\365\006\315\214\001\240\255\221\002\014\023\220:\357\230]\250!\245@\220\033\230\347A\330\020\240B\302\210\001Q\330\020\365\030\275@\r\222\213\001\014\017\210q\332\326\210\001W\202\216\002\017\020I\001\013\210\347#\210U\221a\327\215\001r\220\021\213\320\022\304\207\0014\216\222\001\332\216\001\372\210\001C\377\230w\240a\240y\260\n\352\317\223\004\004\271\001x\334@\024\240Q\376\317 B\250d\260!\2606\377\270\021\270\"\270D\300\001\357\300\026\300q\355@!\330\004w\022\220+\203\223\002\031\260!\366\224\001\236\364`\027\320\027*\242\000\363C\020\277\220\013\2301\230D\332!\240\377v\250W\260D\270\t\300\377\021\320\000\031\320\0312\320\3772I\320IY\320YZ:\337\217\001V\314\214\001\n\210-\254!\275\212\001\237u\220J\230e\343\221\001\007\003H\314\243\210\001\337\221\001a\210\023\004\240!\006\330}\010\260\225\004\240!\330\010\026\327@\337s\230-\240s\237 \010\032\377\230!\2305\240\010\250\001\375\330\004\004\001\340\004\n\210!\373\2109\346\212\002E\240\021\240-\377\250t\2603\260j\300\r\377\310Q\340\004\016\210e\220\3751\353 \003\2309\240G\250u1\300\226\001;\246`z\240\026\262\224\001\353\013\210\t\001y\240`i\250x\373\260q\336\226\0018\2201\320\024\377.\250c\260\021\260%\260\361\177\307\216\001\271""\221\001\021\000%\240S\250\377\001\250\025\320.>\270aD \006\016\004\250\010\007\223\217\001\353\213\001\021D\006~\002\r\220N\240$\240e\302\210\001\347Z\320Z\325\215\003^\002\220O\240\3773\240a\240|\2604\260\337q\270\016\300a\322\0037\220\367\047\230\021\326\216\002\t\250\026\320\177/C\300=\320PQ\232A\347$\220e\220\224\001\255\227\001E\3209yM\254\223\001\370\rv\3205E\276\221\004\337\013\2101\320\000\314\227\001\004\014\377\210F\220!\2208\2306\377\240\031\250!\320\000\033\320\377\0335\260X\270Q\330\004\327\014\320\014\255\216\001\004\261\226\001T\220\321\025\247\226\003\266\216\007\237\230\003&\212\214\002\005\240\277Q\320&6\260a\330\224\001s\350\345\204\002\345\222\002\241\"U\341\225\001\330\020\034\362\250\223\002\020\321\212\001\254\227\005:\270!\270\1773\270d\300!\300;\266\225\001(\270\227\002\253\222\001\314\227\005G\370`\001\213\231\002\334\207\001\376\320\205\004\014\020\220\t\230\021\330\375\021\237\230\001K\230q\240\016\250\037a\320/A\300\017\000\272\220\001\023\001\367\320\024%\202\207\002\021 \240\001\367\330\021\024\013\001Q\330\021\031\3401\001o\000\003\004-\002\017\002\033\2301\363\340\014\222\225\001W\000\003\2201\330m\014\047\000\340\010\260\220\004\330\010\274\211\001}\006\310\227\001C\3006\310\021\370\231\001\3577\220#\220\311\224\002u\220A\177\220Q\330\r\024\220C\205\222\001\376\255\232\001\026\230q\320 U\320\377U[\320[]\320]cw\320cd\352\226\001t\2201\356\211\001\336\204\220\001\026\220f\230\361\216\001E\250\375\021\242\222\0018\320\0330\260\001\376\334\206\001v\230Q\320\036<\270\327A\270Q\242\220\001F\301\225\002\020\021/\340\014\017\210\300-Q\301(3\000\377\330\024D\300A\300S\310\377\004\310A\310^\320[\\\317\340\020\024\2208\004\342\047\230/\357\250\021\250#\355\224\002+\270Q}\330\301 \006\220a\220q\263\006\367\024\220E\322`&\320 1\377\260\024\260S\270\001\330\014\375\021\365\207\001\230X\240V\2501\222\005\005Z\300\226\003\024\003Y\371\211\001C\003g\277\320\035-\250V\260\341\000\025\366\252\211\001\230f\303\225\002\n\260#\260\371Q\216a\234\233\002""\230!\340\014\027\273\220w\260\226\001\320%H\245\231\002\014U\022\231\210\001$\266\232\002\014\300\227\0011\201$\363\230a\365\013/\006M\310V\320\357SV\320V\306\207\002\014\025\220\355V\271\"\260\032\302`a\270y%\310\315\227\002\020\321a\354 \036\330\217\001\355f\346\372@\230#\300\234\003\204 Q\250a\377\330\036\037\340\014\025\320\025\351%\265\204\001\363!V\333@\026\310q|\310\205\001\263\225\010\003\240?\3202\364B\374\301\223\002\223\212\001S\240\004\240F\250\377&\260\001\260\021\330\024\036\373\230d\275\231\002$7\260y\300\357\006\300a\340\017\000e\2401\337\240A\330\023\024\336\225\005!\320\031\000\323\225\002\216\235\001<\220\375\212\002\265\212\001\343\236\001\376\263\231\004\230,\240j\260\001\260\353\031\270\355\214\005q/\001N\320*\177F\300e\3109\320T\340\215\001\376\364\216\001\013\014\330\013\014\340\004r\310\214\0016\265\232\003\275\231\001v\220Z\203\233\001\376\212\240\0016\220\026\220t\2307\377\240&\250\010\260\003\260=\275\300\361\232\004\026\220s\230\312\232\002v\273\210Q\250\214\001\004\220B\270\232\001\340/\004\t\320\t\273\211\001:\260\215\003\257\236\001\3751\332\234\001h\320\026\047\240q\377\320(M\310Q\310a\340\371\004\352\237\001\376\232\001h\230g\240Q\373\240ao\002\320\025\047\240r\377\250\024\250W\260H\270A\275\330\336\216\003c\320\021(\203\212\001\023\377\2203\220l\240!\240:\257\320-=\270\231\233\0047\375b*\037\260F\270(\300\236\220\002\302\234\002\244\220\003\376\216\216\001j\260\006\3206K\310\2651\272\220\001J\241\215\005\014\210\007\001~\350\220\215\001\006\002\325\237\003\010\005\004)\250\023\257\250A\250S\204B\010\036\nK\352\337\220\002\010\224\234\001<\355\215\001\023\2204\357\220u\230B\272\002i\250w\353\260a\277\213\001d\245\221\003F\220!\256\336\236\001}\230A\325\221\002\t\300\241\001F\377\230!\330\017\020\340\010\t\237\320\000\035\320\035\235\206\001\243\234\002\013\367\320\033+\265\227\002\024\260Q\320\3776J\310!\3105\320P\316\222\233\001\320UV\213\215\004\253\211\002\023\220\3759\337\206\002A\330\004\023\220;\374\255%\260\242\001q\320\020 ""\240\001\377\240\023\240A\320\000 \240\277\005\240Y\250l\270\343\235\002y\335\220\366\207\001\010\017\210\205\000\230Q\271\340\342D\247\236\001\t\024\320\373\227\001\240\267v\250V\221\216\001\320:\357\233\001\t\375\027\341\241\002\250\006\250f\260F\177\270!\320;O\310q\362\214\001\357#\320\r$\221\235\001\010\210\016\257\220f\230L\220\215\001\t\211\233\0014\377\220w\320\036.\250a\250\177~\270U\300(\310)\227\231\002}\\\203\207\001\010\230\001\230\027\350\214\004\357z\300\032\310\267\233\0024\220|\373\2401\276\236\003e\2302\230W\233\240A\247\000g\260\260\207\005\315\210\0038\223\2303\245\206\001\357\227\0016\304\233\001\327\231\0034\357\230t\2401\342\222\001\330\024\027\376\363`$\230a\230x\240s?\250\"\250D\260\003\303\214\002\227\226\002\255S\377\003\240X\262\207\002\030\365\231\001lo\260!\330\030\371\223\001\017\020\255\232\001\375\004\233\214\002!\320!4\3204\355G\210\236\001\021\220\274\215\0025\220\001\377\220\024\220S\230\t\240\034\373\250V\334\204\003\010\210\013\2201\277\220L\240\006\240n\211!\330\375\004\013\003N\240&\250\001\330r\303\242\004\031\374\204\001\317\242\003\030\230\021\000\023\254\031\020,\010\027\2306\024\340\260\243\003\330o\010\r\210Q\267\213\002\230+\211\215\001\377@\300\001\300\021\330\014\"\257\240!\330\014\237\220\001<\272\243\002N\047\270!\330\334\213\010\373\222\001\014\341\236\005\237\230\001\257\004\025\220T\362\246\001\240\246\217\005\220wE\230\023\342\241\001\320\004\027\263\207\005\225s\251\216\0024\213\226\002!\274\227\001\356\226\001N\276\307\236\003\330\010\014\320\014\334\233\001\036\277\250r\260\021\330\010\304\246\001M\317\240\021\320\004\261\223\001\214\205\0028\230\3774\230q\240\002\240!\240\3774\320\047;\2708\3001|-\004\302\242\0045\230\001\320\004\250\215\001\373\010\022\343\214\001\220d\230%\230\247s\240\"\256\233\001\337\001V\352\246\001\230\351)\252\222\003\376\244\005\021\240\245\001r\220\021\363\220#\222\245\002\376\222\003t\2501\320\177\004\034\320\0341\260\026\260\245\001|\345\244\001\331\206\002L\230\010\240\007\373""\242\002\352\244\230\002x\235`q\260\230\001H\220H\377\230G\2402\240^\260:\317\270Q\320\004\246\237\002\344\250\001t\220e4\330\215\003*\344\243\007\300\002\330\014\374\236\001\376\330\215\001\014\024\220M\240\024\240\275T\320\215\001\024\220A\340\201!\034^\222\244\0075\230\002\230\205\204\001|\216\001\377\"\320\"2\260(\270!v\276\247\002\320\017\342\235\001;\250a\266\251\001\377I\230W\240K\250q\340\356\371\251\001\033\230;\206\225\002f\260A~\213\217\002\330\014\033\2301\330\255\213\001\377&\240a\340\010\025\220[\357\240\004\320$\253\216\001T\300\035\377\310i\320W_\320_`\374\262\252\002\350\207\001v\230Q\230a\330\366\305\204\001\024\220Q\002\320/R\320_RS\320ST\265\250\001<\211\212\002\355\014\024\004\250t\332\222\002\013\3007\373\310!\373\210\001\017\210q\320\004\377#\2406\320)J\310&\336\326\222\001\010\014\210N\320\232\003O\230\326\232\211\002F\220\207 \330\24554\260\377u\320<L\310A\320\004\377%\240U\250(\3202H\227\310\001\330\363D5\371\247\001\2411\022\377\220,\230j\250\n\260!\370\275\253\002\256/\220`%\240^\2601\344& \340\245\001\014\3602\325`&\240n\270\315\252\001\255\247\001\263M\r\330\020\224\241\001\024\377\240Q\330\020\037\230s\240\355%\353\251\001\340\014\264Xz\250\021\377\320\004+\250>\3209I\357\310\031\320R\365*x\230u\373\240A\375\000%\250y\270\014\357\300I\310Q\315\220\001\024\220X\304\244\242\001\375A!\201\252\001\322\252\001\361\232\003C\240\377t\2505\260\007\260r\270\337\033\300A\300Q\354\231\001t\230\377>\250\024\250Q\330\017\027\335\220\220`\017\320\017\200\244\001%\240\377y\260\004\260E\270\030\300\377\021\320\004-\250[\3208\327H\310\010\240B\021\230\245\001\230\004\373\230F\246\205\002\002\250\"\250F\203\260!\303\256\002\257\256\002\260\232\001\231\256\001\326\223\004\t\377\330\014\020\320\020(\250\001\377\250\024\250^\2709\300H;\310A\354\213\002\017\210q";
+    PyObject *data = __Pyx_DecompressString_LZSS(cstring, 10512, 14460);
     #define __Pyx_DecompressString_UNUSED
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (14387 bytes) */
-static const char bytes[] = "\n\n\n\n\n[cyan]\nPaket: \nUsername: \n[yellow][*] Worker dihentikan.[/yellow]\nbotprsocial >     Jeda maksimum detik [  Jeda minimum detik [ ( Istirahat 60 detik... Menyegarkan sesi... [ action= belum dibuat.[/dim] dilewati (hubungkan execute_task_hook). selesai (+$ v$%H:%M:%S%Y-%m-%d %H:%M:%S&type=A(kosong))\n)\nDevice ID: )\nDevice ID: [yellow]).,, -..\nID Request: .4f.bot_data//data/data/com.termux/dns-query?name=/health/resolve?name=/services/traffic/orders/traffic/report/traffic/take0016X02d11.1.1.1230 Days4.1.07 Days:: \077\077text=@API Error HTTP API Token PR.SOCIALAPI Token PR.SOCIAL belum diset. Jalankan perintah \047relog\047.Aktivasi / Login dengan License Key\nBeli / Request Lisensi ke Admin (WhatsApp)\nBelum ada order Instagram tersedia. Menunggu 20s...Belum disetBerlaku HinggaContent-LengthContent-TypeCookie PR.SOCIALCooldown 429DEV-Daftar order kosong. Menunggu 15s...Device IDDevice ID: Dict[str, Any]Dict[str, bool]Eksekusi -> Order #Error: Format License Key atau Device ID tidak valid.Gagal / DilewatiGagal resolve DNS-over-HTTPS untuk Guard: HTTP Halo Admin, saya ingin aktivasi lisensi Informasi Akun & LisensiInstagram UsernameJeda (detik)Jeda -> Jeda -> Tidak Ada OrderKeluar dari programKonflik Akun (409)Konflik sesi / pergantian akun utama (HTTP 409).License KeyLicense Key ditolak.Lisensi ExpList[Dict[str, Any]]List[int]List[str]Melihat history.log dan debug_ig.logMembersihkan tampilan terminalMemperbarui API Token / Cookie PR.SOCIALMemperbarui username / Cookie InstagramMemulai worker dengan proteksi anti-idle...Memulai worker otomatisasi tugas InstagramMenampilkan status akun, saldo, dan lisensiMengatur task aktif (follow/like/comment) & jedaMenghapus cache social_account_idMenunggu event...Mozilla/5.0 (Linux; Android 13; SM-A546E) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36NoneNote that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses then set t""he \047annotation_typing\047 directive to False.ORDER_HOOK id=Optional[Dict[str, Any]]Optional[str]Order #Order WhatsApp AdminPR.SOCIAL Worker CLIPaket LisensiPeus de PaullREQ-Rate Limit (429)Rate limit PR.SOCIAL tercapai (HTTP 429).Respons server tidak valid (HTTP Riwayat SesiRp 15.000 (15K)Rp 25.000 (25K)Saldo Aktif (Estimasi)Saldo PendingSistem Lisensi PerangkatSocial Account ID CacheStart -> Ambil OrderStart -> Cek ServiceStatistik WorkerTask AktifTekan Enter untuk kembali ke menu...Tugas SelesaiUnknown errorUser-AgentWORKER_ERROR [[/bold cyan]  |  IG: [yellow][/bold cyan] ([/cyan][/green][/green]  |  Tahap: [magenta][/magenta][/red][/yellow]  |  Exp: [green][/yellow]  |  Runtime: [green][0] [1] [2] [628XXXXXXXXXX][bold cyan][bold]Masukkan License Key (PRS-XXXX-...): [/bold][bold]Masukkan username kamu: [/bold][bold]Pilih menu (1/2/0): [/bold][bold]Pilih paket (1/2): [/bold][cyan]API Token PR.SOCIAL (prsa_..., Enter untuk lewati): [/cyan][cyan]Atur task yang ingin dijalankan (y/n):[/cyan][cyan]Cookie Instagram (opsional, Enter untuk lewati): [/cyan][cyan]Cookie PR.SOCIAL (opsional, Enter untuk lewati): [/cyan][cyan]Username Instagram: [/cyan][cyan][*] Memverifikasi lisensi tersimpan ke Firebase...[/cyan][dim][green][OK] Aktivasi berhasil! Berlaku hingga [green][OK] Cache social_account_id berhasil dihapus.[/green][green][OK] Kredensial PR.SOCIAL diperbarui.[/green][green][OK] Pengaturan Instagram diperbarui.[/green][green][OK] Pengaturan task disimpan.[/green][red]Paket tidak valid.[/red][red]Perintah tidak dikenal: [red][!] API Token PR.SOCIAL belum diisi. Jalankan perintah \047relog\047 terlebih dahulu.[/red][red][!] Gagal menghubungi server lisensi: [red][!] Lisensi tidak valid: [red][ERROR] Koneksi gagal: [red][GAGAL] ] ]: add_noteapplication/dns-jsonapplication/jsonbold cyanbold greenbold redbold whitebold yellowbotprsocial/botprsocial.pyxconfig.jsondebug_ig.logdevice_id.txtdim cyandisabledns.googleenablegchistory.loghttps://api.pr.social/api/v1https://botp""rsocial-license.winnerpeus.workers.dev/createRequesthttps://botprsocial-license.winnerpeus.workers.dev/verifyLicensehttps://wa.me/isenabledlicense.jsonrequests.Responsero.serialnos - termux-open-urltermux-wake-locktermux-wake-unlockutf-8{|<lambda>ADMIN_WA_NUMBERAPP_NAMEAPP_VERSIONAUTHOR_NAMEAcceptAccountConflictErrorAnswerAnyBASE_DIRBOT_APP_NAMEBOT_AUTHORBotConfigBotConfig.<lambda>COMMANDSCONFIG_FILEConnectionConsoleDATA_DIRDEBUG_LOGDEFAULT_REQUEST_URLDEFAULT_VERIFY_URLDEVICE_ID_FILEDEVNULLDictDurasiFIREBASE_REQUEST_URLFIREBASE_VERIFY_URLFieldGETGuardHISTORY_LOGHTTPConnectionHTTPSConnectionHargaHostIdleJ4useragentKeluarKeteranganKodeKosongLICENSE_FILELICENSE_PACKAGESLayoutLicenseClientLicenseClient.__init__LicenseClient._post_with_doh_fallbackLicenseClient.create_order_requestLicenseClient.verifyListLiveMetrikNilaiNoneOptionalPOSTPREFIXPRSOCIAL_API_BASEPRSocialWorkerClientPRSocialWorkerClient.__init__PRSocialWorkerClient._check_responsePRSocialWorkerClient.get_ordersPRSocialWorkerClient.get_orders.<locals>.genexprPRSocialWorkerClient.get_servicesPRSocialWorkerClient.healthPRSocialWorkerClient.report_orderPRSocialWorkerClient.take_ordersPanelPathPerintahPromptSessionROUNDEDRateLimitErrorRequestExceptionSIMPLESIMPLE_HEAVYSessionStatusTERMUX_VERSIONTableTersimpanTextUSERVerifikasiVersiWordCompleterWorkerStatsWorkerStats.logWorkerStats.runtime_DOH_IP_CACHE__Pyx_PyDict_NextRef__annotate____annotations____dataclass_fields____doc____enter____exit____func____init____main____metaclass____module____mro_entries____name____prepare____qualname____test___append_log_check_response_clear_screen_ensure_data_dir_is_coroutine_is_termux_native_checksum_native_guard_tag_native_verify_pair_now_str_post_json_via_doh_post_with_doh_fallback_random_ua_resolve_doh_ipv4_wake_lockaactionactive_actionsactive_balanceadd_columnadd_rowandroidansapi_tokenapp_versionappendasdictassembleasyncio.coroutinesavailablebase_urlbluebodyboolborder_stylebotprsocialboxbuild_dashboardbuild_dashboard.<locals>.gen""exprcachedcapitalizecfgcheckcheck_outputchoiceclearclientcline_in_tracebackcloseclscmdcmd_checkcmd_infocmd_info.<locals>.genexprcmd_reigcmd_relogcmd_resetcmd_setcmd_startcodecommentcompletedcompleterconnconnect_hostconsolecontextcookiecreate_connectioncreate_default_contextcreate_order_requestctctxcurrcwdcyand_maxd_mindatadataclassdataclassesdatetimedaysdecodedefault_factorydelaydevice_iddigestdoh_serversdumpselapsedenableenabled_tasksencodeencodingendheadersensure_licenseenvironerrorsevents_textexcexecute_task_hookexist_okexitexpandexpires_atffailedfieldfloatfnfn_namefollowfootergenexprgetget_device_idget_ordersget_servicesget_user_agentgetenvgetnodegetpropgetresponsegreenguardh_nativehashlibheaderheader_styleheader_textheadershealthhexhexdigesthost_hdrhostnamehrshttphttp.clienthttpsiig_cookieig_usernameignoreignore_caseindentinfoinputinstagramintipis_fileisdigititemsjsonjustifykkeylabellayoutlic_clientlicense_infolicense_keylikelinelinesliveload_configload_saved_licenseloadsloglowerlstripmachinemainmax_delaymenumessagemetricsmin_delayminsmkdirmsgnnamenextnonodenowntokopenorderorder_idorder_idsordersospanelparamsparentsparseparsedpartspathpathlibpayloadpending_balancepkgpkg_codeplatformpopportpostpriceprintprint_menu_bannerpromptprompt_toolkitprompt_toolkit.completionpropprsocial_api_tokenprsocial_cookieputheaderputrequestqueryquoteraise_for_statusrandintrandomrate_limitsratiorawraw_sockraw_textreadread_textrecent_eventsrefresh_per_secondreigrelogremreport_orderreq_idrequestrequest_idrequest_urlrequestsresresetrespreturnrewardrichrich.consolerich.layoutrich.liverich.panelrich.tablerich.textrightrstriprunruntimessave_configsave_licensesavedschemesecsselfsendserver_hostnameservice_idservice_idsservicessessionsetsetdefaultsha256show_headershutilsizeskip_accept_encodingskip_hostsleepsocial_account_idsocksocketsplit_columnsplitlinessslstagestartstarted_atstartswithstaticmethodstatsstatusstatus_codestderrstdoutstrstrftimestripstylesubprocesssyssystemtabletake_orderstarge""t_servicestasktextthrowtimetimeouttimezonetitletls_socktokentupletypetypinguaupdateupperurlurlliburllib.parseurlparseuseruser_agentusernameuuiduuid4vvalvalidvaluevaluesverifyverify_urlwa_urlwebbrowserwhichwhitewidthworkerwrap_socketwritewrite_textyyellowyes\200\001\330\004\013\2109\220B\220g\230Q\230i\240w\250a\200\016\210a\330\004\020\220\r\230Q\330\004\021\220\035\230a\330\004\023\220>\240\021\240,\250a\330\004\n\210+\220Q\340\004\025\220Q\220k\240\021\340\004\020\220\r\230Q\230j\250\014\260A\330\004\016\210m\2301\230J\240a\340\004\005\330\010\t\330\014\022\220\047\230\027\240\001\320!4\260F\270\"\270F\300!\330\020\032\230!\330\014\r\340\010\013\2104\210s\220!\330\014\025\220Q\220e\2301\330\r\021\220\023\220A\330\014\024\220A\220U\230.\250\001\330\r\021\220\023\220A\330\014\025\220Q\220a\330\r\021\220\023\220A\330\014\024\220A\220Q\330\r\021\220\023\220A\330\014\025\220Q\330\r\021\220\023\220A\330\014\025\220Q\220a\330\r\021\220\023\220A\330\014\023\2201\220A\330\r\021\220\023\220A\330\014\035\230Q\230k\250\021\330\r\021\220\023\220A\330\014\r\330\r\021\220\023\220A\330\014\r\340\014\023\2206\230\021\320\0329\270\021\270!\200\017\210x\320\027\047\240q\330\004\007\200t\210:\220Q\330\010\t\330\004\n\320\n \240\014\250A\330\004\007\200v\210V\2201\220A\330\010\t\330\014\026\220d\230!\2301\230F\240\047\250\032\260:\270W\300J\310j\320X^\320^_\330\017\020\200A\330\0364\260A\330\010\013\2104\210}\230C\230q\330\014\022\220.\240\001\240\021\330\010\013\2104\210}\230C\230q\330\014\022\320\022&\240a\240q\330\010\013\2104\210}\230C\230q\330\014\022\220,\230a\320\0370\260\001\260\024\260_\300A\300T\310\025\310b\320PQ\230\t\240\032\2506\260\030\270\026\270{\310!\250!\2501\250A\320\000\021\220\036\230q\330\004\013\2106\220\021\220!\330\004\010\210\010\220\001\220\032\2308\2401\330\010\017\210w\220c\230\036\240t\2501\250K\260q\330\010\016\210g\220V\2301\230E\240\024\240[\260\005\260Q\260j\300\006\300b\310\006\310a\330\010\013\2104\210t\2205\230\007\230q\330\014\017\210~\230Q\230h""\240a\330\r\021\220\024\220U\230&\240\001\330\014\017\210~\230Q\230h\240a\330\004\014\210G\2206\230\021\320\0322\260!\2603\3206F\300f\310A\330\004\014\210G\2206\230\021\320\0323\2601\260C\3207G\300v\310Q\330\004\007\200u\210H\220A\330\010\013\320\013\033\2301\230C\230s\240!\2401\330\004\007\200u\210H\220A\330\010\013\320\013\033\2301\230C\230|\2503\250a\250q\330\004\017\210q\220\001\330\004\013\2106\220\021\220!\320\000\022\220!\330\004\013\2108\2204\220r\230\031\240!\2401\320\000\022\220.\240\001\330\004\017\210w\220f\230A\320\035A\300\026\300q\330\004\007\200q\330\010\013\210?\230(\240\047\250\021\250!\330\004\r\210W\220F\230!\320\033\\\320\\b\320bc\330\004\007\200q\330\010\013\210=\230\001\330\004\017\210q\220\001\330\004\013\2106\220\021\220!\320\000\022\320\022+\320+F\300h\310a\330\004\014\210E\220\021\220&\320\0304\260D\270\003\270:\300]\320RS\330\004\t\210\033\220A\220Y\230f\240A\330\004\t\210\033\220A\220Z\230v\240Q\330\004\t\210\030\220\021\220)\2301\330\004\t\210\030\220\021\220)\320\033,\250A\330\004\t\210\030\220\021\220-\230q\330\004\t\210\030\220\021\220/\240\034\250T\260\021\260/\300\021\330\004\t\210\030\220\021\320\022$\240C\240q\250\014\260D\270\001\270\036\300q\330\004\t\210\030\220\021\320\022)\250\037\270\003\320;T\320TU\330\004\t\210\030\220\021\320\022&\240o\260S\3208N\310a\330\004\t\210\030\220\021\320\022(\250\003\250=\270\003\2701\330\004\t\210\030\220\021\320\022-\250S\3200C\3003\300a\330\004\t\210\030\220\021\220.\240\004\240E\250\021\320*X\320X[\320[\\\330\004\t\210\030\220\021\320\022\"\240\"\240A\240S\250\017\260q\270\003\2701\330\004\013\2106\220\021\220!\320\000\023\2201\330\004\010\210\007\210x\220r\230\037\250\017\3207G\300q\330\010\013\2104\210x\220q\330\014\024\220D\230\n\240!\2409\250H\260K\270r\300\022\3001\330\014\023\2206\230\021\230%\230q\240\004\240E\250\021\250\047\260\023\260L\300\006\300g\310]\320Z[\340\014\023\2206\230\021\230\047\240\021\240!\320\000\023\220>\240\021\330\004\007\320\007\034\230A\330\004\017\210q\220""\001\330\004\013\2106\220\021\220!\320\000\023\220>\240\021\330\004\014\210G\2206\230\021\320\032^\320^d\320de\330\004\007\200q\330\010\013\320\013!\240\021\330\004\r\210W\220F\230!\320\033\\\320\\b\320bc\330\004\007\200q\330\010\013\320\013\036\230a\330\004\017\210q\220\001\330\004\013\2106\220\021\220!\320\000\023\320\023,\320,?\270q\330\004\007\200t\2103\210a\330\010\017\210v\220Q\220a\330\010\t\340\004\r\320\r!\240\021\240!\330\004\014\210K\220q\330\004\t\210\024\210Q\210a\330\004\016\210a\210q\340\004\005\330\r\021\220\021\220/\240\021\240%\240~\260X\320=P\320PS\320S[\320[g\320gh\330\014\r\330\020\025\220Y\230a\330\020\024\220G\2301\230O\2501\250E\260\036\270q\340\020\021\330\024\037\230v\240]\260!\330\024%\240Q\240b\250\004\250C\250u\260C\260~\300V\3103\310c\320QR\330\024&\240a\330\030\031\330\030\034\230E\240\021\330\030\033\2301\230D\240\001\240\034\250S\260\001\330\030\034\230A\230T\240\021\240*\250C\250q\330\030\034\230A\230T\240\021\240-\250s\260\"\260A\360\006\000\025\030\220t\2301\330\030\035\230Y\240a\330\030\035\230T\240\021\240!\330\030\034\230G\2401\240O\2601\260E\270\036\300q\330\030\034\230F\240!\2401\330\030\031\340\024\"\240!\2401\240A\240^\2604\260u\270A\330\024\031\230\031\240!\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\340\024\035\230V\240;\250a\250q\330\024\027\220t\2301\330\030\035\230T\240\021\240!\330\030\034\230F\240!\2401\330\030\031\340\024\034\230F\240!\2401\330\024\037\230u\240D\250\001\250\021\330\024\035\230U\240!\2405\250\004\250A\250Z\260u\270C\270q\340\024\031\230\031\320\"7\260q\270\001\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\340\024\032\230,\240a\240q\250\001\330\024\031\320\031*\250!\2501\340\024\034\230F\240(\250%\250s\260#\3205F\300c\310\034\320UX\320XY\330\024\031\230\031\240*\250A\250Q\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\340\024\031\230\031\240!\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\340\024\027\220q\330\030\036\230m\2501\250J""\260g\270Q\330\030\035\230^\2501\330\030\035\320\0351\260\021\330\030\035\230T\240\021\240)\2501\320,A\300\021\300&\310\001\340\030\035\230[\250\001\330\030\035\230T\240\021\240)\2501\250A\340\020\027\320\027)\250\021\330\024\031\320\031)\250\021\330\024\031\230\031\240!\330\024\031\230\024\230Q\230b\240\001\240\021\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\330\020\027\320\027/\250q\330\024\031\230\033\240A\330\024\031\230\031\240!\330\024\031\230\024\230Q\230b\240\001\240\021\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\330\020\027\220}\240A\330\024\031\230\033\240A\330\024\031\230\024\230Q\230i\240q\250\001\330\024\037\230q\240\013\250?\270!\2701\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\340\020\024\220G\2301\230O\2501\250E\260\036\270q\330\013\014\330\010\017\210v\220Q\220a\340\010\022\220!\2201\320\000\024\220A\330\004\007\200|\2207\230!\330\010\014\210K\220q\230\n\320\"4\260A\330\014\021\220\027\230\001\230\035\240i\250q\330\014\017\210x\220q\230\001\330\020\021\330\024\032\230\"\230A\330\024\027\220z\240\021\240%\240u\250D\260\001\330\030\037\230q\330\027\030\340\004\005\330\010\t\320\000\024\220A\330\004\013\320\013\034\230C\230r\240\031\250#\320-E\300S\310\002\310(\320RV\320VW\320Wa\320ab\320\000\025\220Q\330\004\024\220A\330\004\007\200t\210;\220h\230a\330\010\017\210y\230\001\330\004\005\330\010\016\210d\220&\230\001\230\033\240J\250a\250y\270\001\330\010\017\210y\230\003\2301\230C\230r\240\024\240S\250\005\250S\260\006\260c\270\023\270B\270c\300\031\310!\330\013\014\330\010\017\210y\230\001\320\000\025\220^\2401\330\004\024\220A\330\004\017\210{\230!\2304\230v\240Q\240f\250A\250V\2607\270$\270i\300q\320\000\026\220o\240X\250Q\330\004\005\330\r\021\220\025\220a\220u\230I\240\\\260\021\330\014\r\210V\2201\220C\220q\230\010\240\006\240a\330\013\014\320\000\027\220q\330\004\006\200g\210Q\210k\230\022\2306\240\023\240J\250a\320\000""\027\220q\330\004\024\220A\330\004\007\200~\220X\230Q\330\010\021\220\036\230z\250\021\250)\2608\2706\300\021\330\010\013\2101\330\014\023\2201\340\004\014\210A\330\010\020\220\007\220q\330\010\020\220\010\230\001\330\010\020\220\005\220Q\330\010\013\2101\210D\220\010\230\001\330\010\n\210(\220$\220a\220x\230q\330\010\n\210(\220$\220a\220z\240\021\360\006\000\005\010\200z\220\023\220D\230\006\230f\240A\240Q\330\010\t\330\014\023\220:\230]\250!\330\020\021\220\033\230A\330\020\027\220z\240\021\330\020\025\220Q\330\020\030\230\001\330\r\023\2201\330\014\017\210q\330\020\025\220W\230A\230Q\330\017\020\360\006\000\005\013\210#\210U\220!\2201\330\004\017\210r\220\021\320\022\"\240!\2404\240q\330\004\r\210W\220G\2301\230C\230w\240a\240y\260\n\270\"\270F\300!\330\004\020\220\007\220x\230r\240\024\240Q\240f\250B\250d\260!\2606\270\021\270\"\270D\300\001\300\026\300q\310\002\310!\330\004\022\220+\230Q\230k\250\031\260!\330\004\013\2101\320\000\027\320\027*\250!\330\004\024\220A\330\004\020\220\013\2301\230D\240\006\240a\240v\250W\260D\270\t\300\021\320\000\031\320\0312\3202I\320IY\320YZ\330\004\r\210V\2201\330\004\n\210-\220q\330\010\016\210a\210u\220J\230e\2401\330\010\016\210a\210u\220H\230F\240!\330\010\016\210a\210u\220J\230e\2401\360\006\000\005\006\330\010\025\220Q\220k\240\021\240!\330\010\026\220a\220s\230-\240s\250!\330\010\032\230!\2305\240\010\250\001\330\010\032\230!\2305\240\001\340\004\n\210!\2109\220G\2301\230E\240\021\240-\250t\2603\260j\300\r\310Q\340\004\016\210e\2201\220D\230\003\2309\240G\2501\330\004\013\210;\220a\220z\240\026\240q\330\004\013\210;\220a\220y\240\006\240i\250x\260q\330\004\013\2108\2201\320\024.\250c\260\021\260%\260\177\300a\330\004\013\2108\2201\320\024%\240S\250\001\250\025\320.>\270a\330\004\013\2108\2201\320\024%\240S\250\001\250\025\250a\330\004\013\2108\2201\320\024(\250\003\2501\250E\260\021\330\004\013\2108\2201\320\024(\250\003\2501\250E\260\021\330\004\013\2108\2201\220N\240$\240e\2501\320,Z\320Z]\320]^\330\004\013\2108\2201""\220O\2403\240a\240|\2604\260q\270\016\300a\340\004\n\210!\2107\220\047\230\021\230%\230q\240\t\250\026\320/C\300=\320PQ\330\004\022\220$\220e\2301\230E\320!4\260E\3209M\310Q\330\004\n\210!\2109\220G\2301\230E\240\021\240-\250v\3205E\300]\320RS\330\004\013\2101\320\000\032\230!\330\004\014\210F\220!\2208\2306\240\031\250!\320\000\033\320\0335\260X\270Q\330\004\014\320\014\036\230a\330\004\007\200v\210T\220\025\220d\230!\2301\330\010\017\210v\220Q\220a\330\010\t\330\014\022\220&\230\007\230q\240\005\240Q\320&6\260a\330\014\017\210s\220$\220a\220q\330\020\023\2201\320\024%\240U\250!\2501\330\020\034\230A\230Q\330\020\027\220q\330\014\023\2206\230\021\320\032:\270!\2703\270d\300!\300;\310a\330\010\017\210x\320\027,\250A\330\014\023\2206\230\021\320\032G\300q\310\001\340\004\005\330\010\025\220Q\330\010\020\220\005\220Q\330\014\020\220\t\230\021\330\021\023\2201\220K\230q\240\016\250a\320/A\300\021\330\021\034\230A\330\021\023\2201\320\024%\240X\250Q\330\021 \240\001\330\021\024\320\024%\240Q\330\021\031\230\021\330\021:\270!\330\021\031\230\021\330\021A\300\021\330\021\031\230\021\330\021\033\2301\340\014\022\220!\330\014\020\220\003\2201\330\014\031\230\021\340\010\017\210v\220Q\220a\330\010\021\220\027\230\006\230a\320\037C\3006\310\021\340\010\013\2107\220#\220Q\330\014\017\210u\220A\220Q\330\r\024\220C\220q\330\014\022\220\047\230\026\230q\320 U\320U[\320[]\320]c\320cd\330\014\017\210t\2201\330\020\021\330\014\r\330\020\026\220f\230G\2401\240E\250\021\330\014\023\2208\320\0330\260\001\330\020\027\220v\230Q\320\036<\270A\270Q\330\020\024\220F\230!\2301\330\020\021\340\014\017\210s\220$\220a\220q\330\020\023\2201\320\024%\240Q\330\020\034\230A\230Q\330\020\027\220v\230Q\330\024D\300A\300S\310\004\310A\310^\320[\\\340\020\024\220F\230!\2301\330\020\027\220q\330\014\023\2206\230\021\230/\250\021\250#\250T\260\021\260+\270Q\330\014\020\220\006\220a\220q\330\r\024\220C\220q\330\014\024\220E\230\021\230&\320 1\260\024\260S\270\001\330\014\021\220\033\230A\230X\240V\2501""\330\014\021\220\033\230A\230Z\240v\250Q\330\014\021\220\033\230A\230Y\240f\250A\330\014\020\220\006\220g\320\035-\250V\2601\330\020\025\220X\230Q\230f\240C\240q\250\n\260#\260Q\260a\330\014\023\2206\230\021\230!\340\014\027\220w\230f\240A\320%H\310\006\310a\330\014\022\320\022\"\240$\240a\240q\330\014\017\210t\2201\330\020\027\220v\230Q\230a\330\020\024\220F\230!\2301\330\020\021\340\014\027\220w\230f\240A\320%M\310V\320SV\320VY\320YZ\330\014\025\220V\320\0330\260\001\260\032\2703\270a\270y\310\001\330\014\r\330\020:\270!\2701\330\020\036\230a\230q\330\020\034\230A\230Q\330\020\031\230\021\230#\230Q\230k\250\021\250#\250Q\250a\330\036\037\340\014\025\320\025%\240Q\320&<\270A\270V\3006\310\026\310q\320PQ\330\014\023\2206\230\021\230%\230q\240\003\240?\3202C\3006\310\021\330\014\r\330\020\023\220:\230S\240\004\240F\250&\260\001\260\021\330\024\036\230d\240!\2401\320$7\260y\300\006\300a\340\024\036\230e\2401\240A\330\023\024\340\014\023\2206\230\021\230!\320\000\034\230A\330\004\007\200t\210<\220x\230q\330\010\017\210q\330\004\005\330\010\017\210t\2206\230\021\230,\240j\260\001\260\031\270!\330\013\014\330\010\017\210q\320\000\034\230N\320*F\300e\3109\320Ta\320ab\330\013\014\330\013\014\330\013\014\340\004\r\210V\2206\230\031\240!\2401\330\004\017\210v\220Z\230s\240!\330\004\013\2106\220\026\220t\2307\240&\250\010\260\003\260=\300\001\330\004\013\2106\220\026\220s\230!\330\004\007\200v\210Q\330\010\020\220\004\220B\220f\230A\340\004\t\320\t\032\230!\230:\240X\250Q\330\004\007\200t\2101\330\010\016\210h\320\026\047\240q\320(M\310Q\310a\340\004\013\2104\210v\220Q\220h\230g\240Q\240a\330\004\017\210v\320\025\047\240r\250\024\250W\260H\270A\330\004\005\330\010\016\210c\320\021(\250\001\330\010\023\2203\220l\240!\240:\320-=\270Q\330\010\017\210t\2207\230/\250\021\250*\260F\270(\300!\330\010\014\210H\220A\330\010\014\210K\220q\230\010\240\006\240j\260\006\3206K\3101\330\010\014\210J\220a\220x\230q\330\010\014\210J\220a\220~\240Q\330\010\014\210J\220a\320\027\047\240q\330""\010\014\210J\220a\320\027)\250\023\250A\250S\260\001\260\021\330\010\014\210J\220a\220~\240Q\330\010\014\210K\220q\230\001\330\010\017\210t\220<\230q\330\010\023\2204\220u\230B\230g\240Q\240i\250w\260a\330\010\026\220d\230!\330\010\014\210F\220!\330\010\017\210}\230A\330\013\014\330\010\t\330\014\024\220F\230!\330\017\020\340\010\t\320\000\035\320\0350\260\001\330\004\017\210q\220\013\320\033+\2501\250E\260\024\260Q\3206J\310!\3105\320PT\320TU\320UV\330\004\013\2101\320\000\036\230a\330\004\023\2209\230G\2401\240A\330\004\023\220;\230g\240Q\240a\330\004\013\2104\210q\320\020 \240\001\240\023\240A\320\000 \240\005\240Y\250l\270!\330\004\007\200y\220\003\2201\330\010\017\210}\230A\230Q\340\013\014\330\013\014\340\004\022\220!\330\t\024\320\024&\240a\240v\250V\2606\270\021\320:N\310a\330\t\027\320\027\047\240q\250\006\250f\260F\270!\320;O\310q\340\004\n\210#\320\r$\240A\330\004\010\210\016\220f\230L\250\001\330\010\t\330\014\023\2204\220w\320\036.\250a\250~\270U\300(\310)\320S[\320[\\\330\014\020\220\010\230\001\230\027\240\006\240i\250x\260z\300\032\3101\330\014\023\2204\220|\2401\330\014\022\220$\220e\2302\230W\240A\240Y\250g\260Q\330\014\020\220\006\220a\330\014\017\210t\2208\2303\230a\330\020\027\220t\2306\240\021\240!\330\020\024\220G\2304\230t\2401\240J\250a\330\024\027\220s\230$\230a\230x\240s\250\"\250D\260\003\2604\260q\270\001\330\030\035\230S\240\001\240\023\240A\240X\250V\2601\330\030%\240Q\240l\260!\330\030\037\230q\330\017\020\330\014\r\330\004\013\2101\320\000!\320!4\3204G\300q\330\004\021\220\021\330\004\013\2105\220\001\220\024\220S\230\t\240\034\250V\260=\300\001\330\004\010\210\013\2201\220L\240\006\240n\260F\270!\330\004\010\210\013\2201\220N\240&\250\001\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\030\230\021\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\030\230\021\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\027\230\001""\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\030\230\021\340\004\013\2106\220\021\330\010\r\210Q\330\014\031\230\021\230+\240Q\320&@\300\001\300\021\330\014\"\240!\330\014\032\230!\230<\240t\2501\250N\270!\330\014\020\220\003\2201\330\014\031\230\021\360\006\000\005\014\2106\220\021\220!\320\000)\250\021\330\004\025\220T\230\027\240\001\240\021\330\004\013\2108\2201\220E\230\023\230A\230Q\320\004\027\220x\230q\330\010\017\210s\220!\2208\2304\230r\240\031\250!\250?\270!\330\010\014\210N\230\047\240\021\240!\330\010\014\320\014\035\230T\240\036\250r\260\021\330\010\023\2201\220M\240\021\320\004\030\230\001\330\010\017\210t\2208\2304\230q\240\002\240!\2404\320\047;\2708\3001\330\010\014\320\014\035\230Q\330\010\017\210t\2205\230\001\320\004\031\230\021\330\010\022\220#\220Q\220d\230%\230s\240\"\240D\250\001\330\010\r\210V\2206\230\021\230)\2401\330\010\016\210g\220V\2301\230E\240\021\330\010\017\210r\220\021\220#\220V\2301\230D\240\006\240a\240t\2501\320\004\034\320\0341\260\026\260q\330\010\014\210G\2201\330\010\014\210L\230\010\240\007\240q\250\001\330\010\014\210K\220x\230x\240q\330\010\014\210H\220H\230G\2402\240^\260:\270Q\320\004\036\230a\330\010\013\2104\210t\2204\220q\330\014\022\220*\230A\230Q\330\010\017\210t\2208\2304\230q\330\014\016\210a\210t\2201\330\014\024\220M\240\024\240T\250\021\330\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\002\230$\230a\230|\2501\320\004\"\320\"2\260(\270!\330\010\013\2104\320\017\"\240!\240;\250a\330\014\024\220I\230W\240K\250q\340\010\t\330\014\033\230;\240f\250B\250f\260A\330\014\031\230\021\330\014\033\2301\330\014\025\320\025&\240a\340\010\025\220[\240\004\320$<\270A\270T\300\035\310i\320W_\320_`\330\010\t\330\014\023\2204\220v\230Q\230a\330\017\020\330\014\024\220I\230W\240K\320/R\320RS\320ST\330\010\013\210<\220s\230!\330\014\024\220I\230W\240K\250t\2604\260q\270\013\3007\310!\3101\330\010\017\210q\320\004#\2406\320)J\310&\320PQ\330\010\014\210N\230!\330\010\014\210O""\2301\330\010\014\210F\220*\230A\330\010\014\210K\220x\230x\240q\330\010\014\210H\220H\230G\2402\240^\2604\260u\320<L\310A\320\004%\240U\250(\3202H\310\001\330\010\017\210t\2208\2305\240\001\330\014\016\210a\210t\2201\330\014\024\220M\240\024\240T\250\021\330\014\022\220,\230j\250\n\260!\330\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\001\320\004%\240^\2601\330\010\017\210t\2208\2305\240\001\330\014\016\210a\210t\2201\330\014\024\220M\240\024\240T\250\021\330\014\022\220-\230q\330\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\001\320\004&\240n\260A\330\010\017\210t\2208\2304\230q\330\014\016\210a\210t\2201\330\014\r\330\020\035\230T\240\024\240Q\330\020\037\230s\240%\240t\2501\340\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\002\230$\230a\230z\250\021\320\004+\250>\3209I\310\031\320R_\320_`\330\010\t\330\014\023\2204\220x\230u\240A\240U\250%\250y\270\014\300I\310Q\330\014\021\220\024\220X\230T\240\021\320\"2\260!\330\014\017\210w\220c\230\022\2306\240\023\240C\240t\2505\260\007\260r\270\033\300A\300Q\330\020\027\220t\230>\250\024\250Q\330\017\027\220q\340\010\017\320\017!\240\021\240%\240y\260\004\260E\270\030\300\021\320\004-\250[\3208H\310\010\320PQ\330\010\021\220\026\220q\230\004\230F\240\"\240D\250\002\250\"\250F\260!\330\010\t\330\014\032\230!\330\014\030\230\001\330\014\024\220A\330\014\031\230\021\340\010\t\330\014\020\320\020(\250\001\250\024\250^\2709\300H\310A\330\017\020\340\010\017\210q";
+    #else /* compression: none (14460 bytes) */
+static const char bytes[] = "\n\n\n\n\n[cyan]\nPaket: \nUsername: \n[yellow][*] Worker dihentikan.[/yellow]\nbotprsocial >     Jeda maksimum detik [  Jeda minimum detik [ ( Istirahat 60 detik... Menyegarkan sesi... [ action= belum dibuat.[/dim] dilewati (hubungkan execute_task_hook). selesai (+$ v$%H:%M:%S%Y-%m-%d %H:%M:%S&type=A(kosong))\n)\nDevice ID: )\nDevice ID: [yellow]).,, -..\nID Request: .4f.bot_data//data/data/com.termux/dns-query?name=/health/resolve?name=/services/traffic/orders/traffic/report/traffic/take0016X02d11.1.1.1230 Days4.1.07 Days:: ;=\077\077text=API Error HTTP API Token PR.SOCIALAPI Token PR.SOCIAL belum diset. Jalankan perintah \047relog\047.Aktivasi / Login dengan License Key\nBeli / Request Lisensi ke Admin (WhatsApp)\nBelum ada order Instagram tersedia. Menunggu 20s...Belum disetBerlaku HinggaContent-LengthContent-TypeCookie PR.SOCIALCooldown 429DEV-Daftar order kosong. Menunggu 15s...Device IDDevice ID: Dict[str, Any]Dict[str, bool]Eksekusi -> Order #Error: Format License Key atau Device ID tidak valid.Gagal / DilewatiGagal resolve DNS-over-HTTPS untuk Guard: HTTP Halo Admin, saya ingin aktivasi lisensi ID:Informasi Akun & LisensiInstagram UsernameJeda (detik)Jeda -> Jeda -> Tidak Ada OrderKeluar dari programKonflik Akun (409)Konflik sesi / pergantian akun utama (HTTP 409).License KeyLicense Key ditolak.Lisensi ExpList[Dict[str, Any]]List[int]List[str]Login / perbarui Cookie Instagram (cukup cookie)Login / perbarui Cookie PR.SOCIALMelihat history.log dan debug_ig.logMembersihkan tampilan terminalMemulai worker dengan proteksi anti-idle...Memulai worker otomatisasi tugas InstagramMenampilkan status akun, saldo, dan lisensiMengatur task aktif (follow/like/comment) & jedaMenghapus cache social_account_idMenunggu event...Mozilla/5.0 (Linux; Android 13; SM-A546E) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36NoneNote that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses then"" set the \047annotation_typing\047 directive to False.ORDER_HOOK id=Optional[Dict[str, Any]]Optional[str]Order #Order WhatsApp AdminPR.SOCIAL Worker CLIPaket LisensiPeus de PaullREQ-Rate Limit (429)Rate limit PR.SOCIAL tercapai (HTTP 429).Respons server tidak valid (HTTP Riwayat SesiRp 15.000 (15K)Rp 25.000 (25K)Saldo Aktif (Estimasi)Saldo PendingSistem Lisensi PerangkatSocial Account ID CacheStart -> Ambil OrderStart -> Cek ServiceStatistik WorkerTask AktifTekan Enter untuk kembali ke menu...Tugas SelesaiUnknown errorUser-AgentWORKER_ERROR [[/bold cyan]  |  IG: [yellow][/bold cyan] ([/cyan][/green][/green]  |  Tahap: [magenta][/magenta][/red][/yellow]  |  Exp: [green][/yellow]  |  Runtime: [green][0] [1] [2] [628XXXXXXXXXX][bold cyan][bold]Masukkan License Key (PRS-XXXX-...): [/bold][bold]Masukkan username kamu: [/bold][bold]Pilih menu (1/2/0): [/bold][bold]Pilih paket (1/2): [/bold][cyan]Atur task yang ingin dijalankan (y/n):[/cyan][cyan]Tempel Cookie Instagram: [/cyan][cyan]Tempel Cookie PR.SOCIAL (atau token prsa_...): [/cyan][cyan][*] Memverifikasi lisensi tersimpan ke Firebase...[/cyan][dim][green][OK] API Token PR.SOCIAL tersimpan.[/green][green][OK] Aktivasi berhasil! Berlaku hingga [green][OK] Cache social_account_id berhasil dihapus.[/green][green][OK] Cookie Instagram tersimpan (tanpa username).[/green][green][OK] Cookie PR.SOCIAL tersimpan.[/green][green][OK] Pengaturan task disimpan.[/green][red]Paket tidak valid.[/red][red]Perintah tidak dikenal: [red][!] API Token PR.SOCIAL belum diisi. Jalankan perintah \047relog\047 terlebih dahulu.[/red][red][!] Gagal menghubungi server lisensi: [red][!] Lisensi tidak valid: [red][ERROR] Koneksi gagal: [red][GAGAL] [yellow][!] Dibatalkan, tidak ada input.[/yellow]] ]: add_noteapplication/dns-jsonapplication/jsonbold cyanbold greenbold redbold whitebold yellowbotprsocial/botprsocial.pyxconfig.jsondebug_ig.logdevice_id.txtdim cyandisabledns.googleds_user_id=enablegchistory.loghttps://api.pr.social/api/v1https://botpr""social-license.winnerpeus.workers.dev/createRequesthttps://botprsocial-license.winnerpeus.workers.dev/verifyLicensehttps://wa.me/isenabledlicense.jsonrequests.Responsero.serialnos - termux-open-urltermux-wake-locktermux-wake-unlockutf-8{|<lambda>ADMIN_WA_NUMBERAPP_NAMEAPP_VERSIONAUTHOR_NAMEAcceptAccountConflictErrorAnswerAnyBASE_DIRBOT_APP_NAMEBOT_AUTHORBotConfigBotConfig.<lambda>COMMANDSCONFIG_FILEConnectionConsoleDATA_DIRDEBUG_LOGDEFAULT_REQUEST_URLDEFAULT_VERIFY_URLDEVICE_ID_FILEDEVNULLDictDurasiFIREBASE_REQUEST_URLFIREBASE_VERIFY_URLFieldGETGuardHISTORY_LOGHTTPConnectionHTTPSConnectionHargaHostIdleJ4useragentKeluarKeteranganKodeKosongLICENSE_FILELICENSE_PACKAGESLayoutLicenseClientLicenseClient.__init__LicenseClient._post_with_doh_fallbackLicenseClient.create_order_requestLicenseClient.verifyListLiveMetrikNilaiNoneOptionalPOSTPREFIXPRSOCIAL_API_BASEPRSocialWorkerClientPRSocialWorkerClient.__init__PRSocialWorkerClient._check_responsePRSocialWorkerClient.get_ordersPRSocialWorkerClient.get_orders.<locals>.genexprPRSocialWorkerClient.get_servicesPRSocialWorkerClient.healthPRSocialWorkerClient.report_orderPRSocialWorkerClient.take_ordersPanelPathPerintahPromptSessionROUNDEDRateLimitErrorRequestExceptionSIMPLESIMPLE_HEAVYSessionStatusTERMUX_VERSIONTableTersimpanTextUSERVerifikasiVersiWordCompleterWorkerStatsWorkerStats.logWorkerStats.runtime_DOH_IP_CACHE__Pyx_PyDict_NextRef__annotate____annotations____dataclass_fields____doc____enter____exit____func____init____main____metaclass____module____mro_entries____name____prepare____qualname____test___append_log_check_response_clear_screen_ensure_data_dir_is_coroutine_is_termux_native_checksum_native_guard_tag_native_verify_pair_now_str_post_json_via_doh_post_with_doh_fallback_random_ua_resolve_doh_ipv4_wake_lockaactionactive_actionsactive_balanceadd_columnadd_rowandroidansapi_tokenapp_versionappendasdictassembleasyncio.coroutinesavailablebase_urlbluebodyboolborder_stylebotprsocialboxbuild_dashboardbuild_dashboard.<locals>.gene""xprcachedcapitalizecfgcheckcheck_outputchoiceclearclientcline_in_tracebackcloseclscmdcmd_checkcmd_infocmd_info.<locals>.genexprcmd_reigcmd_relogcmd_resetcmd_setcmd_startcodecommentcompletedcompleterconnconnect_hostconsolecontextcookiecreate_connectioncreate_default_contextcreate_order_requestctctxcurrcwdcyand_maxd_mindatadataclassdataclassesdatetimedaysdecodedefault_factorydelaydevice_iddigestdoh_serversdumpselapsedenableenabled_tasksencodeencodingendheadersensure_licenseenvironerrorsevents_textexcexecute_task_hookexist_okexitexpandexpires_atffailedfieldfloatfnfn_namefollowfootergenexprgetget_device_idget_ordersget_servicesget_user_agentgetenvgetnodegetpropgetresponsegreenguardh_nativehashlibheaderheader_styleheader_textheadershealthhexhexdigesthost_hdrhostnamehrshttphttp.clienthttpsiig_cookieig_usernameignoreignore_caseindentinfoinputinstagramintipis_fileisdigititemsjsonjustifykkeylabellayoutlic_clientlicense_infolicense_keylikelinelinesliveload_configload_saved_licenseloadsloglowerlstripmachinemainmax_delaymenumessagemetricsmin_delayminsmkdirmsgnnamenextnonodenowntokopenorderorder_idorder_idsordersospanelparamsparentsparseparsedpartpartspathpathlibpayloadpending_balancepkgpkg_codeplatformpopportpostpriceprintprint_menu_bannerpromptprompt_toolkitprompt_toolkit.completionpropprsa_prsocial_api_tokenprsocial_cookieputheaderputrequestqueryquoteraise_for_statusrandintrandomrate_limitsratiorawraw_sockraw_textreadread_textrecent_eventsrefresh_per_secondreigrelogremreport_orderreq_idrequestrequest_idrequest_urlrequestsresresetrespreturnrewardrichrich.consolerich.layoutrich.liverich.panelrich.tablerich.textrightrstriprunruntimessave_configsave_licensesavedschemesecsselfsendserver_hostnameservice_idservice_idsservicessessionsetsetdefaultsha256show_headershutilsizeskip_accept_encodingskip_hostsleepsocial_account_idsocksocketsplitsplit_columnsplitlinessslstagestartstarted_atstartswithstaticmethodstatsstatusstatus_codestderrstdoutstrstrftimestripstylesubprocesssyssystemtabletak""e_orderstarget_servicestasktextthrowtimetimeouttimezonetitletls_socktupletypetypinguauidupdateupperurlurlliburllib.parseurlparseuseruser_agentusernameuuiduuid4vvalvalidvaluevaluesverifyverify_urlwa_urlwebbrowserwhichwhitewidthworkerwrap_socketwritewrite_textyyellowyes\200\001\330\004\013\2109\220B\220g\230Q\230i\240w\250a\200\016\210a\330\004\020\220\r\230Q\330\004\021\220\035\230a\330\004\023\220>\240\021\240,\250a\330\004\n\210+\220Q\340\004\025\220Q\220k\240\021\340\004\020\220\r\230Q\230j\250\014\260A\330\004\016\210m\2301\230J\240a\340\004\005\330\010\t\330\014\022\220\047\230\027\240\001\320!4\260F\270\"\270F\300!\330\020\032\230!\330\014\r\340\010\013\2104\210s\220!\330\014\025\220Q\220e\2301\330\r\021\220\023\220A\330\014\024\220A\220U\230.\250\001\330\r\021\220\023\220A\330\014\025\220Q\220a\330\r\021\220\023\220A\330\014\024\220A\220Q\330\r\021\220\023\220A\330\014\025\220Q\330\r\021\220\023\220A\330\014\025\220Q\220a\330\r\021\220\023\220A\330\014\023\2201\220A\330\r\021\220\023\220A\330\014\035\230Q\230k\250\021\330\r\021\220\023\220A\330\014\r\330\r\021\220\023\220A\330\014\r\340\014\023\2206\230\021\320\0329\270\021\270!\200\017\210x\320\027\047\240q\330\004\007\200t\210:\220Q\330\010\t\330\004\n\320\n \240\014\250A\330\004\007\200v\210V\2201\220A\330\010\t\330\014\026\220d\230!\2301\230F\240\047\250\032\260:\270W\300J\310j\320X^\320^_\330\017\020\200A\330\0364\260A\330\010\013\2104\210}\230C\230q\330\014\022\220.\240\001\240\021\330\010\013\2104\210}\230C\230q\330\014\022\320\022&\240a\240q\330\010\013\2104\210}\230C\230q\330\014\022\220,\230a\320\0370\260\001\260\024\260_\300A\300T\310\025\310b\320PQ\230\t\240\032\2506\260\030\270\026\270{\310!\250!\2501\250A\320\000\021\220\036\230q\330\004\013\2106\220\021\220!\330\004\010\210\010\220\001\220\032\2308\2401\330\010\017\210w\220c\230\036\240t\2501\250K\260q\330\010\016\210g\220V\2301\230E\240\024\240[\260\005\260Q\260j\300\006\300b\310\006\310a\330\010\013\2104\210t\2205\230\007\230q\330\014\017\210~""\230Q\230h\240a\330\r\021\220\024\220U\230&\240\001\330\014\017\210~\230Q\230h\240a\330\004\014\210G\2206\230\021\320\0322\260!\2603\3206F\300f\310A\330\004\014\210G\2206\230\021\320\0323\2601\260C\3207G\300v\310Q\330\004\007\200u\210H\220A\330\010\013\320\013\033\2301\230C\230s\240!\2401\330\004\007\200u\210H\220A\330\010\013\320\013\033\2301\230C\230|\2503\250a\250q\330\004\017\210q\220\001\330\004\013\2106\220\021\220!\320\000\022\220!\330\004\013\2108\2204\220r\230\031\240!\2401\320\000\022\220.\240\001\330\004\r\210W\220F\230!\320\033D\300F\310!\330\004\007\200t\2101\330\010\017\210v\220Q\220a\330\010\t\330\004\007\200}\220A\340\004\010\210\010\220\006\220f\230A\230Q\330\010\017\210t\2206\230\021\330\010\013\2104\210{\230!\2301\330\014\022\220$\220f\230A\230U\240\"\240A\240R\240v\250Q\330\014\017\210q\330\020\023\220?\240%\240q\250\001\330\014\r\330\004\017\210q\220\001\330\004\013\2106\220\021\220!\320\000\022\320\022+\320+F\300h\310a\330\004\014\210E\220\021\220&\320\0304\260D\270\003\270:\300]\320RS\330\004\t\210\033\220A\220Y\230f\240A\330\004\t\210\033\220A\220Z\230v\240Q\330\004\t\210\030\220\021\220)\2301\330\004\t\210\030\220\021\220)\320\033,\250A\330\004\t\210\030\220\021\220-\230q\330\004\t\210\030\220\021\220/\240\034\250T\260\021\260/\300\021\330\004\t\210\030\220\021\320\022$\240C\240q\250\014\260D\270\001\270\036\300q\330\004\t\210\030\220\021\320\022)\250\037\270\003\320;T\320TU\330\004\t\210\030\220\021\320\022&\240o\260S\3208N\310a\330\004\t\210\030\220\021\320\022(\250\003\250=\270\003\2701\330\004\t\210\030\220\021\320\022-\250S\3200C\3003\300a\330\004\t\210\030\220\021\220.\240\004\240E\250\021\320*X\320X[\320[\\\330\004\t\210\030\220\021\320\022\"\240\"\240A\240S\250\017\260q\270\003\2701\330\004\013\2106\220\021\220!\320\000\023\2201\330\004\010\210\007\210x\220r\230\037\250\017\3207G\300q\330\010\013\2104\210x\220q\330\014\024\220D\230\n\240!\2409\250H\260K\270r\300\022\3001\330\014\023\2206\230\021\230%\230q\240\004\240E\250\021\250""\047\260\023\260L\300\006\300g\310]\320Z[\340\014\023\2206\230\021\230\047\240\021\240!\320\000\023\220>\240\021\330\004\007\320\007\034\230A\330\004\017\210q\220\001\330\004\013\2106\220\021\220!\320\000\023\220>\240\021\330\004\n\210\047\220\026\220q\320\030W\320W]\320]^\330\004\007\200t\2101\330\010\017\210v\220Q\220a\330\010\t\330\004\007\200s\210+\220Q\220a\330\010\013\320\013!\240\021\330\010\017\210v\220Q\220a\340\010\013\320\013\036\230a\330\010\017\210v\220Q\220a\330\004\017\210q\220\001\320\000\023\320\023,\320,?\270q\330\004\007\200t\2103\210a\330\010\017\210v\220Q\220a\330\010\t\340\004\r\320\r!\240\021\240!\330\004\014\210K\220q\330\004\t\210\024\210Q\210a\330\004\016\210a\210q\340\004\005\330\r\021\220\021\220/\240\021\240%\240~\260X\320=P\320PS\320S[\320[g\320gh\330\014\r\330\020\025\220Y\230a\330\020\024\220G\2301\230O\2501\250E\260\036\270q\340\020\021\330\024\037\230v\240]\260!\330\024%\240Q\240b\250\004\250C\250u\260C\260~\300V\3103\310c\320QR\330\024&\240a\330\030\031\330\030\034\230E\240\021\330\030\033\2301\230D\240\001\240\034\250S\260\001\330\030\034\230A\230T\240\021\240*\250C\250q\330\030\034\230A\230T\240\021\240-\250s\260\"\260A\360\006\000\025\030\220t\2301\330\030\035\230Y\240a\330\030\035\230T\240\021\240!\330\030\034\230G\2401\240O\2601\260E\270\036\300q\330\030\034\230F\240!\2401\330\030\031\340\024\"\240!\2401\240A\240^\2604\260u\270A\330\024\031\230\031\240!\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\340\024\035\230V\240;\250a\250q\330\024\027\220t\2301\330\030\035\230T\240\021\240!\330\030\034\230F\240!\2401\330\030\031\340\024\034\230F\240!\2401\330\024\037\230u\240D\250\001\250\021\330\024\035\230U\240!\2405\250\004\250A\250Z\260u\270C\270q\340\024\031\230\031\320\"7\260q\270\001\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\340\024\032\230,\240a\240q\250\001\330\024\031\320\031*\250!\2501\340\024\034\230F\240(\250%\250s\260#\3205F\300c\310\034\320UX\320XY\330\024\031\230\031\240*\250A\250Q\330\024\030""\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\340\024\031\230\031\240!\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\340\024\027\220q\330\030\036\230m\2501\250J\260g\270Q\330\030\035\230^\2501\330\030\035\320\0351\260\021\330\030\035\230T\240\021\240)\2501\320,A\300\021\300&\310\001\340\030\035\230[\250\001\330\030\035\230T\240\021\240)\2501\250A\340\020\027\320\027)\250\021\330\024\031\320\031)\250\021\330\024\031\230\031\240!\330\024\031\230\024\230Q\230b\240\001\240\021\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\330\020\027\320\027/\250q\330\024\031\230\033\240A\330\024\031\230\031\240!\330\024\031\230\024\230Q\230b\240\001\240\021\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\330\020\027\220}\240A\330\024\031\230\033\240A\330\024\031\230\024\230Q\230i\240q\250\001\330\024\037\230q\240\013\250?\270!\2701\330\024\030\230\007\230q\240\017\250q\260\005\260^\3001\330\024\030\230\006\230a\230q\340\020\024\220G\2301\230O\2501\250E\260\036\270q\330\013\014\330\010\017\210v\220Q\220a\340\010\022\220!\2201\320\000\024\220A\330\004\007\200|\2207\230!\330\010\014\210K\220q\230\n\320\"4\260A\330\014\021\220\027\230\001\230\035\240i\250q\330\014\017\210x\220q\230\001\330\020\021\330\024\032\230\"\230A\330\024\027\220z\240\021\240%\240u\250D\260\001\330\030\037\230q\330\027\030\340\004\005\330\010\t\320\000\024\220A\330\004\013\320\013\034\230C\230r\240\031\250#\320-E\300S\310\002\310(\320RV\320VW\320Wa\320ab\320\000\025\220Q\330\004\024\220A\330\004\007\200t\210;\220h\230a\330\010\017\210y\230\001\330\004\005\330\010\016\210d\220&\230\001\230\033\240J\250a\250y\270\001\330\010\017\210y\230\003\2301\230C\230r\240\024\240S\250\005\250S\260\006\260c\270\023\270B\270c\300\031\310!\330\013\014\330\010\017\210y\230\001\320\000\025\220^\2401\330\004\024\220A\330\004\017\210{\230!\2304\230v\240Q\240f\250A\250V\2607\270$\270i\300q\320\000\026\220o\240X\250Q\330""\004\005\330\r\021\220\025\220a\220u\230I\240\\\260\021\330\014\r\210V\2201\220C\220q\230\010\240\006\240a\330\013\014\320\000\027\220q\330\004\006\200g\210Q\210k\230\022\2306\240\023\240J\250a\320\000\027\220q\330\004\024\220A\330\004\007\200~\220X\230Q\330\010\021\220\036\230z\250\021\250)\2608\2706\300\021\330\010\013\2101\330\014\023\2201\340\004\014\210A\330\010\020\220\007\220q\330\010\020\220\010\230\001\330\010\020\220\005\220Q\330\010\013\2101\210D\220\010\230\001\330\010\n\210(\220$\220a\220x\230q\330\010\n\210(\220$\220a\220z\240\021\360\006\000\005\010\200z\220\023\220D\230\006\230f\240A\240Q\330\010\t\330\014\023\220:\230]\250!\330\020\021\220\033\230A\330\020\027\220z\240\021\330\020\025\220Q\330\020\030\230\001\330\r\023\2201\330\014\017\210q\330\020\025\220W\230A\230Q\330\017\020\360\006\000\005\013\210#\210U\220!\2201\330\004\017\210r\220\021\320\022\"\240!\2404\240q\330\004\r\210W\220G\2301\230C\230w\240a\240y\260\n\270\"\270F\300!\330\004\020\220\007\220x\230r\240\024\240Q\240f\250B\250d\260!\2606\270\021\270\"\270D\300\001\300\026\300q\310\002\310!\330\004\022\220+\230Q\230k\250\031\260!\330\004\013\2101\320\000\027\320\027*\250!\330\004\024\220A\330\004\020\220\013\2301\230D\240\006\240a\240v\250W\260D\270\t\300\021\320\000\031\320\0312\3202I\320IY\320YZ\330\004\r\210V\2201\330\004\n\210-\220q\330\010\016\210a\210u\220J\230e\2401\330\010\016\210a\210u\220H\230F\240!\330\010\016\210a\210u\220J\230e\2401\360\006\000\005\006\330\010\025\220Q\220k\240\021\240!\330\010\026\220a\220s\230-\240s\250!\330\010\032\230!\2305\240\010\250\001\330\010\032\230!\2305\240\001\340\004\n\210!\2109\220G\2301\230E\240\021\240-\250t\2603\260j\300\r\310Q\340\004\016\210e\2201\220D\230\003\2309\240G\2501\330\004\013\210;\220a\220z\240\026\240q\330\004\013\210;\220a\220y\240\006\240i\250x\260q\330\004\013\2108\2201\320\024.\250c\260\021\260%\260\177\300a\330\004\013\2108\2201\320\024%\240S\250\001\250\025\320.>\270a\330\004\013\2108\2201\320\024%\240S\250\001\250\025""\250a\330\004\013\2108\2201\320\024(\250\003\2501\250E\260\021\330\004\013\2108\2201\320\024(\250\003\2501\250E\260\021\330\004\013\2108\2201\220N\240$\240e\2501\320,Z\320Z]\320]^\330\004\013\2108\2201\220O\2403\240a\240|\2604\260q\270\016\300a\340\004\n\210!\2107\220\047\230\021\230%\230q\240\t\250\026\320/C\300=\320PQ\330\004\022\220$\220e\2301\230E\320!4\260E\3209M\310Q\330\004\n\210!\2109\220G\2301\230E\240\021\240-\250v\3205E\300]\320RS\330\004\013\2101\320\000\032\230!\330\004\014\210F\220!\2208\2306\240\031\250!\320\000\033\320\0335\260X\270Q\330\004\014\320\014\036\230a\330\004\007\200v\210T\220\025\220d\230!\2301\330\010\017\210v\220Q\220a\330\010\t\330\014\022\220&\230\007\230q\240\005\240Q\320&6\260a\330\014\017\210s\220$\220a\220q\330\020\023\2201\320\024%\240U\250!\2501\330\020\034\230A\230Q\330\020\027\220q\330\014\023\2206\230\021\320\032:\270!\2703\270d\300!\300;\310a\330\010\017\210x\320\027,\250A\330\014\023\2206\230\021\320\032G\300q\310\001\340\004\005\330\010\025\220Q\330\010\020\220\005\220Q\330\014\020\220\t\230\021\330\021\023\2201\220K\230q\240\016\250a\320/A\300\021\330\021\034\230A\330\021\023\2201\320\024%\240X\250Q\330\021 \240\001\330\021\024\320\024%\240Q\330\021\031\230\021\330\021:\270!\330\021\031\230\021\330\021A\300\021\330\021\031\230\021\330\021\033\2301\340\014\022\220!\330\014\020\220\003\2201\330\014\031\230\021\340\010\017\210v\220Q\220a\330\010\021\220\027\230\006\230a\320\037C\3006\310\021\340\010\013\2107\220#\220Q\330\014\017\210u\220A\220Q\330\r\024\220C\220q\330\014\022\220\047\230\026\230q\320 U\320U[\320[]\320]c\320cd\330\014\017\210t\2201\330\020\021\330\014\r\330\020\026\220f\230G\2401\240E\250\021\330\014\023\2208\320\0330\260\001\330\020\027\220v\230Q\320\036<\270A\270Q\330\020\024\220F\230!\2301\330\020\021\340\014\017\210s\220$\220a\220q\330\020\023\2201\320\024%\240Q\330\020\034\230A\230Q\330\020\027\220v\230Q\330\024D\300A\300S\310\004\310A\310^\320[\\\340\020\024\220F\230!\2301\330\020\027\220q\330\014\023""\2206\230\021\230/\250\021\250#\250T\260\021\260+\270Q\330\014\020\220\006\220a\220q\330\r\024\220C\220q\330\014\024\220E\230\021\230&\320 1\260\024\260S\270\001\330\014\021\220\033\230A\230X\240V\2501\330\014\021\220\033\230A\230Z\240v\250Q\330\014\021\220\033\230A\230Y\240f\250A\330\014\020\220\006\220g\320\035-\250V\2601\330\020\025\220X\230Q\230f\240C\240q\250\n\260#\260Q\260a\330\014\023\2206\230\021\230!\340\014\027\220w\230f\240A\320%H\310\006\310a\330\014\022\320\022\"\240$\240a\240q\330\014\017\210t\2201\330\020\027\220v\230Q\230a\330\020\024\220F\230!\2301\330\020\021\340\014\027\220w\230f\240A\320%M\310V\320SV\320VY\320YZ\330\014\025\220V\320\0330\260\001\260\032\2703\270a\270y\310\001\330\014\r\330\020:\270!\2701\330\020\036\230a\230q\330\020\034\230A\230Q\330\020\031\230\021\230#\230Q\230k\250\021\250#\250Q\250a\330\036\037\340\014\025\320\025%\240Q\320&<\270A\270V\3006\310\026\310q\320PQ\330\014\023\2206\230\021\230%\230q\240\003\240?\3202C\3006\310\021\330\014\r\330\020\023\220:\230S\240\004\240F\250&\260\001\260\021\330\024\036\230d\240!\2401\320$7\260y\300\006\300a\340\024\036\230e\2401\240A\330\023\024\340\014\023\2206\230\021\230!\320\000\034\230A\330\004\007\200t\210<\220x\230q\330\010\017\210q\330\004\005\330\010\017\210t\2206\230\021\230,\240j\260\001\260\031\270!\330\013\014\330\010\017\210q\320\000\034\230N\320*F\300e\3109\320Ta\320ab\330\013\014\330\013\014\330\013\014\340\004\r\210V\2206\230\031\240!\2401\330\004\017\210v\220Z\230s\240!\330\004\013\2106\220\026\220t\2307\240&\250\010\260\003\260=\300\001\330\004\013\2106\220\026\220s\230!\330\004\007\200v\210Q\330\010\020\220\004\220B\220f\230A\340\004\t\320\t\032\230!\230:\240X\250Q\330\004\007\200t\2101\330\010\016\210h\320\026\047\240q\320(M\310Q\310a\340\004\013\2104\210v\220Q\220h\230g\240Q\240a\330\004\017\210v\320\025\047\240r\250\024\250W\260H\270A\330\004\005\330\010\016\210c\320\021(\250\001\330\010\023\2203\220l\240!\240:\320-=\270Q\330\010\017\210t\2207\230/\250\021\250*\260F""\270(\300!\330\010\014\210H\220A\330\010\014\210K\220q\230\010\240\006\240j\260\006\3206K\3101\330\010\014\210J\220a\220x\230q\330\010\014\210J\220a\220~\240Q\330\010\014\210J\220a\320\027\047\240q\330\010\014\210J\220a\320\027)\250\023\250A\250S\260\001\260\021\330\010\014\210J\220a\220~\240Q\330\010\014\210K\220q\230\001\330\010\017\210t\220<\230q\330\010\023\2204\220u\230B\230g\240Q\240i\250w\260a\330\010\026\220d\230!\330\010\014\210F\220!\330\010\017\210}\230A\330\013\014\330\010\t\330\014\024\220F\230!\330\017\020\340\010\t\320\000\035\320\0350\260\001\330\004\017\210q\220\013\320\033+\2501\250E\260\024\260Q\3206J\310!\3105\320PT\320TU\320UV\330\004\013\2101\320\000\036\230a\330\004\023\2209\230G\2401\240A\330\004\023\220;\230g\240Q\240a\330\004\013\2104\210q\320\020 \240\001\240\023\240A\320\000 \240\005\240Y\250l\270!\330\004\007\200y\220\003\2201\330\010\017\210}\230A\230Q\340\013\014\330\013\014\340\004\022\220!\330\t\024\320\024&\240a\240v\250V\2606\270\021\320:N\310a\330\t\027\320\027\047\240q\250\006\250f\260F\270!\320;O\310q\340\004\n\210#\320\r$\240A\330\004\010\210\016\220f\230L\250\001\330\010\t\330\014\023\2204\220w\320\036.\250a\250~\270U\300(\310)\320S[\320[\\\330\014\020\220\010\230\001\230\027\240\006\240i\250x\260z\300\032\3101\330\014\023\2204\220|\2401\330\014\022\220$\220e\2302\230W\240A\240Y\250g\260Q\330\014\020\220\006\220a\330\014\017\210t\2208\2303\230a\330\020\027\220t\2306\240\021\240!\330\020\024\220G\2304\230t\2401\240J\250a\330\024\027\220s\230$\230a\230x\240s\250\"\250D\260\003\2604\260q\270\001\330\030\035\230S\240\001\240\023\240A\240X\250V\2601\330\030%\240Q\240l\260!\330\030\037\230q\330\017\020\330\014\r\330\004\013\2101\320\000!\320!4\3204G\300q\330\004\021\220\021\330\004\013\2105\220\001\220\024\220S\230\t\240\034\250V\260=\300\001\330\004\010\210\013\2201\220L\240\006\240n\260F\270!\330\004\010\210\013\2201\220N\240&\250\001\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\030\230\021\330\004\010""\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\030\230\021\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\027\230\001\330\004\010\210\010\220\001\220\031\230!\330\004\010\210\010\220\001\220\030\230\021\340\004\013\2106\220\021\330\010\r\210Q\330\014\031\230\021\230+\240Q\320&@\300\001\300\021\330\014\"\240!\330\014\032\230!\230<\240t\2501\250N\270!\330\014\020\220\003\2201\330\014\031\230\021\360\006\000\005\014\2106\220\021\220!\320\000)\250\021\330\004\025\220T\230\027\240\001\240\021\330\004\013\2108\2201\220E\230\023\230A\230Q\320\004\027\220x\230q\330\010\017\210s\220!\2208\2304\230r\240\031\250!\250?\270!\330\010\014\210N\230\047\240\021\240!\330\010\014\320\014\035\230T\240\036\250r\260\021\330\010\023\2201\220M\240\021\320\004\030\230\001\330\010\017\210t\2208\2304\230q\240\002\240!\2404\320\047;\2708\3001\330\010\014\320\014\035\230Q\330\010\017\210t\2205\230\001\320\004\031\230\021\330\010\022\220#\220Q\220d\230%\230s\240\"\240D\250\001\330\010\r\210V\2206\230\021\230)\2401\330\010\016\210g\220V\2301\230E\240\021\330\010\017\210r\220\021\220#\220V\2301\230D\240\006\240a\240t\2501\320\004\034\320\0341\260\026\260q\330\010\014\210G\2201\330\010\014\210L\230\010\240\007\240q\250\001\330\010\014\210K\220x\230x\240q\330\010\014\210H\220H\230G\2402\240^\260:\270Q\320\004\036\230a\330\010\013\2104\210t\2204\220q\330\014\022\220*\230A\230Q\330\010\017\210t\2208\2304\230q\330\014\016\210a\210t\2201\330\014\024\220M\240\024\240T\250\021\330\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\002\230$\230a\230|\2501\320\004\"\320\"2\260(\270!\330\010\013\2104\320\017\"\240!\240;\250a\330\014\024\220I\230W\240K\250q\340\010\t\330\014\033\230;\240f\250B\250f\260A\330\014\031\230\021\330\014\033\2301\330\014\025\320\025&\240a\340\010\025\220[\240\004\320$<\270A\270T\300\035\310i\320W_\320_`\330\010\t\330\014\023\2204\220v\230Q\230a\330\017\020\330\014\024\220I\230W""\240K\320/R\320RS\320ST\330\010\013\210<\220s\230!\330\014\024\220I\230W\240K\250t\2604\260q\270\013\3007\310!\3101\330\010\017\210q\320\004#\2406\320)J\310&\320PQ\330\010\014\210N\230!\330\010\014\210O\2301\330\010\014\210F\220*\230A\330\010\014\210K\220x\230x\240q\330\010\014\210H\220H\230G\2402\240^\2604\260u\320<L\310A\320\004%\240U\250(\3202H\310\001\330\010\017\210t\2208\2305\240\001\330\014\016\210a\210t\2201\330\014\024\220M\240\024\240T\250\021\330\014\022\220,\230j\250\n\260!\330\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\001\320\004%\240^\2601\330\010\017\210t\2208\2305\240\001\330\014\016\210a\210t\2201\330\014\024\220M\240\024\240T\250\021\330\014\022\220-\230q\330\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\001\320\004&\240n\260A\330\010\017\210t\2208\2304\230q\330\014\016\210a\210t\2201\330\014\r\330\020\035\230T\240\024\240Q\330\020\037\230s\240%\240t\2501\340\014\024\220A\340\010\014\320\014\034\230A\230Q\330\010\017\210t\2205\230\002\230$\230a\230z\250\021\320\004+\250>\3209I\310\031\320R_\320_`\330\010\t\330\014\023\2204\220x\230u\240A\240U\250%\250y\270\014\300I\310Q\330\014\021\220\024\220X\230T\240\021\320\"2\260!\330\014\017\210w\220c\230\022\2306\240\023\240C\240t\2505\260\007\260r\270\033\300A\300Q\330\020\027\220t\230>\250\024\250Q\330\017\027\220q\340\010\017\320\017!\240\021\240%\240y\260\004\260E\270\030\300\021\320\004-\250[\3208H\310\010\320PQ\330\010\021\220\026\220q\230\004\230F\240\"\240D\250\002\250\"\250F\260!\330\010\t\330\014\032\230!\330\014\030\230\001\330\014\024\220A\330\014\031\230\021\340\010\t\330\014\020\320\020(\250\001\250\024\250^\2709\300H\310A\330\017\020\340\010\017\210q";
     PyObject *data = NULL;
     #define __Pyx_DecompressString_UNUSED
     #define __Pyx_DecompressString_LZSS_UNUSED
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 676; i++) {
+    for (int i = 0; i < 682; i++) {
       Py_ssize_t bytes_length = str_length_index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
-      if (likely(string) && i >= 213) PyUnicode_InternInPlace(&string);
+      if (likely(string) && i >= 216) PyUnicode_InternInPlace(&string);
       if (unlikely(!string)) {
         Py_XDECREF(data);
         __PYX_ERR(0, 1, __pyx_L1_error)
@@ -33542,8 +33801,8 @@ static const char bytes[] = "\n\n\n\n\n[cyan]\nPaket: \nUsername: \n[yellow][*] 
       stringtab[i] = string;
       pos += bytes_length;
     }
-    for (int i = 676; i < 722; i++) {
-      Py_ssize_t bytes_length = bytes_length_index[i-676].length;
+    for (int i = 682; i < 728; i++) {
+      Py_ssize_t bytes_length = bytes_length_index[i-682].length;
       PyObject *string = PyBytes_FromStringAndSize(bytes + pos, bytes_length);
       stringtab[i] = string;
       pos += bytes_length;
@@ -33553,14 +33812,14 @@ static const char bytes[] = "\n\n\n\n\n[cyan]\nPaket: \nUsername: \n[yellow][*] 
       }
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 722; i++) {
+    for (Py_ssize_t i = 0; i < 728; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }
     }
     #if CYTHON_IMMORTAL_CONSTANTS
     {
-      PyObject **table = stringtab + 676;
+      PyObject **table = stringtab + 682;
       for (Py_ssize_t i=0; i<46; ++i) {
         #if PY_VERSION_HEX >= 0x030F0000
         PyUnstable_SetImmortal(table[i]);
@@ -33668,7 +33927,7 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   {
     const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_GENERATOR), 728};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_v_2};
-    __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_genexpr, __pyx_mstate->__pyx_kp_b_iso88591__24, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_genexpr, __pyx_mstate->__pyx_kp_b_iso88591__25, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 0, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 104};
@@ -33851,37 +34110,37 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate_global->__pyx_codeobj_tab[38] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_info, __pyx_mstate->__pyx_kp_b_iso88591_Fha_E_4D_RS_AYfA_AZvQ_1_A_q_T_C, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[38])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 733};
-    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cfg, __pyx_mstate->__pyx_n_u_token, __pyx_mstate->__pyx_n_u_cookie};
-    __pyx_mstate_global->__pyx_codeobj_tab[39] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_relog, __pyx_mstate->__pyx_kp_b_iso88591_G6_dde_q_WF_bbc_q_a_q_6, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[39])) goto bad;
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 733};
+    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cfg, __pyx_mstate->__pyx_n_u_raw};
+    __pyx_mstate_global->__pyx_codeobj_tab[39] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_relog, __pyx_mstate->__pyx_kp_b_iso88591_q_WW_t1_vQa_s_Qa_vQa_a_vQa_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[39])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 744};
-    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cfg, __pyx_mstate->__pyx_n_u_username, __pyx_mstate->__pyx_n_u_cookie};
-    __pyx_mstate_global->__pyx_codeobj_tab[40] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_reig, __pyx_mstate->__pyx_kp_b_iso88591_wfA_A_q_q_WF_bbc_q_q_6, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[40])) goto bad;
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 747};
+    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cfg, __pyx_mstate->__pyx_n_u_cookie, __pyx_mstate->__pyx_n_u_part, __pyx_mstate->__pyx_n_u_uid};
+    __pyx_mstate_global->__pyx_codeobj_tab[40] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_reig, __pyx_mstate->__pyx_kp_b_iso88591_WF_DF_t1_vQa_A_fAQ_t6_4_1_fAU_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[40])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 755};
+    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 765};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_label, __pyx_mstate->__pyx_n_u_path, __pyx_mstate->__pyx_n_u_lines};
     __pyx_mstate_global->__pyx_codeobj_tab[41] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_check, __pyx_mstate->__pyx_kp_b_iso88591_1_xr_7Gq_4xq_D_9HKr_1_6_q_E_L_g, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[41])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 764};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 774};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cfg};
     __pyx_mstate_global->__pyx_codeobj_tab[42] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_reset, __pyx_mstate->__pyx_kp_b_iso88591_A_q_6, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[42])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 770};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 780};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cfg, __pyx_mstate->__pyx_n_u_task, __pyx_mstate->__pyx_n_u_curr, __pyx_mstate->__pyx_n_u_ans, __pyx_mstate->__pyx_n_u_d_min, __pyx_mstate->__pyx_n_u_d_max};
     __pyx_mstate_global->__pyx_codeobj_tab[43] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_cmd_set, __pyx_mstate->__pyx_kp_b_iso88591_q_6_81_wc_t1Kq_gV1E_Qj_b_a_4t5, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[43])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 789};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 799};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_device_id, __pyx_mstate->__pyx_n_u_license_info, __pyx_mstate->__pyx_n_u_menu};
     __pyx_mstate_global->__pyx_codeobj_tab[44] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_print_menu_banner, __pyx_mstate->__pyx_kp_b_iso88591_44Gq_5_S_V_1L_nF_1N_6_Q_Q_t1N_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[44])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 816};
+    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 826};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_device_id, __pyx_mstate->__pyx_n_u_lic_client, __pyx_mstate->__pyx_n_u_license_info, __pyx_mstate->__pyx_n_u_cfg, __pyx_mstate->__pyx_n_u_completer, __pyx_mstate->__pyx_n_u_session, __pyx_mstate->__pyx_n_u_cmd};
     __pyx_mstate_global->__pyx_codeobj_tab[45] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_botprsocial_botprsocial_pyx, __pyx_mstate->__pyx_n_u_main_2, __pyx_mstate->__pyx_kp_b_iso88591_a_Q_a_a_Q_Qk_Qj_A_m1Ja_4F_F_4s, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[45])) goto bad;
   }
@@ -39651,7 +39910,7 @@ static PyObject* __Pyx_ImportFrom(PyObject* module, PyObject* name) {
         if (unlikely(!module_name_str)) { goto modbad; }
         module_name = PyUnicode_FromString(module_name_str);
         if (unlikely(!module_name)) { goto modbad; }
-        module_dot = PyUnicode_Concat(module_name, __pyx_mstate_global->__pyx_kp_u__23);
+        module_dot = PyUnicode_Concat(module_name, __pyx_mstate_global->__pyx_kp_u__24);
         if (unlikely(!module_dot)) { goto modbad; }
         full_name = PyUnicode_Concat(module_dot, name);
         if (unlikely(!full_name)) { goto modbad; }
