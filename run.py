@@ -1,22 +1,23 @@
-import os
+﻿import os
+import subprocess
 import sys
 
-if __name__ == "__main__":
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    if base_dir not in sys.path:
-        sys.path.insert(0, base_dir)
-
-    core = None
+def _ensure_compiled():
     try:
         import botprsocial as _mod
         if hasattr(_mod, "main"):
-            core = _mod
+            return
     except ImportError:
         pass
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    print("[*] Menyiapkan modul C++ (sekali saja)...")
+    res = subprocess.run([sys.executable, "setup.py", "build_ext", "--inplace"], cwd=base_dir)
+    if res.returncode != 0:
+        sys.exit(1)
 
-    if core is None:
-        import botprsocial_core as core
-
+if __name__ == "__main__":
+    _ensure_compiled()
+    import botprsocial as core
     try:
         core.main()
     except KeyboardInterrupt:
